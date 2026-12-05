@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.0.0-beta.3 – dokončení po auditu Codex beta.2 (6. 12. 2026, větev `v2-cinema-premium`)
+**BETA / NEOVĚŘENO NA ZAŘÍZENÍ.** `main` a produkční URL beze změny; grafika (23 štítků) beze změny. Podrobně: [docs/BETA3_REPORT.md](docs/BETA3_REPORT.md).
+
+- B2-01/B2-02: `SRT:`/`PGS:`/`SUP:`/`VobSub:`/`CC:` otevírají titulkovou sekci; tu ukončí jen audio návěští, ne „audio“ v poznámce; fráze dabingu a text přehrávače v titulkové sekci nejsou zvuk.
+- B2-03: kanály ne z `5.1movie`, `channels: 6 / 10`, `5.1-GB`.
+- B2-04: negace za `ch` (`5.1ch unavailable`), `absent`, `není`; JSON titulků jen uvnitř pole `subtitles`; forced i přes `type: forced` / `available: false`.
+- B2-05: `[CZ] 1080p` samo nedává CZ; příslovce v seznamu titulků.
+- B2-06: seznam titulků až 24 položek / 200 znaků, kanály u položky, `CZ 5.1 subtitles` = titulky.
+- B2-07: harness normalizuje ICU varianty vč. VT/NEL; B2-08: atomická skupina zdokumentována jako kontrakt.
+- Testy: `08-codex-beta2.json` (81 případů auditu doslova, 72 PASS, 9 zdůvodněných limitů); celkem 1232 případů, 0 FAIL. Výkonové limity beze změny (typický stream 1,83× v1).
+
 ## 2.0.0-beta.2 – opravná etapa po auditu Codex (5. 12. 2026, větev `v2-cinema-premium`)
 **BETA / NEOVĚŘENO NA ZAŘÍZENÍ.** `main` a produkční URL beze změny; grafika (23 štítků) beze změny. Podrobně: [docs/BETA2_REPORT.md](docs/BETA2_REPORT.md).
 

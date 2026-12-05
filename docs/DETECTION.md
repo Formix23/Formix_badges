@@ -20,11 +20,11 @@ Nuvio každý kandidát (filename, name, title, description, parsed…, addonNam
 
 ## 3. Jazykové tokeny
 - **CZ v audio kontextu:** `CZ, CZE, CES, cs, cs-CZ, Czech, čeština/cestina (a pády), český/česká/české/česky, 🇨🇿`
-- **CZ ve volném textu** (jen s přímo navazujícími kanály): `CZ, CZE, CES, Cz, Czech` – **rozlišuje velikost písmen** (malé „.cz“ bývá doména: `webshare.cz 5.1` → nic), a `🇨🇿`.
+- **CZ ve volném textu** (jen s přímo navazujícími kanály): `CZ, CZE, CES, Cz` – **rozlišuje velikost písmen** (malé „.cz“ bývá doména: `webshare.cz 5.1` → nic), a `🇨🇿`.
 - **EN v audio kontextu:** `EN, en-US, en-GB, ENG, English, angličtina, anglický, 🇬🇧, 🇺🇸`
-- **EN ve volném textu:** jen `EN, ENG, Eng, English, ENGLISH, 🇬🇧, 🇺🇸` (franc./špan. „en 5.1“ → nic).
+- **EN ve volném textu:** jen `EN, ENG, Eng, 🇬🇧, 🇺🇸` (franc./špan. „en 5.1“ → nic).
 - Hranice slov: explicitní třída – latinka vč. diakritiky, řečtina, cyrilice, hebrejština/arabština, thajština, CJK, kana, hangul, plnošířkové znaky (beta.2, A5): `Czechoslovakia`, `Encanto`, `中文EN 5.1`, `РусскийEN` → nic. U tokenů před kanály stačí hranice písmen (`CZ5.1`, `EN7.1` fungují).
-- **Plný název ve volném textu** (`English 5.1`, `Film Czech 2.0`) se s kanály nespojuje (beta.2, politika E088) – jen v audio sekci nebo ve strojové konvenci (`Movie.English.5.1`).
+- **Plný název ve volném textu** (`English 5.1`, `Film Czech 2.0`) se s kanály nespojuje (beta.2, politika E088) – jen v audio sekci nebo ve strojové konvenci (`Movie.English.5.1`, `Movie.Czech.5.1`). Cena: doplněk, který píše jen `Czech 5.1` bez dalšího kontextu, dostane nejvýše obecné CZ/nic (X07).
 - `MULTI`, `DUAL AUDIO`, `Multi Subs` samy **nejsou** důkaz jazyka. `SK` se nikdy nemapuje na CZ.
 
 ## 4. Pravidla
@@ -68,6 +68,16 @@ Lookahead vylučuje pouze **tentýž jazyk s kanály** – nikdy neodstraní CZ 
 - **Přehrávač** (A6): kód `cs/cze/ces` (i `cs-CZ`) + jméno ze slovníku locale nebo jméno začínající znakem mimo ASCII (`cs チェコ語`, `cs Чешский`); čistě ASCII jméno jen ze slovníku, takže `CZ 5.1 EN 2.0` nevytvoří EN 5.1.
 - **Seznam titulků** (A7): nativní názvy jazyků ve slovníku; libovolná položka ukončená oddělovačem seznamu se bezpečně přeskočí (`Subtitles: Deutsch; Svenska; Suomi; Čeština`), nejvýše 16 položek.
 - **Příslovce**: `Česky,` s čárkou je samostatný údaj o zvuku (`Česky, anglické titulky` → CZ); `česky titulky` zůstává CZ TIT. `anglicky` samostatně → EN (ne `anglicky titulky`).
+
+## 4c. Změny beta.3 (odpověď na audit beta.2)
+- **Titulková sekce** začíná i návěštím formátu `SRT:`, `PGS:`, `SUP:`, `VobSub:`, `CC:` (B2-01) a trvá nejvýše 200 znaků. Ukončí ji jen audio **návěští** (`Audio:`, `Zvuk:`, `Audio #2:`, 🎧), návěští jiné sekce nebo tvrdý oddělovač – holé slovo „audio“ v poznámce (`Subtitles: EN (English audio commentary), CZ`) ne (B2-02).
+- Audio značka, fráze dabingu a text přehrávače se uvnitř titulkové sekce za zvuk nepovažují, pokud nejde o audio návěští nebo výslovné slovo dabingu.
+- **Kanály** (B2-03): za `5.1` nesmí navazovat písmeno (`5.1movie`) kromě `ch`, kodeku videa a `Atmos`; jednotka i přes pomlčku/podtržítko (`5.1-GB`); `channels: 6 / 10` je hodnocení.
+- **Negace** (B2-04) i za `ch` (`5.1ch unavailable`), nově `absent`, `není` a pomlčka před negací; JSON titulků (T4) jen uvnitř pole `subtitles`, forced i přes `"type": "forced"` a `"available": false`.
+- **Slabé `[CZ]`** (B2-05): rozlišení samo (`[CZ] 1080p`) už není kontext vydání; platí kodek videa, zdroj, přípona.
+- **Seznam titulků** (B2-06): až 24 položek, poznámka v závorce do 40 znaků a kanály u položky (`CZ 5.1` v seznamu); `CZ 5.1 subtitles` je titulková položka, ne zvuk.
+- **Atomická skupina** v seznamu titulků (B2-08) je **záměrný kontrakt**: přijatá položka se nevrací, takže token uvnitř poznámky jiné položky (`EN (German, CZ)`) CZ TIT nevytvoří. Nejde o čistě výkonovou úpravu.
+- Vědomě neřešeno (vzácné/protichůdné zápisy, upstream): D20, D21, D35, D39, D56, D58, X03 – viz [BETA3_REPORT.md](BETA3_REPORT.md) §3.
 
 ## 5. Politika více stop
 - Každá deklarovaná stopa se vyhodnotí samostatně: `Audio: CZ 5.1 / CZ 2.0` → **CZ 5.1 + CZ 2.0**; `EN 7.1, EN 5.1, EN 2.0` → všechny tři.

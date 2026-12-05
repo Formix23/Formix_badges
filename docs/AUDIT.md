@@ -1,13 +1,13 @@
-# Podklady pro opakovaný nezávislý audit (Codex) – 2.0.0-beta.2
+# Podklady pro opakovaný nezávislý audit (Codex) – 2.0.0-beta.3
 
 Zadání auditu: `DEVELOPMENT_BRIEF.md` §8. Verdikt **PASS / PASS S VÝHRADAMI / FAIL** s důkazy. Auditor nevydává stabilní verzi a nemění `main`.
-Předchozí audit: [CODEX_AUDIT_BETA1.md](CODEX_AUDIT_BETA1.md) (beta.1, commit `6a72d60`, FAIL). Odpověď na nálezy: [BETA2_REPORT.md](BETA2_REPORT.md).
+Předchozí audit: [CODEX_AUDIT_BETA1.md](CODEX_AUDIT_BETA1.md) (beta.1, commit `6a72d60`, FAIL). Odpověď na nálezy: [BETA2_REPORT.md](BETA2_REPORT.md). Audit beta.2: [CODEX_AUDIT_BETA2.md](CODEX_AUDIT_BETA2.md) (FAIL) → odpověď [BETA3_REPORT.md](BETA3_REPORT.md).
 
 ## Předmět auditu
 | Položka | Kde |
 |---|---|
-| Kandidát beta.2 | commit `e72151843b523a43cbe3080033051001f35212cc` (kód + testy); dokumentace v následujících commitech větve `v2-cinema-premium` |
-| Neměnná beta URL | `https://raw.githubusercontent.com/Formix23/Formix_badges/e72151843b523a43cbe3080033051001f35212cc/badges-beta.json` |
+| Kandidát beta.3 | commit `4ef88911877b3859e8c105d2909d373e11db6826` (kód + testy); dokumentace v následujících commitech větve `v2-cinema-premium` (předchozí beta.2: `e721518`) |
+| Neměnná beta URL | `https://raw.githubusercontent.com/Formix23/Formix_badges/4ef88911877b3859e8c105d2909d373e11db6826/badges-beta.json` |
 | Baseline | commit `5390b67`, `baseline/badges-5390b67.json` (byte-identický s `main/badges.json`, SHA-256 `3b9c2463…876d`) |
 | Pravidla | `src/language-rules.mjs`, `src/filters.mjs` → `tools/build.mjs` → `badges-beta.json` |
 | Harness | `tests/harness/nuvio-harness.js` (Nashorn + `java.util.regex`) |

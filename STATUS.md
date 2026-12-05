@@ -1,20 +1,22 @@
 # STATUS – FORMIX Badges 2.0 Cinema Premium
 
-**Stav: 2.0.0-beta.2 – BETA / NEOVĚŘENO NA ZAŘÍZENÍ** (5. 12. 2026) · opravná etapa po auditu Codex (beta.1 = FAIL)
+**Stav: 2.0.0-beta.3 – BETA / NEOVĚŘENO NA ZAŘÍZENÍ** (6. 12. 2026) · dokončení po auditu Codex beta.2 (FAIL) – praktická beta k používání v Nuvio
 
 | Oblast | Stav |
 |---|---|
 | `main` / produkční URL | beze změny, byte-identické s 5390b67 (SHA-256 `3b9c2463…876d`) |
-| Beta balíček `badges-beta.json` | 2.0.0-beta.2, 23 filtrů, 6 skupin, bez EN TIT; neměnná URL v [docs/BETA2_REPORT.md](docs/BETA2_REPORT.md) §1 |
+| Beta balíček `badges-beta.json` | 2.0.0-beta.3, 23 filtrů, 6 skupin, bez EN TIT; neměnná URL `https://raw.githubusercontent.com/Formix23/Formix_badges/4ef88911877b3859e8c105d2909d373e11db6826/badges-beta.json` |
+| Audit beta.2 (B2-01…B2-05, P1) | **opraveny** (záměna dabing/titulky, kanály, falešné CZ TIT) – [docs/BETA3_REPORT.md](docs/BETA3_REPORT.md) |
+| Sada auditu beta.2 (D01–D71, X01–X10) | **72/81** (beta.2 39/81); 9 zdůvodněných limitů (7 odložených/upstream + 2 rozdíly emulace JVM) |
 | Nálezy auditu A1–A5 (blokující) | **opraveny u kořene** |
 | Nálezy A6, A7 | opraveny; C33 = zdůvodněné produktové rozhodnutí (v rozporu s C34) |
 | Sada auditu Codex | **50/52** (beta.1 29/52); C23 a C33 zdůvodněné limity |
-| Celá sada | 1151 případů / 4523 variant: **1148 PASS, 0 FAIL**, 3 limity (S012, C23, C33) |
+| Celá sada | 1232 případů / 4827 variant: **1220 PASS, 0 FAIL**, 12 zdokumentovaných limitů |
 | Video pravidla | v1 + 3 zdokumentované změny (V2-cam-ts přepracována, A4); parita přísně ověřena |
 | Grafika | beze změny (23 PNG, 0,78 MiB); čeká na uživatelskou přejímku |
 | Testy JDK 8 lokálně (skutečný `java.util.regex`) | PASS (dev i 1.1.1), výkon PASS (limity beze změny) |
 | ICU (Windows icu.dll 72.1) | PASS – 0 neshod s JVM, 0 chyb kompilace/běhu |
-| Testy JDK 11 / 17 (CI) | běh #5 (`6dfc074`): **všech 5 jobů PASS** – správnost JDK 11/17 dev i 1.1.1 (1148/1151, 0 FAIL), výkon JDK 11 (nejhůře 269 ms), ICU na Windows (0 neshod); [detail](docs/BETA2_REPORT.md#10-publikace-a-ci) |
+| Testy JDK 11 / 17 (CI) | beta.3: viz [docs/BETA3_REPORT.md](docs/BETA3_REPORT.md) §5; beta.2: běh #5 (`6dfc074`): **všech 5 jobů PASS** – správnost JDK 11/17 dev i 1.1.1 (1148/1151, 0 FAIL), výkon JDK 11 (nejhůře 269 ms), ICU na Windows (0 neshod); [detail](docs/BETA2_REPORT.md#10-publikace-a-ci) |
 | Ověření na zařízení (Nuvio, Android ICU) | **NEPROVEDENO** – povinná samostatná přejímka |
 | Opakovaný audit Codex | čeká ([docs/AUDIT.md](docs/AUDIT.md)) |
 | Stabilní vydání | **NEPROVEDENO** – postup v `docs/RELEASE.md`, vyžaduje explicitní schválení |
@@ -28,6 +30,6 @@
 6. Nelze slíbit 100% přesnost: pravidla vidí jen text, který doplněk dodá.
 
 ## Další kroky
-1. Opakovaný audit Codex (`docs/AUDIT.md`).
-2. Uživatel vyzkouší betu.2 (`docs/BETA_NAVOD.md`) a pošle případné chybné texty streamů.
+1. Uživatel začne používat betu.3 v Nuvio (`docs/BETA_NAVOD.md`); drobné nedostatky podle skutečných streamů.
+2. Případný další audit Codex (`docs/AUDIT.md`).
 3. Po schválení vydání podle `docs/RELEASE.md` (neprovádět bez výslovného souhlasu).
