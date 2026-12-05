@@ -69,7 +69,9 @@ Ze starších sad zůstávají S012, C23 a C33, se zdůvodněním v [BETA2_REPOR
 Nové kontroly titulkové sekce zpočátku zpomalily kanálové filtry: „audio “ trvalo 1125 ms a brána selhala. Nápravou je levná stráž prvního znaku v lookbehindu, limity se nezvyšovaly. Dlouhý popis 10 kB je dražší než v beta.2. V praxi mají popisy streamů obvykle méně než 2 kB a 10 kB je stále přibližně 50 ms na celý stream.
 
 ## 5. Publikace a CI
-Výsledek CI běhu na commitu dokumentace beta.3 je zapsaný níže v §5a.
+Push do `v2-cinema-premium` (bez force), `main` beze změny (`5390b67`, SHA-256 `3b9c2463…876d`). Neměnná i větvová URL vrací soubor byte-shodný s lokálním `badges-beta.json`; všech 23 obrázků 200 `image/png`.
+
+**CI běh #6** (`914737e`, run 47581347222): **všech 5 jobů PASS** – správnost JDK 11 dev, JDK 17 dev i 1.1.1; ICU na Windows vs JVM; výkon JDK 11 (nejhorší nepřátelský vstup 899 ms při CI limitu 2000 ms, typický stream 2,9 ms; sdílený runner je cca 2,5× pomalejší než lokální stroj, poměry k v1 a škálování 1,97–2,03 shodné s lokálním během).
 
 ## 6. Neověřeno
 Na zařízení (Nuvio, Android TV) zatím neověřeno, přejímku dělá uživatel. Testy jsou syntetické. Další drobné nedostatky se budou řešit podle skutečných streamů.

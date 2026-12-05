@@ -16,7 +16,7 @@
 | Grafika | beze změny (23 PNG, 0,78 MiB); čeká na uživatelskou přejímku |
 | Testy JDK 8 lokálně (skutečný `java.util.regex`) | PASS (dev i 1.1.1), výkon PASS (limity beze změny) |
 | ICU (Windows icu.dll 72.1) | PASS – 0 neshod s JVM, 0 chyb kompilace/běhu |
-| Testy JDK 11 / 17 (CI) | beta.3: viz [docs/BETA3_REPORT.md](docs/BETA3_REPORT.md) §5; beta.2: běh #5 (`6dfc074`): **všech 5 jobů PASS** – správnost JDK 11/17 dev i 1.1.1 (1148/1151, 0 FAIL), výkon JDK 11 (nejhůře 269 ms), ICU na Windows (0 neshod); [detail](docs/BETA2_REPORT.md#10-publikace-a-ci) |
+| Testy JDK 11 / 17 (CI) | beta.3: běh #6 (`914737e`) **všech 5 jobů PASS** ([detail](docs/BETA3_REPORT.md#5-publikace-a-ci)); beta.2: běh #5 (`6dfc074`): **všech 5 jobů PASS** – správnost JDK 11/17 dev i 1.1.1 (1148/1151, 0 FAIL), výkon JDK 11 (nejhůře 269 ms), ICU na Windows (0 neshod); [detail](docs/BETA2_REPORT.md#10-publikace-a-ci) |
 | Ověření na zařízení (Nuvio, Android ICU) | **NEPROVEDENO** – povinná samostatná přejímka |
 | Opakovaný audit Codex | čeká ([docs/AUDIT.md](docs/AUDIT.md)) |
 | Stabilní vydání | **NEPROVEDENO** – postup v `docs/RELEASE.md`, vyžaduje explicitní schválení |
