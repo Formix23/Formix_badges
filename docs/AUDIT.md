@@ -28,6 +28,7 @@ Zadání auditu: `DEVELOPMENT_BRIEF.md` §8. Verdikt **PASS / PASS S VÝHRADAMI 
 - Lowercase `cz/en` mimo audio kontext záměrně ignorováno (domény, francouzské „en“).
 - Video změna V3 (ukotvení `\A`) – formálně mění chování jen pro vstupy obsahující `\n`, které Nuvio nikdy nepředá; harness to ověřuje paritou na všech variantách včetně `raw`.
 - Lokálně ověřeno jen na JDK 8 (stažení JDK 17 bylo v pracovním prostředí zablokováno); JDK 11/17 pokrývá CI. Android ICU neověřeno vůbec – jen omezení na společné konstrukce.
+- CI: selhání běhů #1–#3 byla jen výkonová (absolutní ms na sdíleném runneru); brána změněna na poměr ≤ 0,25× v1 + absolutní 2000 ms v CI – prosím posoudit, zda je to přijatelné (`docs/REPORT.md` §7).
 - Výkon: typický stream ~1,6× v1, dlouhý realistický popis 10 kB ~2,7× v1 (stále ~33 ms); všechny nepřátelské vstupy 25–300× rychlejší než v1.
 
 ## Šablona verdiktu

@@ -16,6 +16,11 @@ Datum: 5. 12. 2026 · Větev: `v2-cinema-premium`
 
 Návod pro uživatele: [BETA_NAVOD.md](BETA_NAVOD.md).
 
+![Kontaktní arch – tmavé pozadí](../design/preview/contact-sheet-dark.png)
+
+![Malá velikost 16–40 px – tmavé a světlé pozadí](../design/preview/small-scale-dark.png)
+![](../design/preview/small-scale-light.png)
+
 ## 2. Ověření po nahrání (provedeno 5. 12. 2026)
 - `origin/main` = `5390b67` (strom shodný), raw `main/badges.json` SHA-256 `3b9c2463bce1c5ed2d28b89d133144b2eb5411354c4cb898c5ca924f57ec876d` ✅ (byte-identické).
 - Beta JSON na neměnné i větvové URL byte-shodný s lokálním `badges-beta.json`, validní JSON, 23 filtrů, žádný EN TIT ✅.
@@ -69,7 +74,22 @@ CI (`.github/workflows/tests.yml`, JDK 11 `jjs` + JDK 17 se samostatným Nashorn
 ## 7. CI
 Workflow `.github/workflows/tests.yml` (push do větve): JDK 11 (`jjs`, Nuvio dev + výkon), JDK 17 + Nashorn 15.4 (Nuvio dev + výkon), JDK 17 (Nuvio 1.1.1). Výsledky běhů: https://github.com/Formix23/Formix_badges/actions/workflows/tests.yml – průběžný stav doplněn níže.
 
-@@CI_RESULTS@@
+Logy jobů jsou bez přihlášení nedostupné; výsledky níže pocházejí z veřejných stránek běhů a anotací (od běhu #3 workflow vypisuje souhrn a výkon do anotací).
+
+| Běh | Commit | JDK 11 / dev (+výkon) | JDK 17 / dev (+výkon) | JDK 17 / 1.1.1 | Poznámka |
+|---|---|---|---|---|---|
+| [#1](https://github.com/Formix23/Formix_badges/actions/runs/47560804605) | a14e378 | ❌ exit 1 | ✅ | ✅ | příčina bez logů nezjistitelná; jen job s výkonem |
+| [#2](https://github.com/Formix23/Formix_badges/actions/runs/47561199260) | ac82e0c | ❌ exit 1 | ❌ exit 1 | ✅ | souběžně s #1 (sdílené runnery); stejný kód testů jako #1 |
+| [#3](https://github.com/Formix23/Formix_badges/actions/runs/47563326818) | 9530886 | ❌ **jen výkon**: správnost 1021/1025, 0 FAIL; `PERF FAIL adversarial 4000× "audio ": nejhorší 546,6 ms > 500 ms` | ✅ 1021/1025, 0 FAIL, výkon OK | ✅ | první běh s anotacemi |
+| [#4](https://github.com/Formix23/Formix_badges/actions/runs/47567231635) | c006c5d | v době zápisu probíhá | probíhá | probíhá | nová výkonová brána (viz níže) |
+
+**Závěr CI:** na JDK 11 i JDK 17 (skutečný `java.util.regex`, samostatný Nashorn 15.4 na JDK 17) prošly **všechny testy správnosti**; dvě pipeline Nuvio (dev, 1.1.1) PASS. Selhání se týkala výhradně **absolutního časového limitu** na pomalejších sdílených runnerech (joby bez výkonových testů prošly ve všech bězích). Z #1 a #2 nejsou veřejné detaily – že šlo o totéž, je odvozené (stejné testy, #3 to potvrdil u JDK 11), ne prokázané. Na pokyn uživatele se další běhy kvůli kolísání výkonu runnerů už nespouštějí; výsledek #4 je nutné zkontrolovat na odkazu výše.
+
+**Změna výkonového limitu (commit c006c5d) – transparentně:**
+- původně: nepřátelský vstup nejhůře ≤ 500 ms **a** průměr ne pomalejší než v1;
+- nyní: průměr **≤ 0,25× času v1** (přísnější a nezávislé na stroji; v2 skutečně 0,01–0,07×) **a** nejhůře ≤ 500 ms lokálně / **2000 ms v CI** (volba `--adv-limit-ms`);
+- brána typického streamu (≤ 2× v1) beze změny; žádná brána správnosti nebyla změněna.
+- Naměřeno v CI #3 (JDK 17): typický stream 1,61 ms vs. v1 1,08 ms; nejhorší nepřátelský vstup 331 ms (v1 sekundy).
 
 ## 8. Další kroky
 1. Audit Codex podle [AUDIT.md](AUDIT.md).
