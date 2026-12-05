@@ -107,8 +107,11 @@ Výkonové úpravy (žádná nemění množinu shod; ověřeno celou sadou, vide
 
 Hodnoty z ostatních strojů (CI) budou jiné; absolutní limit CI 2000 ms je převzatý z beta.1 a nebyl zvýšen. Výkon na TV (p95, maximum) zůstává předmětem přejímky na zařízení.
 
-## 8. Ověření stabilní verze a URL
-Vyplněno po publikaci – viz §10.
+## 8. Ověření stabilní verze a URL (provedeno 5. 12. 2026 po push)
+- Push jen do `v2-cinema-premium` (`6a72d60..6dfc074`), bez force-push, bez merge, bez přepisu historie.
+- `origin/main` = `5390b67`, `git diff 5390b67 origin/main` prázdný; raw `main/badges.json` SHA-256 `3b9c2463bce1c5ed2d28b89d133144b2eb5411354c4cb898c5ca924f57ec876d` ✅.
+- Neměnná beta.2 URL (`e721518`) i větvová URL vrací soubor **byte-shodný** s lokálním `badges-beta.json`; validní JSON, 23 filtrů, 6 skupin, žádný EN TIT ✅.
+- Všech **23 `imageURL` → HTTP 200 `image/png`**, obsah byte-shodný s `Badges/v2/` ✅.
 
 ## 9. Co není ověřeno
 - **Zařízení:** NuvioTV na Android TV (verze ICU dle verze Androidu, vykreslení, cache) – **BETA / NEOVĚŘENO NA ZAŘÍZENÍ**. ICU kontrola používá ICU 72.1 z Windows, ne konkrétní Android.
@@ -117,7 +120,22 @@ Vyplněno po publikaci – viz §10.
 - Licence projektu a oprávnění k původním Elite assetům (audit P3), připnutí v1 obrázků pro rollback (audit P3) – mimo rozsah opravné etapy, rozhodnutí vlastníka.
 
 ## 10. Publikace a CI
-Vyplněno po publikaci.
+| Commit | Obsah |
+|---|---|
+| `e721518` | kandidát beta.2: pravidla, generovaný `badges-beta.json`, testy, harness, nástroje, CI |
+| `6dfc074` | dokumentace beta.2 (kód beze změny) |
+
+CI byl spuštěn **jednou**, automaticky pushem obou commitů ([běh #5](https://github.com/Formix23/Formix_badges/actions/runs/47577129924), commit `6dfc074`, kód identický s `e721518`). Nebyl opakován. Výsledky z veřejných anotací jobů:
+
+| Job | Výsledek | Detail |
+|---|---|---|
+| Správnost JDK 11 (`jjs`) / Nuvio dev | ✅ success | PASS 1148/1151, FAIL 0, 3 limity; video parita 4523 variant, 36 záměrných, 0 neočekávaných |
+| Správnost JDK 17 (Nashorn 15.4) / Nuvio dev | ✅ success | totéž |
+| Správnost JDK 17 / Nuvio 1.1.1 | ✅ success | totéž |
+| Výkon JDK 11 / Nuvio dev | ✅ success (7 min 51 s) | typický stream 1,460 ms; dlouhý popis 32,7 ms; nepřátelské vstupy 28–264 ms (nejhůře 268,8 ms – pod lokálním limitem 500 ms, CI limit 2000 ms nebyl potřeba); škálování poměry 1,91–2,06; poměrové brány vůči v1 prošly (job by jinak selhal) |
+| ICU (`windows-latest`, icu.dll) vs JVM | ✅ success | ICU 72.1.0: 23 vzorů, 0 chyb kompilace/běhu; 4484 variant, 4478 přísných, **0 neshod** |
+
+Poznámky (pravdivě): GitHub zobrazí nejvýše 10 anotací na krok, takže časy v1 z CI výkonového jobu nejsou veřejně vidět (jsou v artefaktu `results-perf-jdk11`, vyžaduje přihlášení); brána „≤ 0,25× v1 / ≤ 2× v1“ je vyhodnocena v jobu a job prošel. Všechny joby hlásí jen varování GitHubu o zastarání Node.js 20 v `actions/upload-artifact@v4` (bez vlivu na výsledek).
 
 ## Příloha A – sada auditu Codex (C01–C52)
 Sloupec beta.1/beta.2: výsledky všech variant (oddělené ` / `, pokud se liší). ✅ shoda s očekáváním, ❌ neshoda, ⚠️ zdůvodněný limit.
