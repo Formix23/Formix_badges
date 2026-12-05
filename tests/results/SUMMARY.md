@@ -93,14 +93,14 @@ Zdroj: `tests/results/latest-jdk8-nuvio-1.1.1.json`, `tests/results/latest-jdk8-
 
 | Výkon (1 stream, 23 filtrů) | v2 průměr ms | v2 nejhorší ms | v1 průměr ms | poměr v2/v1 | nejpomalejší filtry v2 |
 |---|---|---|---|---|---|
-| typicky stream (6 poli + spojeny kandidat) | 1.040 | 2.146 | 0.602 | 1.73 | en-generic 0.123, cz-20 0.102, cz-71 0.095, en-20 0.094 |
-| dlouhy popis 10 kB (opakovany realisticky text) | 33.098 | 35.244 | 12.295 | 2.69 | cz-71 6.885, cz-20 6.862, en-20 6.856, en-51 6.81 |
-| adversarial: 4000x "audio " | 221.509 | 229.535 | 5815.474 | 0.04 | en-generic 55.283, cz-generic 54.942, cz-20 14.041, en-20 13.735 |
-| adversarial: 3000x "CZ " bez kanalu | 67.783 | 69.059 | 862.731 | 0.08 | cz-generic 25.807, cz-tit 8.786, cz-20 5.952, cz-51 5.929 |
-| adversarial: "Subtitles: " + 2000 jazyku | 30.720 | 31.305 | 654.297 | 0.05 | en-generic 9.563, en-71 2.24, en-20 2.238, en-51 2.218 |
-| adversarial: 3000x "CZ DD+ DTS " bez kanalu | 134.744 | 136.775 | 10934.011 | 0.01 | cz-generic 36.409, cz-20 11.754, cz-71 11.269, cz-51 11.249 |
-| adversarial: 20 kB nahodne ASCII | 45.832 | 46.987 | 4129.851 | 0.01 | cz-generic 5.744, 480p-sd 5.12, en-generic 4.737, 720p-hd 4.694 |
-| bingeGroup 1024 znaku | 4.287 | 4.335 | 13.029 | 0.33 | cz-generic 0.749, en-generic 0.662, 480p-sd 0.303, 720p-hd 0.28 |
+| typicky stream (6 poli + spojeny kandidat) | 1.042 | 2.132 | 0.629 | 1.65 | en-generic 0.12, cz-20 0.1, cz-71 0.093, en-20 0.092 |
+| dlouhy popis 10 kB (opakovany realisticky text) | 32.960 | 36.020 | 12.623 | 2.61 | cz-71 6.905, en-20 6.796, cz-20 6.744, en-51 6.68 |
+| adversarial: 4000x "audio " | 213.376 | 218.900 | 6102.734 | 0.03 | cz-generic 53.668, en-generic 53.056, cz-71 13.072, cz-20 13.005 |
+| adversarial: 3000x "CZ " bez kanalu | 65.551 | 65.720 | 908.263 | 0.07 | cz-generic 24.744, cz-tit 8.042, cz-20 5.961, cz-51 5.779 |
+| adversarial: "Subtitles: " + 2000 jazyku | 30.950 | 31.385 | 689.510 | 0.04 | en-generic 9.317, en-71 2.478, cz-generic 2.143, en-20 2.142 |
+| adversarial: 3000x "CZ DD+ DTS " bez kanalu | 136.131 | 139.488 | 11590.745 | 0.01 | cz-generic 36.644, cz-20 11.947, cz-51 11.595, cz-71 11.132 |
+| adversarial: 20 kB nahodne ASCII | 45.524 | 46.244 | 4390.664 | 0.01 | cz-generic 5.311, 480p-sd 5.118, 720p-hd 4.72, en-generic 4.603 |
+| bingeGroup 1024 znaku | 4.266 | 4.361 | 13.426 | 0.32 | cz-generic 0.741, en-generic 0.662, 480p-sd 0.3, 720p-hd 0.275 |
 
 **Povinné příklady (§5) – v2 vs. baseline v1** (varianta description):
 

@@ -19,8 +19,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { java: '11', nuvio: 'dev', nashorn: false, args: '' }
-          - { java: '17', nuvio: 'dev', nashorn: true, args: '' }
+          - { java: '11', nuvio: 'dev', nashorn: false, args: '--adv-limit-ms 2000' }
+          - { java: '17', nuvio: 'dev', nashorn: true, args: '--adv-limit-ms 2000' }
           - { java: '17', nuvio: '1.1.1', nashorn: true, args: '--nuvio 1.1.1 --no-perf' }
     steps:
       - uses: actions/checkout@v5
@@ -49,7 +49,7 @@ jobs:
           set -o pipefail
           node tools/run-tests.mjs ${{ matrix.args }} 2>&1 | tee test-output.log && rc=0 || rc=$?
           # Selhání a měření jako veřejné anotace (logy jobu jsou bez přihlášení nedostupné).
-          grep -E 'FAIL|COMPILE ERROR|neodpovídá|Exception' test-output.log | head -40 | sed 's/^ */::error title=Testy::/' || true
+          grep -E 'FAIL [^0]|PERF FAIL|PARITY FAIL|COMPILE ERROR|neodpovídá|Exception|VYSLEDEK: FAIL' test-output.log | head -40 | sed 's/^ */::error title=Testy::/' || true
           grep -E '^ *PERF ' test-output.log | head -20 | sed 's/^ */::notice title=Vykon::/' || true
           exit $rc
       - name: Souhrn

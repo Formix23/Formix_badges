@@ -332,7 +332,7 @@ function perfSuite(filters) {
 
 // ------------------------------------------------------------------ hlavni beh
 function parseArgs(a) {
-  var o = { configs: [], cases: 'tests/cases', out: null, nuvio: 'dev', perf: true, baseline: null, label: null };
+  var o = { configs: [], cases: 'tests/cases', out: null, nuvio: 'dev', perf: true, baseline: null, label: null, advLimitMs: 500 };
   for (var i = 0; i < a.length; i++) {
     if (a[i] === '--config') o.configs.push(a[++i]);
     else if (a[i] === '--baseline') o.baseline = a[++i];
@@ -340,6 +340,7 @@ function parseArgs(a) {
     else if (a[i] === '--out') o.out = a[++i];
     else if (a[i] === '--nuvio') o.nuvio = a[++i];
     else if (a[i] === '--no-perf') o.perf = false;
+    else if (a[i] === '--adv-limit-ms') o.advLimitMs = +a[++i];
   }
   return o;
 }
@@ -387,9 +388,10 @@ function main(argv) {
   var report = { java: javaInfo, nuvio: o.nuvio, generatedCases: cases.length, configs: [] };
   var exitCode = 0, primaryFilters = null;
   // Brany vykonu (vse na jeden stream = vsech 23 filtru, vsechny kandidaty):
-  //  * nepratelske vstupy (>= 20 kB): nejhorsi cas <= ADV_LIMIT_MS a zaroven ne pomalejsi nez v1 (pokud je --baseline),
+  //  * nepratelske vstupy (>= 20 kB): nejhorsi cas <= ADV_LIMIT_MS (zavisi na stroji, volba --adv-limit-ms)
+  //    a prumer <= ADV_RATIO x v1 (nezavisle na stroji, pokud je --baseline),
   //  * typicky stream: prumer <= TYPICAL_RATIO x v1 (pokud je --baseline), jinak <= TYPICAL_LIMIT_MS.
-  var ADV_LIMIT_MS = 500, TYPICAL_LIMIT_MS = 3, TYPICAL_RATIO = 2.0;
+  var ADV_LIMIT_MS = o.advLimitMs, ADV_RATIO = 0.25, TYPICAL_LIMIT_MS = 3, TYPICAL_RATIO = 2.0;
   var basePerf = null;
   if (o.baseline && o.perf) { var bpre = evaluate(o.baseline, [], o.nuvio); basePerf = perfSuite(bpre.filters); }
   o.configs.forEach(function (cfg) {
@@ -418,7 +420,7 @@ function main(argv) {
     if (o.perf) entry.perf.forEach(function (p, i) {
       var b = basePerf ? basePerf[i] : null, bad = null;
       if (p.kind === 'adversarial' && p.worstMs > ADV_LIMIT_MS) bad = 'nejhorsi ' + p.worstMs.toFixed(1) + ' ms > ' + ADV_LIMIT_MS + ' ms';
-      if (p.kind === 'adversarial' && b && p.avgMs > b.avgMs) bad = 'pomalejsi nez v1 (' + b.avgMs.toFixed(1) + ' ms)';
+      if (p.kind === 'adversarial' && b && p.avgMs > ADV_RATIO * b.avgMs) bad = 'prumer > ' + ADV_RATIO + 'x v1 (' + b.avgMs.toFixed(1) + ' ms)';
       if (p.kind === 'typical' && b && p.avgMs > TYPICAL_RATIO * b.avgMs) bad = 'prumer > ' + TYPICAL_RATIO + 'x v1 (' + b.avgMs.toFixed(3) + ' ms)';
       if (p.kind === 'typical' && !b && p.avgMs > TYPICAL_LIMIT_MS) bad = 'prumer > ' + TYPICAL_LIMIT_MS + ' ms';
       p.ratioToV1 = b ? +(p.avgMs / b.avgMs).toFixed(3) : null;

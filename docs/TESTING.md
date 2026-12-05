@@ -35,6 +35,7 @@ Stejně to dělá CI (`.github/workflows/tests.yml`).
 | `--nuvio dev` (výchozí) | pipeline NuvioTV dev 68ef290 / 1.2.0-beta.5 (včetně kandidáta `behaviorHints.bingeGroup`) |
 | `--nuvio 1.1.1` | stabilní 1.1.1 (bez bingeGroup); případy s `expectByNuvio` mají vlastní očekávání |
 | `--no-perf` | bez výkonnostních testů |
+| `--adv-limit-ms N` | absolutní limit pro nepřátelské vstupy (výchozí 500) |
 | `--cases <soubor/adresář>` | jiná sada případů |
 
 ## Co harness emuluje (věrnost)
@@ -69,6 +70,6 @@ Všechna data jsou **syntetická / anonymizovaná** podle tvaru výstupů běžn
 ## Brány
 - 23/23 filtrů se zkompiluje; 0 FAIL u povinných a běžných případů;
 - **video parita**: u každé varianty musí v2 vrátit stejné video štítky jako v1, kromě případů označených `videoChange` (V1-brrip, V2-cam-ts);
-- výkon: nepřátelské vstupy ≤ 500 ms na stream a ne pomalejší než v1; typický stream ≤ 2× v1.
+- výkon (na jeden stream, všech 23 filtrů): nepřátelské vstupy 20–33 kB průměrně **≤ 0,25× času v1** (nezávislé na stroji) a nejhůře ≤ 500 ms (závisí na stroji; volba `--adv-limit-ms`, CI používá 2000 ms kvůli pomalejším sdíleným runnerům – na JDK 11 runneru trval nejhorší vstup 547 ms, v1 tam trvá sekundy); typický stream ≤ 2× v1.
 
 Aktuální čísla: `tests/results/SUMMARY.md`.
