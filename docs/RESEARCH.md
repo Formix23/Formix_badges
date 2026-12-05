@@ -22,7 +22,8 @@ Zkoumané soubory (na `68ef290`):
 
 ### Zjištěná fakta, na kterých stojí návrh pravidel
 1. **Regex engine:** `java.util.regex.Pattern.compile(filter.pattern)` bez příznaků + `Matcher.find()`. Vzor, který se nezkompiluje, je **tiše zahozen** (`runCatching … getOrNull()`).
-2. **Normalizace:** každý kandidát projde `replace(Regex("\\s+"), " ")` a `trim()`. Na JVM je `\s` jen ASCII → **v aplikaci neexistují konce řádků**; `^…$`, `(?m)` a `[^\r\n]` z v1 se chovaly jinak, než autor zamýšlel. NBSP, U+2028, U+2800 se nenormalizují.
+2. **Normalizace:** každý kandidát projde `replace(Regex("\\s+"), " ")` a `trim()`. Na JVM je `\s` jen ASCII → **v aplikaci neexistují konce řádků**; `^…$`, `(?m)` a `[^\r\n]` z v1 se chovaly jinak, než autor zamýšlel. NBSP, U+2028, U+2800 se nenormalizují. **Oprava (beta.2, audit Codex):** to platí pro OpenJDK; na Androidu je `java.util.regex` postaven na ICU, kde `s` = `[	
+p{Z}]` zahrnuje NBSP a U+2028 (ověřeno v ICU 72.1). Harness proto testuje obě normalizace (varianty `*-icu`) a pravidla s oběma počítají.
 3. **Kandidáti (pořadí):** raw.filename, clientResolve.filename, behaviorHints.filename, behaviorHints.bingeGroup (≤ 1024 znaků, jen dev/1.2.0-beta.5), debridCacheStatus.cachedName, raw.torrentName, clientResolve.torrentName, name, title, description, parsed.rawTitle, parsedTitle, resolution, quality, codec, edition, audio (spojeno mezerou), channels, hdr, group, addonName. Prázdné vyřazeny, duplicity odstraněny, a je-li kandidátů víc než 1, **přidá se spojený kandidát** (všechny spojené mezerou).
 4. **Filtr se aktivuje při shodě kteréhokoli kandidáta**; filtry se vyhodnocují nezávisle, nevidí výsledky ostatních.
 5. **Deduplikace** podle `imageURL` (nebo názvu, je-li URL prázdná) – nikoli podle `groupId`. Dva filtry téže skupiny s různými obrázky se zobrazí oba.

@@ -1,5 +1,7 @@
 # Závěrečný report – FORMIX Badges 2.0 Cinema Premium (2.0.0-beta.1)
 
+> **Historický dokument beta.1.** Aktuální stav: [BETA2_REPORT.md](BETA2_REPORT.md) (2.0.0-beta.2, opravy po auditu Codex). Limity uvedené níže v §5 jsou v beta.2 zčásti opraveny (E088, E102, S013).
+
 **Stav: BETA / NEOVĚŘENO NA ZAŘÍZENÍ.** Připraveno k nezávislému auditu (Codex). Stabilní verze nevydána.
 Datum: 5. 12. 2026 · Větev: `v2-cinema-premium`
 

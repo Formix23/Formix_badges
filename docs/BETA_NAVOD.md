@@ -3,10 +3,11 @@
 > **BETA / NEOVĚŘENO NA ZAŘÍZENÍ.** Stabilní verze na `main` se tím nemění a dál funguje.
 
 ## URL beta balíčku
-Doporučená (neměnná, vždy přesně tato verze, nepostihne ji cache větve):
+Doporučená – **beta.2** (neměnná, vždy přesně tato verze, nepostihne ji cache větve):
 ```text
-https://raw.githubusercontent.com/Formix23/Formix_badges/ac82e0c174fe457293ab6496378f20e1c69ddf32/badges-beta.json
+https://raw.githubusercontent.com/Formix23/Formix_badges/e72151843b523a43cbe3080033051001f35212cc/badges-beta.json
 ```
+Pokud máte uloženou URL beta.1 (`…/ac82e0c…/badges-beta.json`), nahraďte ji touto (Nuvio dovolí uložit 3 URL, aktivní je jedna).
 Alternativa (vždy nejnovější stav testovací větve; GitHub ji může několik minut cachovat):
 ```text
 https://raw.githubusercontent.com/Formix23/Formix_badges/v2-cinema-premium/badges-beta.json
@@ -37,5 +38,6 @@ U chybného streamu pomůže opsat **přesný text** popisu streamu (název soub
 - CZ/EN se hledá jen v **audio kontextu** (Audio:, 🎧, 🌐, dabing, tečková konvence `.CZ.`), ne kdekoli v textu → zmizí falešné CZ z titulků, domén `.cz`, názvů filmů;
 - kanály patří jen jazyku, u kterého jsou uvedené; `5.1.2`, `5.1 GB` apod. se za kanály nepovažují;
 - CZ TIT jen při skutečných českých titulcích, ne u „forced“ nebo negace („bez CZ titulků“);
-- stejné názvy a skupiny štítků (23), žádný EN TIT, nová grafika Cinema Premium (0,8 MB místo 19,9 MB).
+- stejné názvy a skupiny štítků (23), žádný EN TIT, nová grafika Cinema Premium (0,8 MB místo 19,9 MB);
+- beta.2 navíc: anglické/české titulky nikdy nevytvoří zvuk, velikosti a hodnocení se nečtou jako kanály, „unavailable“/„n/a“ u stopy ji vyřadí, KINO RIP se neukáže u WEB-DL/Blu-ray/REMUX ani u `MPEG-TS`, lepší rozpoznání jazyků v přehrávači v jiných jazycích systému.
 Podrobnosti: `docs/DETECTION.md`.

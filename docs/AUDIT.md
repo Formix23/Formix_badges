@@ -1,35 +1,37 @@
-# Podklady pro nezávislý audit (Codex)
+# Podklady pro opakovaný nezávislý audit (Codex) – 2.0.0-beta.2
 
 Zadání auditu: `DEVELOPMENT_BRIEF.md` §8. Verdikt **PASS / PASS S VÝHRADAMI / FAIL** s důkazy. Auditor nevydává stabilní verzi a nemění `main`.
+Předchozí audit: [CODEX_AUDIT_BETA1.md](CODEX_AUDIT_BETA1.md) (beta.1, commit `6a72d60`, FAIL). Odpověď na nálezy: [BETA2_REPORT.md](BETA2_REPORT.md).
 
-## Co je předmětem auditu
+## Předmět auditu
 | Položka | Kde |
 |---|---|
-| Testovací větev | `v2-cinema-premium` (přesný commit viz `docs/REPORT.md`) |
+| Kandidát beta.2 | commit `e72151843b523a43cbe3080033051001f35212cc` (kód + testy); dokumentace v následujících commitech větve `v2-cinema-premium` |
+| Neměnná beta URL | `https://raw.githubusercontent.com/Formix23/Formix_badges/e72151843b523a43cbe3080033051001f35212cc/badges-beta.json` |
 | Baseline | commit `5390b67`, `baseline/badges-5390b67.json` (byte-identický s `main/badges.json`, SHA-256 `3b9c2463…876d`) |
-| Beta konfigurace (generovaná) | `badges-beta.json` ← `tools/build.mjs` ← `src/language-rules.mjs`, `src/filters.mjs` |
+| Pravidla | `src/language-rules.mjs`, `src/filters.mjs` → `tools/build.mjs` → `badges-beta.json` |
 | Harness | `tests/harness/nuvio-harness.js` (Nashorn + `java.util.regex`) |
-| Testy | `tests/cases/*.json`, výsledky `tests/results/*.json`, `SUMMARY.md` |
-| Grafika | `design/badge-system.mjs`, `design/svg/`, `Badges/v2/`, `design/preview/` |
+| Testy | `tests/cases/*.json` – nově `06-codex-audit.json` (vaše C01–C52, očekávání beze změny, `auditRecorded` = vámi zapsané výsledky beta.1/v1) a `07-beta2-edge.json` (74 nových) |
+| ICU | `tools/icu-check.mjs`, `tools/icu/IcuCheck.ps1` |
+| Diff od auditované verze | `git diff 6a72d60 e721518 --stat` |
 
 ## Doporučený postup
-1. **Regrese main:** `git diff 5390b67 origin/main` musí být prázdný; SHA-256 raw `main/badges.json` = `3b9c2463bce1c5ed2d28b89d133144b2eb5411354c4cb898c5ca924f57ec876d`.
-2. **Diff proti baseline:** `git diff 5390b67 <beta-commit> --stat` – žádné smazání v `Badges/elite/`, `Badges/custom/`, žádná změna `badges.json`.
-3. **Reprodukovatelnost:** `npm ci` → `node tools/build.mjs --check` (beta JSON = výstup generátoru) → `node tools/render-badges.mjs` a `git status` (PNG musí vyjít byte-identické; SHA v `design/preview/manifest.json`).
-4. **Testy:** `node tools/run-tests.mjs` a `node tools/run-tests.mjs --nuvio 1.1.1 --no-perf` (JDK 11/17 viz `docs/TESTING.md`); porovnat se zapsanými výsledky.
-5. **Věrnost harnessu:** porovnat `badgeMatchCandidates`, `matchedBadges(Pooled)`, `extractLiteralHint`, `playbackMatchText`, `matchedPlayerBadges` se zdrojem NuvioTV na SHA uvedených v `docs/RESEARCH.md`.
-6. **Vlastní nepřátelské případy:** přidat soubor do `tests/cases/` (formát viz existující; `"scope": "lang"` porovnává jen jazykové štítky, `"video"` jen video) nebo spustit harness s `--cases <soubor>`.
-7. **Odkazy:** raw URL beta JSON a 23 `imageURL` → HTTP 200 `image/png`, obsah shodný s `Badges/v2/` v uvedeném commitu.
-8. **Design / velikost / licence:** `design/preview/*.png`, `manifest.json`, `LICENSES.md`, `design/fonts/OFL.txt`.
+1. **Regrese main:** `git diff 5390b67 origin/main` prázdný; SHA-256 raw `main/badges.json` = `3b9c2463bce1c5ed2d28b89d133144b2eb5411354c4cb898c5ca924f57ec876d`.
+2. **Grafika beze změny:** `git diff 6a72d60 e721518 --stat -- Badges design` prázdný; `imageURL` míří na `a14e378`.
+3. **Reprodukovatelnost:** `npm ci` → `node tools/build.mjs --check` → `node tools/codex-cases-src.mjs` a `node tools/gen-cases.mjs` (soubory případů se nezmění).
+4. **Správnost:** `npm test` (dev) a `node tools/run-tests.mjs --nuvio 1.1.1`. Očekávaný výsledek: 1148/1151, 0 FAIL, limity S012, C23, C33.
+5. **Vaše případy samostatně:** `jjs -J-Dfile.encoding=UTF-8 tests/harness/nuvio-harness.js -- --config badges-beta.json --baseline baseline/badges-5390b67.json --no-perf --cases tests/cases/06-codex-audit.json` (`--cases` nyní přijímá soubor). Lze přidat vlastní soubor další volbou `--cases`.
+6. **Výkon (oddělený dlouhý běh):** `npm run test:perf` – brány beze změny (adversarial ≤ 0,25× v1 a ≤ 500 ms lokálně, typický ≤ 2× v1, škálování ≤ 3,0× na zdvojnásobení).
+7. **ICU:** `npm run test:icu` (Windows 10 1903+) – stejné vzory a kandidáti přes `uregex_*` ze systémové `icu.dll`, porovnání s JVM.
+8. **Odkazy:** neměnná beta URL a 23 `imageURL` → HTTP 200; obsah shodný s `badges-beta.json` / `Badges/v2/`.
 
-## Místa, kde čekám nejvíc kritiky (vědomé kompromisy)
-- Volné spojení jazyk→kanály (cesta B) – kvůli konvencím názvů (`Film.CZ.5.1`) je přípustné i mimo audio sekci → `Johnny English 2.0` (E088).
-- Druhá stopa bez kanálů jen za mezerou po kanálech (`Audio: CZ 5.1 EN`) se nepočítá (nerozlišitelné od úniku do dalšího pole) – konzervativní falešně negativní.
-- Lowercase `cz/en` mimo audio kontext záměrně ignorováno (domény, francouzské „en“).
-- Video změna V3 (ukotvení `\A`) – formálně mění chování jen pro vstupy obsahující `\n`, které Nuvio nikdy nepředá; harness to ověřuje paritou na všech variantách včetně `raw`.
-- Lokálně ověřeno jen na JDK 8 (stažení JDK 17 bylo v pracovním prostředí zablokováno); JDK 11/17 pokrývá CI. Android ICU neověřeno vůbec – jen omezení na společné konstrukce.
-- CI: selhání běhů #1–#3 byla jen výkonová (absolutní ms na sdíleném runneru); brána změněna na poměr ≤ 0,25× v1 + absolutní 2000 ms v CI – prosím posoudit, zda je to přijatelné (`docs/REPORT.md` §7).
-- Výkon: typický stream ~1,6× v1, dlouhý realistický popis 10 kB ~2,7× v1 (stále ~33 ms); všechny nepřátelské vstupy 25–300× rychlejší než v1.
+## Kde prosím o kritický pohled
+- **Změna politiky E078** (+ G0496/0499/0502/0526/0529/0532): plný název jazyka ve volném textu s mezerami se nespojuje s kanály (řeší konflikt s E088). Zdokumentováno v `BETA2_REPORT.md` §4; původní očekávání v `beta1Expect`.
+- **C33** ponecháno jako produktové rozhodnutí (vaše C34 vyžaduje opačné chování ve stejné situaci). Pokud preferujete C33 před C34, je nutné rozhodnutí o sloučení skupin cz-audio/en-audio.
+- **C23, S012** – zdůvodnění „neřešitelné bez upstreamu“ prosím ověřit (jsou-li řešitelné, jde o chybu, ne limit).
+- **Výkonové předtesty** (`firstChars`, `stopGuard`, předtest `LANG_ANY`) – tvrdím ekvivalenci množiny shod (každá zarážka/větev začíná znakem z třídy; pro ICU (?i) přidány ſ a K). Atomická skupina v T1 – tvrdím, že nemění výsledek (položka seznamu vždy končí oddělovačem). Ověřeno celou sadou, video paritou a ICU, nikoli formálním důkazem.
+- **ICU kontrola** – přehrávač (dvoufázový) se v ICU neověřuje; varianty s ICU normalizací běží v JVM. ICU 72.1 z Windows ≠ ICU konkrétního Androidu.
+- Velikost `badges-beta.json` 586 kB (beta.1 146 kB).
 
 ## Šablona verdiktu
 ```

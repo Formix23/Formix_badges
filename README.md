@@ -1,6 +1,6 @@
 # FORMIX Badges 2.0 – Cinema Premium Edition (BETA)
 
-> Tato větev (`v2-cinema-premium`) je **testovací**. Stav: **BETA / NEOVĚŘENO NA ZAŘÍZENÍ** – viz [STATUS.md](STATUS.md).
+> Tato větev (`v2-cinema-premium`) je **testovací**. Stav: **2.0.0-beta.2 – BETA / NEOVĚŘENO NA ZAŘÍZENÍ** – viz [STATUS.md](STATUS.md) a [docs/BETA2_REPORT.md](docs/BETA2_REPORT.md).
 > Stabilní verze zůstává beze změny na `main`.
 
 Balíček štítků (badges) pro **NuvioTV** – rozpoznává **český a anglický zvuk** (CZ / EN, 2.0 / 5.1 / 7.1), **české titulky** (CZ TIT), rozlišení, HDR/Dolby Vision a zdroj (REMUX … KINO RIP).
@@ -10,7 +10,8 @@ Balíček štítků (badges) pro **NuvioTV** – rozpoznává **český a anglic
 ## URL do Nuvio
 | | URL |
 |---|---|
-| **Beta 2.0** | `https://raw.githubusercontent.com/Formix23/Formix_badges/v2-cinema-premium/badges-beta.json` (neměnná adresa konkrétní verze: [docs/REPORT.md](docs/REPORT.md)) |
+| **Beta 2.0 (beta.2, neměnná)** | `https://raw.githubusercontent.com/Formix23/Formix_badges/e72151843b523a43cbe3080033051001f35212cc/badges-beta.json` |
+| Beta – nejnovější stav větve | `https://raw.githubusercontent.com/Formix23/Formix_badges/v2-cinema-premium/badges-beta.json` |
 | Stabilní (beze změny) | `https://raw.githubusercontent.com/Formix23/Formix_badges/main/badges.json` |
 
 Jak betu zapnout a jak se vrátit: **[docs/BETA_NAVOD.md](docs/BETA_NAVOD.md)** (Nastavení → Styl Fusion → URL odznaků Fusion).
@@ -25,7 +26,9 @@ Jak betu zapnout a jak se vrátit: **[docs/BETA_NAVOD.md](docs/BETA_NAVOD.md)** 
 ## Dokumentace
 | Dokument | Obsah |
 |---|---|
-| [docs/REPORT.md](docs/REPORT.md) | závěrečný report: URL, výsledky, limity |
+| [docs/BETA2_REPORT.md](docs/BETA2_REPORT.md) | **report beta.2**: nálezy auditu A1–A7, výsledky, limity, výkon, ICU, CI |
+| [docs/CODEX_AUDIT_BETA1.md](docs/CODEX_AUDIT_BETA1.md) | audit Codex beta.1 (verdikt FAIL) |
+| [docs/REPORT.md](docs/REPORT.md) | závěrečný report beta.1 (historie) |
 | [docs/DETECTION.md](docs/DETECTION.md) | jak detekce funguje, politiky, známé limity |
 | [docs/DESIGN.md](docs/DESIGN.md) | grafický systém, export, velikost, licence |
 | [docs/TESTING.md](docs/TESTING.md) | spuštění testů, harness, sady |
@@ -47,9 +50,15 @@ npm run render
 ```powershell
 npm test
 ```
+```powershell
+npm run test:perf
+```
+```powershell
+npm run test:icu
+```
 - `src/language-rules.mjs`, `src/filters.mjs` – zdroj pravidel; `badges-beta.json` je **generovaný**, ručně ho neupravujte.
 - `design/badge-system.mjs` – SVG design systém; `Badges/v2/` generované PNG.
-- `tests/` – harness nad skutečným `java.util.regex` + 1025 případů; výsledky `tests/results/SUMMARY.md`.
+- `tests/` – harness nad skutečným `java.util.regex` + 1151 případů (vč. 52 z auditu Codex); ICU kontrola `tools/icu-check.mjs`; výsledky `tests/results/SUMMARY.md`.
 
 ## Struktura
 ```
