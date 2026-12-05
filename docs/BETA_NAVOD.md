@@ -5,7 +5,7 @@
 ## URL beta balíčku
 Doporučená (neměnná, vždy přesně tato verze, nepostihne ji cache větve):
 ```text
-@@BETA_URL_IMMUTABLE@@
+https://raw.githubusercontent.com/Formix23/Formix_badges/ac82e0c174fe457293ab6496378f20e1c69ddf32/badges-beta.json
 ```
 Alternativa (vždy nejnovější stav testovací větve; GitHub ji může několik minut cachovat):
 ```text

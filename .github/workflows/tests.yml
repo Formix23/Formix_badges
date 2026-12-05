@@ -23,11 +23,11 @@ jobs:
           - { java: '17', nuvio: 'dev', nashorn: true, args: '' }
           - { java: '17', nuvio: '1.1.1', nashorn: true, args: '--nuvio 1.1.1 --no-perf' }
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: '20'
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: ${{ matrix.java }}
@@ -45,7 +45,13 @@ jobs:
           done
           echo "NASHORN_CP=$(ls "$PWD"/*.jar | paste -sd:)" >> "$GITHUB_ENV"
       - name: Testy
-        run: node tools/run-tests.mjs ${{ matrix.args }}
+        run: |
+          set -o pipefail
+          node tools/run-tests.mjs ${{ matrix.args }} 2>&1 | tee test-output.log && rc=0 || rc=$?
+          # Selhání a měření jako veřejné anotace (logy jobu jsou bez přihlášení nedostupné).
+          grep -E 'FAIL|COMPILE ERROR|neodpovídá|Exception' test-output.log | head -40 | sed 's/^ */::error title=Testy::/' || true
+          grep -E '^ *PERF ' test-output.log | head -20 | sed 's/^ */::notice title=Vykon::/' || true
+          exit $rc
       - name: Souhrn
         if: always()
         run: node tools/summarize.mjs && cat tests/results/SUMMARY.md >> "$GITHUB_STEP_SUMMARY"
