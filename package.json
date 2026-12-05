@@ -1,0 +1,17 @@
+{
+  "name": "formix-badges",
+  "version": "2.0.0-beta.1",
+  "private": true,
+  "description": "FORMIX Badges 2.0 – Cinema Premium Edition (Nuvio stream badge pack, CZ/EN audio + CZ titulky)",
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSES.md",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "gen": "node tools/gen-cases.mjs",
+    "render": "node tools/render-badges.mjs",
+    "test": "node tools/run-tests.mjs"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "2.6.2"
+  }
+}

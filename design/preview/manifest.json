@@ -1,0 +1,216 @@
+{
+  "renderer": "@resvg/resvg-js 2.6.2",
+  "font": "Barlow Semi Condensed (SIL OFL 1.1) – design/fonts",
+  "height": 120,
+  "count": 23,
+  "totalBytes": 820320,
+  "badges": [
+    {
+      "file": "Badges/v2/cz.png",
+      "text": "CZ",
+      "width": 321,
+      "height": 120,
+      "aspect": 2.675,
+      "bytes": 34226,
+      "sha256": "a097ce9aa76426683ec7846a000b7a344abfa4f50d065b789ae7a4cec8677265"
+    },
+    {
+      "file": "Badges/v2/cz_2_0.png",
+      "text": "CZ 2.0",
+      "width": 432,
+      "height": 120,
+      "aspect": 3.6,
+      "bytes": 39721,
+      "sha256": "455b9ef074312dda2172d2b2b2e4a12393602219030b5c5c1949c017d0c6d1be"
+    },
+    {
+      "file": "Badges/v2/cz_5_1.png",
+      "text": "CZ 5.1",
+      "width": 419,
+      "height": 120,
+      "aspect": 3.492,
+      "bytes": 38905,
+      "sha256": "11de56443f2b22d1142a13b74e9d59d1741b92806ba53a1e56f9d8d54979b4b7"
+    },
+    {
+      "file": "Badges/v2/cz_7_1.png",
+      "text": "CZ 7.1",
+      "width": 412,
+      "height": 120,
+      "aspect": 3.433,
+      "bytes": 38580,
+      "sha256": "bf856c37b9dad7e4c6c7222e3a9abefa9b899540a24bfd3a0e777554db660edc"
+    },
+    {
+      "file": "Badges/v2/en.png",
+      "text": "EN",
+      "width": 325,
+      "height": 120,
+      "aspect": 2.708,
+      "bytes": 37381,
+      "sha256": "b481bb590cf01dec3ef856c1098f91ef5bc9d2cfa41ce69d862d69db2c6e348f"
+    },
+    {
+      "file": "Badges/v2/en_2_0.png",
+      "text": "EN 2.0",
+      "width": 438,
+      "height": 120,
+      "aspect": 3.65,
+      "bytes": 43365,
+      "sha256": "105f64e134eeacfacd808a13f3b42453a41cf5b6e866a2771f9daeece8af9dfc"
+    },
+    {
+      "file": "Badges/v2/en_5_1.png",
+      "text": "EN 5.1",
+      "width": 425,
+      "height": 120,
+      "aspect": 3.542,
+      "bytes": 42309,
+      "sha256": "90f57c847b2ff68cf5570dafb8a48bfe10af5c2499aed3877e44b003e2fcdf7c"
+    },
+    {
+      "file": "Badges/v2/en_7_1.png",
+      "text": "EN 7.1",
+      "width": 418,
+      "height": 120,
+      "aspect": 3.483,
+      "bytes": 41946,
+      "sha256": "85ffca58c0560fa1089a618891e6027f559e9e83089fc7df4a45549f71fff3f5"
+    },
+    {
+      "file": "Badges/v2/cz_tit.png",
+      "text": "CZ TIT",
+      "width": 381,
+      "height": 120,
+      "aspect": 3.175,
+      "bytes": 31701,
+      "sha256": "ba5022e31b203e75879d7ebeb233b0bea06fa624f031f5b05354ba0f1b4393af"
+    },
+    {
+      "file": "Badges/v2/4k_ultra_hd.png",
+      "text": "4K",
+      "width": 279,
+      "height": 120,
+      "aspect": 2.325,
+      "bytes": 27445,
+      "sha256": "e6c215077f55a89c9aed089162a5b3d1c40b807a2234797a76c4f4a4f4c71060"
+    },
+    {
+      "file": "Badges/v2/1080p_full_hd.png",
+      "text": "1080p",
+      "width": 366,
+      "height": 120,
+      "aspect": 3.05,
+      "bytes": 32203,
+      "sha256": "d35417bff62db79a433c8e1f7230ffa78f3c15f036eafcfde88aaa79eb6cdb84"
+    },
+    {
+      "file": "Badges/v2/720p_hd.png",
+      "text": "720p",
+      "width": 337,
+      "height": 120,
+      "aspect": 2.808,
+      "bytes": 30915,
+      "sha256": "cf97d83e945c0c4eb542345562059f0fa4a39b8bfb8273bd829d34ffec93614d"
+    },
+    {
+      "file": "Badges/v2/480p_sd.png",
+      "text": "480p",
+      "width": 344,
+      "height": 120,
+      "aspect": 2.867,
+      "bytes": 30514,
+      "sha256": "7aaf8926c6c7d939b45e77323f3a4c537e30575547320a8e153c875f9aeae2e5"
+    },
+    {
+      "file": "Badges/v2/dolby_vision.png",
+      "text": "DOLBY VISION",
+      "width": 536,
+      "height": 120,
+      "aspect": 4.467,
+      "bytes": 40650,
+      "sha256": "927c93a62841e8af887784af1d0778cd14eda0944f4cafc71926d28ca9eb8811"
+    },
+    {
+      "file": "Badges/v2/hdr.png",
+      "text": "HDR",
+      "width": 311,
+      "height": 120,
+      "aspect": 2.592,
+      "bytes": 30864,
+      "sha256": "ca397bf87510a39e048ad00e331262dfe2381ae817f3573cb31c36264bf740ed"
+    },
+    {
+      "file": "Badges/v2/sdr.png",
+      "text": "SDR",
+      "width": 309,
+      "height": 120,
+      "aspect": 2.575,
+      "bytes": 29071,
+      "sha256": "e53558775281b723d4a1ef7ab2f2f148eaf1abc0592180bd9122ae28284fc44e"
+    },
+    {
+      "file": "Badges/v2/remux.png",
+      "text": "REMUX",
+      "width": 400,
+      "height": 120,
+      "aspect": 3.333,
+      "bytes": 35452,
+      "sha256": "5e956e96e2c0df5bf26056cb342527e53a264ed603b23d517b11ed8e80964d76"
+    },
+    {
+      "file": "Badges/v2/blu_ray_disc.png",
+      "text": "BLU-RAY",
+      "width": 463,
+      "height": 120,
+      "aspect": 3.858,
+      "bytes": 38436,
+      "sha256": "189d026e327ecb66e99826069d39ec4a27407ece759b92f6856bf83fa5296f03"
+    },
+    {
+      "file": "Badges/v2/web_dl.png",
+      "text": "WEB-DL",
+      "width": 438,
+      "height": 120,
+      "aspect": 3.65,
+      "bytes": 33879,
+      "sha256": "76edfb64148e8bbdb8e785e11ef5af46562589966ed3d6f708ece9063af38d91"
+    },
+    {
+      "file": "Badges/v2/webrip.png",
+      "text": "WEBRip",
+      "width": 426,
+      "height": 120,
+      "aspect": 3.55,
+      "bytes": 38548,
+      "sha256": "c3f6fd5d34d9ede6b5d6593d527fc01275b207ae1be5d0dd163f5aa448d887cc"
+    },
+    {
+      "file": "Badges/v2/hdtv.png",
+      "text": "HDTV",
+      "width": 353,
+      "height": 120,
+      "aspect": 2.942,
+      "bytes": 31311,
+      "sha256": "6aa8d773c025f5694c673872278d76d8d4be39530e0062d9234e0bf1c01a315b"
+    },
+    {
+      "file": "Badges/v2/dvd_rip.png",
+      "text": "DVD RIP",
+      "width": 429,
+      "height": 120,
+      "aspect": 3.575,
+      "bytes": 36222,
+      "sha256": "3b0255f18bdaf8ce89a8712d83cd6a10d9f2ace8c257da18f605eb7d4cb87ae2"
+    },
+    {
+      "file": "Badges/v2/kino_rip.png",
+      "text": "KINO RIP",
+      "width": 454,
+      "height": 120,
+      "aspect": 3.783,
+      "bytes": 36676,
+      "sha256": "44dc43584669aa19823b93fdc2af3c1420814e8ba810be08819f6cce25b5e703"
+    }
+  ]
+}

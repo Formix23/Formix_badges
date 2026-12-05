@@ -1,0 +1,21 @@
+{
+  "description": "Přehrávač Nuvio (dvoufázové párování): fáze 1 = playbackMatchText z dekodéru (kanály + kód + jméno jazyka zvolené stopy), fáze 2 = filename/název streamu pro skupiny, které fáze 1 nepokryla. Jméno jazyka závisí na locale zařízení (languageCodeToName).",
+  "cases": [
+    { "id": "P001", "category": "player", "scope": "lang", "player": { "info": { "audioCodec": "E-AC-3", "audioChannels": 6 }, "languages": ["cs", "Čeština"], "streamFilename": "Movie.2023.CZ.5.1.EN.7.1.mkv" }, "expect": ["CZ 5.1", "EN 7.1"] },
+    { "id": "P002", "category": "player", "scope": "lang", "player": { "info": { "audioCodec": "TrueHD", "audioChannels": 8 }, "languages": ["cze", "Czech"] }, "expect": ["CZ 7.1"] },
+    { "id": "P003", "category": "player", "scope": "lang", "player": { "info": { "audioCodec": "AAC", "audioChannels": 2 }, "languages": ["cs", "Čeština"] }, "expect": ["CZ 2.0"] },
+    { "id": "P004", "category": "player", "scope": "lang", "player": { "info": { "audioCodec": "AAC", "audioChannels": 1 }, "languages": ["cs", "Čeština"] }, "expect": ["CZ"] },
+    { "id": "P005", "category": "player", "scope": "lang", "player": { "info": { "audioCodec": "AC-3", "audioChannels": 3 }, "languages": ["ces", "Čeština"] }, "expect": ["CZ"] },
+    { "id": "P006", "category": "player", "scope": "lang", "player": { "info": { "audioCodec": "E-AC-3", "audioChannels": 6 }, "languages": ["en", "English"], "streamFilename": "Movie.2023.CZ.2.0.EN.5.1.mkv" }, "expect": ["EN 5.1", "CZ 2.0"] },
+    { "id": "P007", "category": "player", "scope": "lang", "player": { "info": { "audioCodec": "DTS", "audioChannels": 6 }, "languages": [], "streamFilename": "Movie.2023.CZ.5.1.mkv", "streamName": "Formix 1080p" }, "expect": ["CZ 5.1"] },
+    { "id": "P008", "category": "player", "scope": "lang", "player": { "info": { "audioCodec": "E-AC-3", "audioChannels": 6 }, "languages": ["eng", "Angličtina"] }, "expect": ["EN 5.1"] },
+    { "id": "P009", "category": "player", "scope": "lang", "player": { "info": { "audioCodec": "E-AC-3", "audioChannels": 6 }, "languages": ["und", "Unknown"] }, "expect": [] },
+    { "id": "P010", "category": "player", "scope": "lang", "player": { "info": { "audioCodec": "E-AC-3", "audioChannels": 6 }, "languages": ["sk", "Slovenčina"], "streamFilename": "Movie.2023.SK.5.1.CZ.5.1.mkv" }, "expect": ["CZ 5.1"] },
+    { "id": "P011", "category": "player", "scope": "lang", "player": { "info": { "audioCodec": "E-AC-3-JOC", "audioChannels": 8 }, "languages": ["cs", "Čeština"], "streamFilename": "Movie.Atmos.mkv" }, "expect": ["CZ 7.1"] },
+    { "id": "P012", "category": "player", "scope": "lang", "player": { "info": { "audioCodec": "AAC", "audioChannels": 2 }, "languages": ["cs", "Tschechisch"] }, "expect": ["CZ 2.0"] },
+    { "id": "P013", "category": "player", "scope": "lang", "player": { "info": { "audioCodec": "AAC", "audioChannels": 6 }, "languages": ["cs-CZ", "Čeština (Česko)"] }, "expect": ["CZ 5.1"] },
+    { "id": "P014", "category": "player", "scope": "lang", "player": { "info": {}, "languages": [], "streamFilename": "Movie.2023.CZ.titulky.mkv" }, "expect": ["CZ TIT"] },
+    { "id": "P015", "category": "player-video", "scope": "all", "player": { "info": { "videoCodec": "HEVC", "videoWidth": 3840, "videoHeight": 1600, "audioCodec": "E-AC-3-JOC", "audioChannels": 6, "hdr": ["DV", "HDR10"], "bitDepth": 10 }, "languages": ["cs", "Čeština"], "streamFilename": "Movie.2023.2160p.WEB-DL.DV.HDR.CZ.5.1.EN.7.1.mkv" }, "expect": ["4K Ultra HD", "Dolby Vision", "HDR", "WEB-DL", "CZ 5.1", "EN 7.1"] },
+    { "id": "P016", "category": "player-video", "scope": "all", "player": { "info": { "videoCodec": "AVC", "videoWidth": 1920, "videoHeight": 1080, "audioCodec": "AAC", "audioChannels": 2 }, "languages": ["en", "English"], "streamFilename": "Movie.2023.2160p.WEB-DL.mkv" }, "expect": ["1080p Full HD", "WEB-DL", "EN 2.0"], "note": "Fáze 1 (dekodér 1080p) pokryje skupinu resolution → 2160p z názvu souboru se ignoruje (chování Nuvio)." }
+  ]
+}

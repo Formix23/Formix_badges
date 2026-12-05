@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="463" height="120" viewBox="0 0 463 120">
+  <defs>
+    <linearGradient id="blu_ray_disc-body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2B1942"/><stop offset="0.48" stop-color="#140B22"/><stop offset="1" stop-color="#0C0816"/>
+    </linearGradient>
+    <linearGradient id="blu_ray_disc-chrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.3" stop-color="#C9C1D3"/><stop offset="0.52" stop-color="#5B5068"/><stop offset="0.78" stop-color="#EDE6F3"/><stop offset="1" stop-color="#8A7F9C"/>
+    </linearGradient>
+    <linearGradient id="blu_ray_disc-rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B9DAFF"/><stop offset="0.5" stop-color="#3E8EF0"/><stop offset="1" stop-color="#1F4E9C"/></linearGradient>
+    <linearGradient id="blu_ray_disc-acc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B9DAFF"/><stop offset="1" stop-color="#3E8EF0"/>
+    </linearGradient>
+    <linearGradient id="blu_ray_disc-gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.30"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="blu_ray_disc-text" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.46" stop-color="#F1EBF0"/><stop offset="0.56" stop-color="#BDB2C8"/><stop offset="1" stop-color="#ECE5F1"/>
+    </linearGradient>
+    <linearGradient id="blu_ray_disc-warntext" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.5" stop-color="#FFD9DC"/><stop offset="0.56" stop-color="#FF8F99"/><stop offset="1" stop-color="#FFE3E6"/>
+    </linearGradient>
+    <linearGradient id="blu_ray_disc-goldtext" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF4D6"/><stop offset="0.46" stop-color="#F6D08A"/><stop offset="0.56" stop-color="#C48A2E"/><stop offset="1" stop-color="#FFE2A0"/>
+    </linearGradient>
+    <linearGradient id="blu_ray_disc-metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.5" stop-color="#E4DDEA"/><stop offset="1" stop-color="#A99FB5"/>
+    </linearGradient>
+    <linearGradient id="blu_ray_disc-divider" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="0.5" stop-color="#E9E1F0" stop-opacity="0.85"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="blu_ray_disc-l1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF9BD2"/><stop offset="1" stop-color="#FFC15E"/></linearGradient>
+    <linearGradient id="blu_ray_disc-l2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D36BFF"/><stop offset="1" stop-color="#FF7AB8"/></linearGradient>
+    <linearGradient id="blu_ray_disc-l3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4FB2FF"/><stop offset="1" stop-color="#8A5CFF"/></linearGradient>
+    <radialGradient id="blu_ray_disc-underglow" cx="0.5" cy="1" r="0.6">
+      <stop offset="0" stop-color="#3E8EF0" stop-opacity="0.55"/><stop offset="1" stop-color="#3E8EF0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blu_ray_disc-halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#0C0816" stop-opacity="0.75"/><stop offset="1" stop-color="#0C0816" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="blu_ray_disc-flagshade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.18"/><stop offset="0.45" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="blu_ray_disc-flagfade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.62" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="blu_ray_disc-flagmask" maskUnits="userSpaceOnUse" x="0" y="0" width="463" height="120">
+      <rect x="4" y="4" width="118" height="112" fill="url(#blu_ray_disc-flagfade)"/>
+    </mask>
+    <clipPath id="blu_ray_disc-clip"><path d="M60 4 H403 A56 56 0 0 1 403 116 H60 A56 56 0 0 1 60 4 Z"/></clipPath>
+    <clipPath id="blu_ray_disc-flagclip"><path d="M60 10 H403 A50 50 0 0 1 403 110 H60 A50 50 0 0 1 60 10 Z"/></clipPath>
+    <filter id="blu_ray_disc-blur6" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="blu_ray_disc-blur3" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <filter id="blu_ray_disc-textshadow" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="1.6"/><feOffset dy="2.2" result="b"/>
+      <feFlood flood-color="#000000" flood-opacity="0.7"/><feComposite in2="b" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="blu_ray_disc-iconshadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2"/><feOffset dy="2" result="b"/>
+      <feFlood flood-color="#000000" flood-opacity="0.6"/><feComposite in2="b" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- tělo: černé sklo -->
+  <path d="M60 4 H403 A56 56 0 0 1 403 116 H60 A56 56 0 0 1 60 4 Z" fill="url(#blu_ray_disc-body)"/>
+  <g clip-path="url(#blu_ray_disc-clip)">
+    <!-- vnitřní záře podél obvodu a spodní podsvícení -->
+    <path d="M60 4 H403 A56 56 0 0 1 403 116 H60 A56 56 0 0 1 60 4 Z" fill="none" stroke="#3E8EF0" stroke-width="14" opacity="0.5" filter="url(#blu_ray_disc-blur6)"/>
+    <ellipse cx="231.5" cy="116" rx="191.1" ry="47.04" fill="url(#blu_ray_disc-underglow)"/>
+  </g>
+  
+  <!-- horní lesklý odlesk -->
+  <path d="M40.400000000000006 11 H422.6 A22.400000000000002 22.400000000000002 0 0 1 422.6 55.800000000000004 H40.400000000000006 A22.400000000000002 22.400000000000002 0 0 1 40.400000000000006 11 Z" fill="url(#blu_ray_disc-gloss)"/>
+  <!-- dvojitý rámeček: chrom + akcent -->
+  <path d="M60 4 H403 A56 56 0 0 1 403 116 H60 A56 56 0 0 1 60 4 Z" fill="none" stroke="url(#blu_ray_disc-chrome)" stroke-width="3.6"/>
+  <path d="M60 10 H403 A50 50 0 0 1 403 110 H60 A50 50 0 0 1 60 10 Z" fill="none" stroke="url(#blu_ray_disc-rim)" stroke-width="1.8" opacity="0.95"/>
+  <path d="M60 10 H403 A50 50 0 0 1 403 110 H60 A50 50 0 0 1 60 10 Z" fill="none" stroke="#3E8EF0" stroke-width="3" opacity="0.35" filter="url(#blu_ray_disc-blur3)"/>
+  
+    <g transform="translate(30 30) scale(0.9375)" filter="url(#blu_ray_disc-iconshadow)">
+      
+    <circle cx="32" cy="32" r="26" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="url(#blu_ray_disc-acc)" stroke-width="5"/>
+    <circle cx="32" cy="32" r="7" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="url(#blu_ray_disc-acc)" stroke-width="5"/>
+    <path d="M32 14 a18 18 0 0 1 18 18" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="url(#blu_ray_disc-acc)" stroke-width="4" opacity="0.6"/>
+    </g>
+  <!-- dělicí linka -->
+  <rect x="113" y="30" width="2.2" height="60" fill="url(#blu_ray_disc-divider)"/>
+  <!-- text -->
+  <text x="136" y="86.6" font-family="Barlow Semi Condensed" font-weight="800" font-size="76" letter-spacing="0.5" fill="url(#blu_ray_disc-text)" filter="url(#blu_ray_disc-textshadow)">BLU-RAY</text>
+</svg>

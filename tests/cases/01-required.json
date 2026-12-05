@@ -1,0 +1,33 @@
+{
+  "description": "Povinné regresní příklady z DEVELOPMENT_BRIEF.md §5. Syntetické vstupy. Výsledek je PŘESNÁ množina jazykových štítků (scope lang). Každý případ se testuje v několika variantách: description, title (+ name/addonName), řádky jako samostatná pole + spojený kandidát, surový kandidát.",
+  "cases": [
+    { "id": "R01", "category": "required", "scope": "lang", "text": "CZ titulky", "expect": ["CZ TIT"] },
+    { "id": "R02", "category": "required", "scope": "lang", "text": "EN audio / CZ titulky", "expect": ["EN", "CZ TIT"] },
+    { "id": "R03", "category": "required", "scope": "lang", "text": "Audio: EN 5.1 / Subtitles: CZ", "expect": ["EN 5.1", "CZ TIT"] },
+    { "id": "R04", "category": "required", "scope": "lang", "text": "Audio: CZ 5.1 / Subtitles: EN", "expect": ["CZ 5.1"] },
+    { "id": "R05", "category": "required", "scope": "lang", "text": "Audio: EN 5.1\nSubtitles: CZ", "expect": ["EN 5.1", "CZ TIT"] },
+    { "id": "R06", "category": "required", "scope": "lang", "text": "Audio: CZ\nSubs: EN", "expect": ["CZ"] },
+    { "id": "R07", "category": "required", "scope": "lang", "text": "Audio: CZ 5.1 / EN 2.0", "expect": ["CZ 5.1", "EN 2.0"] },
+    { "id": "R08", "category": "required", "scope": "lang", "text": "Audio: EN 5.1, CZ 2.0", "expect": ["EN 5.1", "CZ 2.0"] },
+    { "id": "R09", "category": "required", "scope": "lang", "text": "Audio: CZ / EN 5.1", "expect": ["CZ", "EN 5.1"] },
+    { "id": "R10", "category": "required", "scope": "lang", "text": "Audio: CZ 5.1 / EN", "expect": ["CZ 5.1", "EN"] },
+    { "id": "R11", "category": "required", "scope": "lang", "text": "🎧 🇬🇧 5.1 💬 🇨🇿", "expect": ["EN 5.1", "CZ TIT"] },
+    { "id": "R12", "category": "required", "scope": "lang", "text": "🎧 🇨🇿 5.1 💬 🇬🇧", "expect": ["CZ 5.1"] },
+    { "id": "R13", "category": "required", "scope": "lang", "text": "Český dabing", "expect": ["CZ"] },
+    { "id": "R14", "category": "required", "scope": "lang", "text": "CZ dabing + CZ titulky", "expect": ["CZ", "CZ TIT"] },
+    { "id": "R15", "category": "required", "scope": "lang", "text": "CZtit", "expect": ["CZ TIT"] },
+    { "id": "R16", "category": "required", "scope": "lang", "text": "Subtitles: 🇨🇿", "expect": ["CZ TIT"] },
+    { "id": "R17", "category": "required", "scope": "lang", "text": "Audio: cs 5.1", "expect": ["CZ 5.1"] },
+    { "id": "R18", "category": "required", "scope": "lang", "text": "Audio: CZ 5.1 GB", "expect": ["CZ"] },
+    { "id": "R19", "category": "required", "scope": "lang", "text": "EN subtitles", "expect": [] },
+    { "id": "R20", "category": "required", "scope": "lang", "text": "No CZ subtitles", "expect": [] },
+    { "id": "R21", "category": "required", "scope": "lang", "text": "bez CZ titulků", "expect": [] },
+    { "id": "R22", "category": "required", "scope": "lang", "text": "Audio: French / Subtitles: CZ", "expect": ["CZ TIT"] },
+    { "id": "R23", "category": "required", "scope": "lang", "text": "MULTI, DUAL AUDIO, 5.1 GB", "expect": [] },
+    { "id": "R24", "category": "required", "scope": "lang", "text": "Movie.CZ.5.1.EN.2.0", "expect": ["CZ 5.1", "EN 2.0"], "variants": ["description", "title", "filename", "raw"] },
+    { "id": "R25", "category": "required", "scope": "lang", "text": "Movie.EN.5.1.CZ.2.0", "expect": ["EN 5.1", "CZ 2.0"], "variants": ["description", "title", "filename", "raw"] },
+    { "id": "R26", "category": "required", "scope": "lang", "text": "Subtitles: CZ 5.1", "expect": ["CZ TIT"] },
+    { "id": "R27", "category": "required", "scope": "lang", "text": "Audio: CZ 5.1.2", "expect": ["CZ"] },
+    { "id": "R28", "category": "required", "scope": "lang", "text": "Audio: EN / 7.1 GB", "expect": ["EN"] }
+  ]
+}

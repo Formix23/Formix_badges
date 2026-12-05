@@ -1,0 +1,7526 @@
+{
+ "description": "GENEROVÁNO tools/gen-cases.mjs – neupravovat ručně. Očekávání odvozeno z konstrukce vstupu.",
+ "count": 817,
+ "cases": [
+  {
+   "id": "G0001",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: CZ 2.0",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0002",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: CZ 2,0",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0003",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 CZ 2ch",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0004",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 CZ 2 ch",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0005",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ CZ stereo",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0006",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: CZ DD+ Stereo",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0007",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: CZ (DTS-HD MA channels: 2)",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0008",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: CZ 5.1",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0009",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: CZ 5,1",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0010",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 CZ 6ch",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0011",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 CZ 6 channels",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0012",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ CZ channels: 6",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0013",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: CZ 7.1",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0014",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: CZ 7,1",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0015",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 CZ 8ch",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0016",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 CZ 8 channels",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0017",
+   "category": "gen-audio-generic",
+   "scope": "lang",
+   "text": "Audio: CZ",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0018",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: CZ 5.1.2",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0019",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: CZ 5.1 GB",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0020",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: CZ 5.1 Mbps",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0021",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: CZ 1080p",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0022",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: CZ 15.1",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0023",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: cz 2.0",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0024",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 cz 2,0",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0025",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 cz 2ch",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0026",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ cz 2 ch",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0027",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: cz DD+ stereo",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0028",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: cz (DTS-HD MA Stereo)",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0029",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: cz channels: 2",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0030",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: cz 5.1",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0031",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 cz 5,1",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0032",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 cz 6ch",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0033",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ cz 6 channels",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0034",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: cz DD+ channels: 6",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0035",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: cz 7.1",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0036",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 cz 7,1",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0037",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 cz 8ch",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0038",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ cz 8 channels",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0039",
+   "category": "gen-audio-generic",
+   "scope": "lang",
+   "text": "Audio: cz",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0040",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: cz 7.1.4",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0041",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: cz 7.1 GiB",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0042",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: cz 7.1 kbps",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0043",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: cz S01E02",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0044",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: cz 2160p",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0045",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 CZE 2.0",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0046",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 CZE 2,0",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0047",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ CZE 2ch",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0048",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: CZE DD+ 2 ch",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0049",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: CZE (DTS-HD MA stereo)",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0050",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: CZE Stereo",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0051",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: CZE channels: 2",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0052",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 CZE 5.1",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0053",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 CZE 5,1",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0054",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ CZE 6ch",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0055",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: CZE DD+ 6 channels",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0056",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: CZE (DTS-HD MA channels: 6)",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0057",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 CZE 7.1",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0058",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 CZE 7,1",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0059",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ CZE 8ch",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0060",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: CZE DD+ 8 channels",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0061",
+   "category": "gen-audio-generic",
+   "scope": "lang",
+   "text": "Audio: CZE",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0062",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: CZE 1.0",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0063",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: CZE 2.0 MB",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0064",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: CZE 448 kbps",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0065",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: CZE v2.0.1",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0066",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 ces 2.0",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0067",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ ces 2,0",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0068",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: ces DD+ 2ch",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0069",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: ces (DTS-HD MA 2 ch)",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0070",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: ces stereo",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0071",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: ces Stereo",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0072",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: ces channels: 2",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0073",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 ces 5.1",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0074",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ ces 5,1",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0075",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: ces DD+ 6ch",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0076",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: ces (DTS-HD MA 6 channels)",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0077",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: ces channels: 6",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0078",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 ces 7.1",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0079",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ ces 7,1",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0080",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: ces DD+ 8ch",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0081",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: ces (DTS-HD MA 8 channels)",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0082",
+   "category": "gen-audio-generic",
+   "scope": "lang",
+   "text": "Audio: ces",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0083",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: ces 5.1.2",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0084",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: ces 5.1 GB",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0085",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: ces 5.1 Mbps",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0086",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: ces 1080p",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0087",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: ces 15.1",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0088",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ cs 2.0",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0089",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: cs DD+ 2,0",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0090",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: cs (DTS-HD MA 2ch)",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0091",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: cs 2 ch",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0092",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: cs stereo",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0093",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: cs Stereo",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0094",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 cs channels: 2",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0095",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ cs 5.1",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0096",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: cs DD+ 5,1",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0097",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: cs (DTS-HD MA 6ch)",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0098",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: cs 6 channels",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0099",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: cs channels: 6",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0100",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ cs 7.1",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0101",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: cs DD+ 7,1",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0102",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: cs (DTS-HD MA 8ch)",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0103",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: cs 8 channels",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0104",
+   "category": "gen-audio-generic",
+   "scope": "lang",
+   "text": "Audio: cs",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0105",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: cs 7.1.4",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0106",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: cs 7.1 GiB",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0107",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: cs 7.1 kbps",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0108",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: cs S01E02",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0109",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: cs 2160p",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0110",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: Czech DD+ 2.0",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0111",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: Czech (DTS-HD MA 2,0)",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0112",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: Czech 2ch",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0113",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: Czech 2 ch",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0114",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: Czech stereo",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0115",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 Czech Stereo",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0116",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 Czech channels: 2",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0117",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: Czech DD+ 5.1",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0118",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: Czech (DTS-HD MA 5,1)",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0119",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: Czech 6ch",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0120",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: Czech 6 channels",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0121",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: Czech channels: 6",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0122",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: Czech DD+ 7.1",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0123",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: Czech (DTS-HD MA 7,1)",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0124",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: Czech 8ch",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0125",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: Czech 8 channels",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0126",
+   "category": "gen-audio-generic",
+   "scope": "lang",
+   "text": "Audio: Czech",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0127",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: Czech 1.0",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0128",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: Czech 2.0 MB",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0129",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: Czech 448 kbps",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0130",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: Czech v2.0.1",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0131",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: czech (DTS-HD MA 2.0)",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0132",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: czech 2,0",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0133",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: czech 2ch",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0134",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: czech 2 ch",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0135",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 czech stereo",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0136",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 czech Stereo",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0137",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ czech channels: 2",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0138",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: czech (DTS-HD MA 5.1)",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0139",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: czech 5,1",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0140",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: czech 6ch",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0141",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: czech 6 channels",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0142",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 czech channels: 6",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0143",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: czech (DTS-HD MA 7.1)",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0144",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: czech 7,1",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0145",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: czech 8ch",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0146",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: czech 8 channels",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0147",
+   "category": "gen-audio-generic",
+   "scope": "lang",
+   "text": "Audio: czech",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0148",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: czech 5.1.2",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0149",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: czech 5.1 GB",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0150",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: czech 5.1 Mbps",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0151",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: czech 1080p",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0152",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: czech 15.1",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0153",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: čeština 2.0",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0154",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: čeština 2,0",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0155",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: čeština 2ch",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0156",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 čeština 2 ch",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0157",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 čeština stereo",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0158",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ čeština Stereo",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0159",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: čeština DD+ channels: 2",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0160",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: čeština 5.1",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0161",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: čeština 5,1",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0162",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: čeština 6ch",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0163",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 čeština 6 channels",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0164",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 čeština channels: 6",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0165",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: čeština 7.1",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0166",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: čeština 7,1",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0167",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: čeština 8ch",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0168",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 čeština 8 channels",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0169",
+   "category": "gen-audio-generic",
+   "scope": "lang",
+   "text": "Audio: čeština",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0170",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: čeština 7.1.4",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0171",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: čeština 7.1 GiB",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0172",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: čeština 7.1 kbps",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0173",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: čeština S01E02",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0174",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: čeština 2160p",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0175",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: Čeština 2.0",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0176",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: Čeština 2,0",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0177",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 Čeština 2ch",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0178",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 Čeština 2 ch",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0179",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ Čeština stereo",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0180",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: Čeština DD+ Stereo",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0181",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: Čeština (DTS-HD MA channels: 2)",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0182",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: Čeština 5.1",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0183",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: Čeština 5,1",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0184",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 Čeština 6ch",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0185",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 Čeština 6 channels",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0186",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ Čeština channels: 6",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0187",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: Čeština 7.1",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0188",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: Čeština 7,1",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0189",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 Čeština 8ch",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0190",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 Čeština 8 channels",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0191",
+   "category": "gen-audio-generic",
+   "scope": "lang",
+   "text": "Audio: Čeština",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0192",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: Čeština 1.0",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0193",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: Čeština 2.0 MB",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0194",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: Čeština 448 kbps",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0195",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: Čeština v2.0.1",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0196",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: cestina 2.0",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0197",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 cestina 2,0",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0198",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 cestina 2ch",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0199",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ cestina 2 ch",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0200",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: cestina DD+ stereo",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0201",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: cestina (DTS-HD MA Stereo)",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0202",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: cestina channels: 2",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0203",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: cestina 5.1",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0204",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 cestina 5,1",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0205",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 cestina 6ch",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0206",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ cestina 6 channels",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0207",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: cestina DD+ channels: 6",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0208",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: cestina 7.1",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0209",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 cestina 7,1",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0210",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 cestina 8ch",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0211",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ cestina 8 channels",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0212",
+   "category": "gen-audio-generic",
+   "scope": "lang",
+   "text": "Audio: cestina",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0213",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: cestina 5.1.2",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0214",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: cestina 5.1 GB",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0215",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: cestina 5.1 Mbps",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0216",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: cestina 1080p",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0217",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: cestina 15.1",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0218",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 🇨🇿 2.0",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0219",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 🇨🇿 2,0",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0220",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ 🇨🇿 2ch",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0221",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: 🇨🇿 DD+ 2 ch",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0222",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: 🇨🇿 (DTS-HD MA stereo)",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0223",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: 🇨🇿 Stereo",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0224",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: 🇨🇿 channels: 2",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0225",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 🇨🇿 5.1",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0226",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 🇨🇿 5,1",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0227",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ 🇨🇿 6ch",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0228",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: 🇨🇿 DD+ 6 channels",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0229",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: 🇨🇿 (DTS-HD MA channels: 6)",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0230",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 🇨🇿 7.1",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0231",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 🇨🇿 7,1",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0232",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ 🇨🇿 8ch",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0233",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: 🇨🇿 DD+ 8 channels",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0234",
+   "category": "gen-audio-generic",
+   "scope": "lang",
+   "text": "Audio: 🇨🇿",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0235",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: 🇨🇿 7.1.4",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0236",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: 🇨🇿 7.1 GiB",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0237",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: 🇨🇿 7.1 kbps",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0238",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: 🇨🇿 S01E02",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0239",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: 🇨🇿 2160p",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0240",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 cs-CZ 2.0",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0241",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ cs-CZ 2,0",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0242",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: cs-CZ DD+ 2ch",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0243",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: cs-CZ (DTS-HD MA 2 ch)",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0244",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: cs-CZ stereo",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0245",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: cs-CZ Stereo",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0246",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: cs-CZ channels: 2",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0247",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 cs-CZ 5.1",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0248",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ cs-CZ 5,1",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0249",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: cs-CZ DD+ 6ch",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0250",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: cs-CZ (DTS-HD MA 6 channels)",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0251",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: cs-CZ channels: 6",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0252",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 cs-CZ 7.1",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0253",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ cs-CZ 7,1",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0254",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: cs-CZ DD+ 8ch",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0255",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: cs-CZ (DTS-HD MA 8 channels)",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0256",
+   "category": "gen-audio-generic",
+   "scope": "lang",
+   "text": "Audio: cs-CZ",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0257",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: cs-CZ 1.0",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0258",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: cs-CZ 2.0 MB",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0259",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: cs-CZ 448 kbps",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0260",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: cs-CZ v2.0.1",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0261",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: EN 2.0",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0262",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: EN 2,0",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0263",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 EN 2ch",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0264",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 EN 2 ch",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0265",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ EN stereo",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0266",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: EN DD+ Stereo",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0267",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: EN (DTS-HD MA channels: 2)",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0268",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: EN 5.1",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0269",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: EN 5,1",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0270",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 EN 6ch",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0271",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 EN 6 channels",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0272",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ EN channels: 6",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0273",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: EN 7.1",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0274",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: EN 7,1",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0275",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 EN 8ch",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0276",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 EN 8 channels",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0277",
+   "category": "gen-audio-generic",
+   "scope": "lang",
+   "text": "Audio: EN",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0278",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: EN 5.1.2",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0279",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: EN 5.1 GB",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0280",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: EN 5.1 Mbps",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0281",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: EN 1080p",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0282",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: EN 15.1",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0283",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: en 2.0",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0284",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 en 2,0",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0285",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 en 2ch",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0286",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ en 2 ch",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0287",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: en DD+ stereo",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0288",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: en (DTS-HD MA Stereo)",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0289",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: en channels: 2",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0290",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: en 5.1",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0291",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 en 5,1",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0292",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 en 6ch",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0293",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ en 6 channels",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0294",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: en DD+ channels: 6",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0295",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: en 7.1",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0296",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 en 7,1",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0297",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 en 8ch",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0298",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ en 8 channels",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0299",
+   "category": "gen-audio-generic",
+   "scope": "lang",
+   "text": "Audio: en",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0300",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: en 7.1.4",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0301",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: en 7.1 GiB",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0302",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: en 7.1 kbps",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0303",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: en S01E02",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0304",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: en 2160p",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0305",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 ENG 2.0",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0306",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 ENG 2,0",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0307",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ ENG 2ch",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0308",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: ENG DD+ 2 ch",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0309",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: ENG (DTS-HD MA stereo)",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0310",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: ENG Stereo",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0311",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: ENG channels: 2",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0312",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 ENG 5.1",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0313",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 ENG 5,1",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0314",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ ENG 6ch",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0315",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: ENG DD+ 6 channels",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0316",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: ENG (DTS-HD MA channels: 6)",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0317",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 ENG 7.1",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0318",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 ENG 7,1",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0319",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ ENG 8ch",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0320",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: ENG DD+ 8 channels",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0321",
+   "category": "gen-audio-generic",
+   "scope": "lang",
+   "text": "Audio: ENG",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0322",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: ENG 1.0",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0323",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: ENG 2.0 MB",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0324",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: ENG 448 kbps",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0325",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: ENG v2.0.1",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0326",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 English 2.0",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0327",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ English 2,0",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0328",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: English DD+ 2ch",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0329",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: English (DTS-HD MA 2 ch)",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0330",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: English stereo",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0331",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: English Stereo",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0332",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: English channels: 2",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0333",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 English 5.1",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0334",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ English 5,1",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0335",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: English DD+ 6ch",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0336",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: English (DTS-HD MA 6 channels)",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0337",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: English channels: 6",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0338",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 English 7.1",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0339",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ English 7,1",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0340",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: English DD+ 8ch",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0341",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: English (DTS-HD MA 8 channels)",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0342",
+   "category": "gen-audio-generic",
+   "scope": "lang",
+   "text": "Audio: English",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0343",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: English 5.1.2",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0344",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: English 5.1 GB",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0345",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: English 5.1 Mbps",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0346",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: English 1080p",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0347",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: English 15.1",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0348",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ english 2.0",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0349",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: english DD+ 2,0",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0350",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: english (DTS-HD MA 2ch)",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0351",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: english 2 ch",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0352",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: english stereo",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0353",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: english Stereo",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0354",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 english channels: 2",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0355",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ english 5.1",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0356",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: english DD+ 5,1",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0357",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: english (DTS-HD MA 6ch)",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0358",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: english 6 channels",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0359",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: english channels: 6",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0360",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ english 7.1",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0361",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: english DD+ 7,1",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0362",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: english (DTS-HD MA 8ch)",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0363",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: english 8 channels",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0364",
+   "category": "gen-audio-generic",
+   "scope": "lang",
+   "text": "Audio: english",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0365",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: english 7.1.4",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0366",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: english 7.1 GiB",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0367",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: english 7.1 kbps",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0368",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: english S01E02",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0369",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: english 2160p",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0370",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: angličtina DD+ 2.0",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0371",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: angličtina (DTS-HD MA 2,0)",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0372",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: angličtina 2ch",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0373",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: angličtina 2 ch",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0374",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: angličtina stereo",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0375",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 angličtina Stereo",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0376",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 angličtina channels: 2",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0377",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: angličtina DD+ 5.1",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0378",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: angličtina (DTS-HD MA 5,1)",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0379",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: angličtina 6ch",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0380",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: angličtina 6 channels",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0381",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: angličtina channels: 6",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0382",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: angličtina DD+ 7.1",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0383",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: angličtina (DTS-HD MA 7,1)",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0384",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: angličtina 8ch",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0385",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: angličtina 8 channels",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0386",
+   "category": "gen-audio-generic",
+   "scope": "lang",
+   "text": "Audio: angličtina",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0387",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: angličtina 1.0",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0388",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: angličtina 2.0 MB",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0389",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: angličtina 448 kbps",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0390",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: angličtina v2.0.1",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0391",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: 🇬🇧 (DTS-HD MA 2.0)",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0392",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: 🇬🇧 2,0",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0393",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: 🇬🇧 2ch",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0394",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: 🇬🇧 2 ch",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0395",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 🇬🇧 stereo",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0396",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 🇬🇧 Stereo",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0397",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ 🇬🇧 channels: 2",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0398",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: 🇬🇧 (DTS-HD MA 5.1)",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0399",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: 🇬🇧 5,1",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0400",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: 🇬🇧 6ch",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0401",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: 🇬🇧 6 channels",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0402",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 🇬🇧 channels: 6",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0403",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: 🇬🇧 (DTS-HD MA 7.1)",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0404",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: 🇬🇧 7,1",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0405",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: 🇬🇧 8ch",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0406",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: 🇬🇧 8 channels",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0407",
+   "category": "gen-audio-generic",
+   "scope": "lang",
+   "text": "Audio: 🇬🇧",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0408",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: 🇬🇧 5.1.2",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0409",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: 🇬🇧 5.1 GB",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0410",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: 🇬🇧 5.1 Mbps",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0411",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: 🇬🇧 1080p",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0412",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: 🇬🇧 15.1",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0413",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: 🇺🇸 2.0",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0414",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: 🇺🇸 2,0",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0415",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: 🇺🇸 2ch",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0416",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 🇺🇸 2 ch",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0417",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 🇺🇸 stereo",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0418",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ 🇺🇸 Stereo",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0419",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: 🇺🇸 DD+ channels: 2",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0420",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: 🇺🇸 5.1",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0421",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: 🇺🇸 5,1",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0422",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: 🇺🇸 6ch",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0423",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 🇺🇸 6 channels",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0424",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 🇺🇸 channels: 6",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0425",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: 🇺🇸 7.1",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0426",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: 🇺🇸 7,1",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0427",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: 🇺🇸 8ch",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0428",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 🇺🇸 8 channels",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0429",
+   "category": "gen-audio-generic",
+   "scope": "lang",
+   "text": "Audio: 🇺🇸",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0430",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: 🇺🇸 7.1.4",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0431",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: 🇺🇸 7.1 GiB",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0432",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: 🇺🇸 7.1 kbps",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0433",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: 🇺🇸 S01E02",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0434",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: 🇺🇸 2160p",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0435",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: en-US 2.0",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0436",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: en-US 2,0",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0437",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 en-US 2ch",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0438",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 en-US 2 ch",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0439",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ en-US stereo",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0440",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: en-US DD+ Stereo",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0441",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: en-US (DTS-HD MA channels: 2)",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0442",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: en-US 5.1",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0443",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: en-US 5,1",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0444",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 en-US 6ch",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0445",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 en-US 6 channels",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0446",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ en-US channels: 6",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0447",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: en-US 7.1",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0448",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: en-US 7,1",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0449",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 en-US 8ch",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0450",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 en-US 8 channels",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0451",
+   "category": "gen-audio-generic",
+   "scope": "lang",
+   "text": "Audio: en-US",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0452",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: en-US 1.0",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0453",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: en-US 2.0 MB",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0454",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: en-US 448 kbps",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0455",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: en-US v2.0.1",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0456",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: en-GB 2.0",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0457",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 en-GB 2,0",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0458",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 en-GB 2ch",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0459",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ en-GB 2 ch",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0460",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: en-GB DD+ stereo",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0461",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: en-GB (DTS-HD MA Stereo)",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0462",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Zvuk: en-GB channels: 2",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0463",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: en-GB 5.1",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0464",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 en-GB 5,1",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0465",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 en-GB 6ch",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0466",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ en-GB 6 channels",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0467",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "Audio: en-GB DD+ channels: 6",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0468",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "audio: en-GB 7.1",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0469",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🎧 en-GB 7,1",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0470",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🔊 en-GB 8ch",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0471",
+   "category": "gen-audio-labeled",
+   "scope": "lang",
+   "text": "🗣️ en-GB 8 channels",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0472",
+   "category": "gen-audio-generic",
+   "scope": "lang",
+   "text": "Audio: en-GB",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0473",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: en-GB 5.1.2",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0474",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: en-GB 5.1 GB",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0475",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: en-GB 5.1 Mbps",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0476",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: en-GB 1080p",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0477",
+   "category": "gen-audio-nondisplay",
+   "scope": "lang",
+   "text": "Audio: en-GB 15.1",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0478",
+   "category": "gen-free-adjacent",
+   "scope": "lang",
+   "text": "Film (2021) CZ 2.0 1080p",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0479",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie.2021.1080p.WEB-DL.CZ.DDP2.0.H.264-GRP.mkv",
+   "expect": [
+    "CZ 2.0"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0480",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie_2021_CZ_2_0_x265.mkv",
+   "expect": [
+    "CZ 2.0"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0481",
+   "category": "gen-free-adjacent",
+   "scope": "lang",
+   "text": "Film (2021) CZ 5.1 1080p",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0482",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie.2021.1080p.WEB-DL.CZ.DDP5.1.H.264-GRP.mkv",
+   "expect": [
+    "CZ 5.1"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0483",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie_2021_CZ_5_1_x265.mkv",
+   "expect": [
+    "CZ 5.1"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0484",
+   "category": "gen-free-adjacent",
+   "scope": "lang",
+   "text": "Film (2021) CZ 7.1 1080p",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0485",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie.2021.1080p.WEB-DL.CZ.DDP7.1.H.264-GRP.mkv",
+   "expect": [
+    "CZ 7.1"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0486",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie_2021_CZ_7_1_x265.mkv",
+   "expect": [
+    "CZ 7.1"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0487",
+   "category": "gen-free-adjacent",
+   "scope": "lang",
+   "text": "Film (2021) CZE 2.0 1080p",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0488",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie.2021.1080p.WEB-DL.CZE.DDP2.0.H.264-GRP.mkv",
+   "expect": [
+    "CZ 2.0"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0489",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie_2021_CZE_2_0_x265.mkv",
+   "expect": [
+    "CZ 2.0"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0490",
+   "category": "gen-free-adjacent",
+   "scope": "lang",
+   "text": "Film (2021) CZE 5.1 1080p",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0491",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie.2021.1080p.WEB-DL.CZE.DDP5.1.H.264-GRP.mkv",
+   "expect": [
+    "CZ 5.1"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0492",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie_2021_CZE_5_1_x265.mkv",
+   "expect": [
+    "CZ 5.1"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0493",
+   "category": "gen-free-adjacent",
+   "scope": "lang",
+   "text": "Film (2021) CZE 7.1 1080p",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0494",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie.2021.1080p.WEB-DL.CZE.DDP7.1.H.264-GRP.mkv",
+   "expect": [
+    "CZ 7.1"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0495",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie_2021_CZE_7_1_x265.mkv",
+   "expect": [
+    "CZ 7.1"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0496",
+   "category": "gen-free-adjacent",
+   "scope": "lang",
+   "text": "Film (2021) Czech 2.0 1080p",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0497",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie.2021.1080p.WEB-DL.Czech.DDP2.0.H.264-GRP.mkv",
+   "expect": [
+    "CZ 2.0"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0498",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie_2021_Czech_2_0_x265.mkv",
+   "expect": [
+    "CZ 2.0"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0499",
+   "category": "gen-free-adjacent",
+   "scope": "lang",
+   "text": "Film (2021) Czech 5.1 1080p",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0500",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie.2021.1080p.WEB-DL.Czech.DDP5.1.H.264-GRP.mkv",
+   "expect": [
+    "CZ 5.1"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0501",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie_2021_Czech_5_1_x265.mkv",
+   "expect": [
+    "CZ 5.1"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0502",
+   "category": "gen-free-adjacent",
+   "scope": "lang",
+   "text": "Film (2021) Czech 7.1 1080p",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0503",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie.2021.1080p.WEB-DL.Czech.DDP7.1.H.264-GRP.mkv",
+   "expect": [
+    "CZ 7.1"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0504",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie_2021_Czech_7_1_x265.mkv",
+   "expect": [
+    "CZ 7.1"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0505",
+   "category": "gen-free-adjacent",
+   "scope": "lang",
+   "text": "Film (2021) 🇨🇿 2.0 1080p",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0506",
+   "category": "gen-free-adjacent",
+   "scope": "lang",
+   "text": "Film (2021) 🇨🇿 5.1 1080p",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0507",
+   "category": "gen-free-adjacent",
+   "scope": "lang",
+   "text": "Film (2021) 🇨🇿 7.1 1080p",
+   "expect": [
+    "CZ 7.1"
+   ]
+  },
+  {
+   "id": "G0508",
+   "category": "gen-free-adjacent",
+   "scope": "lang",
+   "text": "Film (2021) EN 2.0 1080p",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0509",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie.2021.1080p.WEB-DL.EN.DDP2.0.H.264-GRP.mkv",
+   "expect": [
+    "EN 2.0"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0510",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie_2021_EN_2_0_x265.mkv",
+   "expect": [
+    "EN 2.0"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0511",
+   "category": "gen-free-adjacent",
+   "scope": "lang",
+   "text": "Film (2021) EN 5.1 1080p",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0512",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie.2021.1080p.WEB-DL.EN.DDP5.1.H.264-GRP.mkv",
+   "expect": [
+    "EN 5.1"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0513",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie_2021_EN_5_1_x265.mkv",
+   "expect": [
+    "EN 5.1"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0514",
+   "category": "gen-free-adjacent",
+   "scope": "lang",
+   "text": "Film (2021) EN 7.1 1080p",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0515",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie.2021.1080p.WEB-DL.EN.DDP7.1.H.264-GRP.mkv",
+   "expect": [
+    "EN 7.1"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0516",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie_2021_EN_7_1_x265.mkv",
+   "expect": [
+    "EN 7.1"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0517",
+   "category": "gen-free-adjacent",
+   "scope": "lang",
+   "text": "Film (2021) ENG 2.0 1080p",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0518",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie.2021.1080p.WEB-DL.ENG.DDP2.0.H.264-GRP.mkv",
+   "expect": [
+    "EN 2.0"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0519",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie_2021_ENG_2_0_x265.mkv",
+   "expect": [
+    "EN 2.0"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0520",
+   "category": "gen-free-adjacent",
+   "scope": "lang",
+   "text": "Film (2021) ENG 5.1 1080p",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0521",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie.2021.1080p.WEB-DL.ENG.DDP5.1.H.264-GRP.mkv",
+   "expect": [
+    "EN 5.1"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0522",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie_2021_ENG_5_1_x265.mkv",
+   "expect": [
+    "EN 5.1"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0523",
+   "category": "gen-free-adjacent",
+   "scope": "lang",
+   "text": "Film (2021) ENG 7.1 1080p",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0524",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie.2021.1080p.WEB-DL.ENG.DDP7.1.H.264-GRP.mkv",
+   "expect": [
+    "EN 7.1"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0525",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie_2021_ENG_7_1_x265.mkv",
+   "expect": [
+    "EN 7.1"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0526",
+   "category": "gen-free-adjacent",
+   "scope": "lang",
+   "text": "Film (2021) English 2.0 1080p",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0527",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie.2021.1080p.WEB-DL.English.DDP2.0.H.264-GRP.mkv",
+   "expect": [
+    "EN 2.0"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0528",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie_2021_English_2_0_x265.mkv",
+   "expect": [
+    "EN 2.0"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0529",
+   "category": "gen-free-adjacent",
+   "scope": "lang",
+   "text": "Film (2021) English 5.1 1080p",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0530",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie.2021.1080p.WEB-DL.English.DDP5.1.H.264-GRP.mkv",
+   "expect": [
+    "EN 5.1"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0531",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie_2021_English_5_1_x265.mkv",
+   "expect": [
+    "EN 5.1"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0532",
+   "category": "gen-free-adjacent",
+   "scope": "lang",
+   "text": "Film (2021) English 7.1 1080p",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0533",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie.2021.1080p.WEB-DL.English.DDP7.1.H.264-GRP.mkv",
+   "expect": [
+    "EN 7.1"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0534",
+   "category": "gen-filename",
+   "scope": "lang",
+   "text": "Movie_2021_English_7_1_x265.mkv",
+   "expect": [
+    "EN 7.1"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0535",
+   "category": "gen-free-adjacent",
+   "scope": "lang",
+   "text": "Film (2021) 🇬🇧 2.0 1080p",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0536",
+   "category": "gen-free-adjacent",
+   "scope": "lang",
+   "text": "Film (2021) 🇬🇧 5.1 1080p",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0537",
+   "category": "gen-free-adjacent",
+   "scope": "lang",
+   "text": "Film (2021) 🇬🇧 7.1 1080p",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0538",
+   "category": "gen-free-adjacent",
+   "scope": "lang",
+   "text": "Film (2021) 🇺🇸 2.0 1080p",
+   "expect": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0539",
+   "category": "gen-free-adjacent",
+   "scope": "lang",
+   "text": "Film (2021) 🇺🇸 5.1 1080p",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0540",
+   "category": "gen-free-adjacent",
+   "scope": "lang",
+   "text": "Film (2021) 🇺🇸 7.1 1080p",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0541",
+   "category": "gen-filename-generic",
+   "scope": "lang",
+   "text": "Movie.2020.CZ.1080p.BluRay.x264-GRP.mkv",
+   "expect": [
+    "CZ"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0542",
+   "category": "gen-filename-generic",
+   "scope": "lang",
+   "text": "Movie.2020.CZE.1080p.BluRay.x264-GRP.mkv",
+   "expect": [
+    "CZ"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0543",
+   "category": "gen-filename-generic",
+   "scope": "lang",
+   "text": "Movie.2020.EN.1080p.BluRay.x264-GRP.mkv",
+   "expect": [
+    "EN"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0544",
+   "category": "gen-filename-generic",
+   "scope": "lang",
+   "text": "Movie.2020.ENG.1080p.BluRay.x264-GRP.mkv",
+   "expect": [
+    "EN"
+   ],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0545",
+   "category": "gen-filename-generic",
+   "scope": "lang",
+   "text": "Movie.2020.cz.1080p.BluRay.x264-GRP.mkv",
+   "expect": [],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0546",
+   "category": "gen-filename-generic",
+   "scope": "lang",
+   "text": "Movie.2020.en.1080p.BluRay.x264-GRP.mkv",
+   "expect": [],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0547",
+   "category": "gen-free-insufficient",
+   "scope": "lang",
+   "text": "Film (2021) CZ 1080p WEB-DL",
+   "expect": []
+  },
+  {
+   "id": "G0548",
+   "category": "gen-free-insufficient",
+   "scope": "lang",
+   "text": "Film (2021) EN 1080p WEB-DL",
+   "expect": []
+  },
+  {
+   "id": "G0549",
+   "category": "gen-free-insufficient",
+   "scope": "lang",
+   "text": "Film (2021) Czech 1080p WEB-DL",
+   "expect": []
+  },
+  {
+   "id": "G0550",
+   "category": "gen-free-insufficient",
+   "scope": "lang",
+   "text": "Film (2021) English 1080p WEB-DL",
+   "expect": []
+  },
+  {
+   "id": "G0551",
+   "category": "gen-free-insufficient",
+   "scope": "lang",
+   "text": "Film (2021) ENG 1080p WEB-DL",
+   "expect": []
+  },
+  {
+   "id": "G0552",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: CZE 2.0 / ENG 2.0",
+   "expect": [
+    "CZ 2.0",
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0553",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: English 2.0, Czech 2.0",
+   "expect": [
+    "CZ 2.0",
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0554",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: 🇨🇿 2.0 + 🇬🇧 5.1",
+   "expect": [
+    "CZ 2.0",
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0555",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: 🇺🇸 2.0 & CZ 5.1",
+   "expect": [
+    "CZ 5.1",
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0556",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: CZE 2.0 • EN 7.1",
+   "expect": [
+    "CZ 2.0",
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0557",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: ENG 2.0 | Czech 7.1",
+   "expect": [
+    "CZ 7.1",
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0558",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: 🇨🇿 2.0\nEnglish",
+   "expect": [
+    "CZ 2.0"
+   ]
+  },
+  {
+   "id": "G0559",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: 🇬🇧 2.0 / CZ",
+   "expect": [
+    "CZ",
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0560",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: CZE 5.1, 🇺🇸 2.0",
+   "expect": [
+    "CZ 5.1",
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0561",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: EN 5.1 + Czech 2.0",
+   "expect": [
+    "CZ 2.0",
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0562",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: 🇨🇿 5.1 & ENG 5.1",
+   "expect": [
+    "CZ 5.1",
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0563",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: English 5.1 • CZ 5.1",
+   "expect": [
+    "CZ 5.1",
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0564",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: CZE 5.1 | 🇬🇧 7.1",
+   "expect": [
+    "CZ 5.1",
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0565",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: 🇺🇸 5.1\nCzech 7.1",
+   "expect": [
+    "CZ 7.1",
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0566",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: 🇨🇿 5.1 / EN",
+   "expect": [
+    "CZ 5.1",
+    "EN"
+   ]
+  },
+  {
+   "id": "G0567",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: ENG 5.1, CZ",
+   "expect": [
+    "CZ",
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0568",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: CZE 7.1 + English 2.0",
+   "expect": [
+    "CZ 7.1",
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0569",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: 🇬🇧 7.1 & Czech 2.0",
+   "expect": [
+    "CZ 2.0",
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0570",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: 🇨🇿 7.1 • 🇺🇸 5.1",
+   "expect": [
+    "CZ 7.1",
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0571",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: EN 7.1 | CZ 5.1",
+   "expect": [
+    "CZ 5.1",
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0572",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: CZE 7.1\nENG 7.1",
+   "expect": [
+    "CZ 7.1",
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0573",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: English 7.1 / Czech 7.1",
+   "expect": [
+    "CZ 7.1",
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0574",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: 🇨🇿 7.1, 🇬🇧",
+   "expect": [
+    "CZ 7.1",
+    "EN"
+   ]
+  },
+  {
+   "id": "G0575",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: 🇺🇸 7.1 + CZ",
+   "expect": [
+    "CZ",
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0576",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: CZE & EN 2.0",
+   "expect": [
+    "CZ",
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0577",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: ENG • Czech 2.0",
+   "expect": [
+    "CZ 2.0",
+    "EN"
+   ]
+  },
+  {
+   "id": "G0578",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: 🇨🇿 | English 5.1",
+   "expect": [
+    "CZ",
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0579",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: 🇬🇧\nCZ 5.1",
+   "expect": [
+    "CZ 5.1",
+    "EN"
+   ]
+  },
+  {
+   "id": "G0580",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: CZE / 🇺🇸 7.1",
+   "expect": [
+    "CZ",
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0581",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: EN, Czech 7.1",
+   "expect": [
+    "CZ 7.1",
+    "EN"
+   ]
+  },
+  {
+   "id": "G0582",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: 🇨🇿 + ENG",
+   "expect": [
+    "CZ",
+    "EN"
+   ]
+  },
+  {
+   "id": "G0583",
+   "category": "gen-two-tracks",
+   "scope": "lang",
+   "text": "Audio: English & CZ",
+   "expect": [
+    "CZ",
+    "EN"
+   ]
+  },
+  {
+   "id": "G0584",
+   "category": "gen-same-lang",
+   "scope": "lang",
+   "text": "Audio: CZ 5.1 / CZ 2.0",
+   "expect": [
+    "CZ 2.0",
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0585",
+   "category": "gen-same-lang",
+   "scope": "lang",
+   "text": "Audio: EN 7.1, EN 5.1, EN 2.0",
+   "expect": [
+    "EN 2.0",
+    "EN 5.1",
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0586",
+   "category": "gen-same-lang",
+   "scope": "lang",
+   "text": "Audio: CZ 5.1, CZ (komentář)",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0587",
+   "category": "gen-same-lang",
+   "scope": "lang",
+   "text": "Audio: CZ / CZ 5.1",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0588",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "Subtitles: CZ",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0589",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "💬 CZ",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0590",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "CZ titulky",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0591",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "SUB CZ",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0592",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "Subtitles: English (SDH), CZ",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0593",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "Subs: EN, cz",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0594",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "Titulky: cz",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0595",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "cz subtitles",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0596",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "🗨️ cz",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0597",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "Subtitles: Czech",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0598",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "💬 Czech",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0599",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "Czech titulky",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0600",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "SUB Czech",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0601",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "Subtitles: English (SDH), Czech",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0602",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "Subs: EN, čeština",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0603",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "Titulky: čeština",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0604",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "čeština subtitles",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0605",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "🗨️ čeština",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0606",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "Subtitles: české",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0607",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "💬 české",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0608",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "české titulky",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0609",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "SUB české",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0610",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "Subtitles: English (SDH), české",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0611",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "Subs: EN, ceske",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0612",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "Titulky: ceske",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0613",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "ceske subtitles",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0614",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "🗨️ ceske",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0615",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "Subtitles: 🇨🇿",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0616",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "💬 🇨🇿",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0617",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "🇨🇿 titulky",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0618",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "SUB 🇨🇿",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0619",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "Subtitles: English (SDH), 🇨🇿",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0620",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "Subs: EN, cs",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0621",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "Titulky: cs",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0622",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "cs subtitles",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0623",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "🗨️ cs",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0624",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "Subtitles: CZE",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0625",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "💬 CZE",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0626",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "CZE titulky",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0627",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "SUB CZE",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0628",
+   "category": "gen-sub-cz",
+   "scope": "lang",
+   "text": "Subtitles: English (SDH), CZE",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0629",
+   "category": "gen-sub-en-only",
+   "scope": "lang",
+   "text": "Subtitles: EN",
+   "expect": []
+  },
+  {
+   "id": "G0630",
+   "category": "gen-sub-en-only",
+   "scope": "lang",
+   "text": "EN subtitles",
+   "expect": []
+  },
+  {
+   "id": "G0631",
+   "category": "gen-sub-en-only",
+   "scope": "lang",
+   "text": "💬 EN",
+   "expect": []
+  },
+  {
+   "id": "G0632",
+   "category": "gen-sub-en-only",
+   "scope": "lang",
+   "text": "Subtitles: ENG",
+   "expect": []
+  },
+  {
+   "id": "G0633",
+   "category": "gen-sub-en-only",
+   "scope": "lang",
+   "text": "ENG subtitles",
+   "expect": []
+  },
+  {
+   "id": "G0634",
+   "category": "gen-sub-en-only",
+   "scope": "lang",
+   "text": "💬 ENG",
+   "expect": []
+  },
+  {
+   "id": "G0635",
+   "category": "gen-sub-en-only",
+   "scope": "lang",
+   "text": "Subtitles: English",
+   "expect": []
+  },
+  {
+   "id": "G0636",
+   "category": "gen-sub-en-only",
+   "scope": "lang",
+   "text": "English subtitles",
+   "expect": []
+  },
+  {
+   "id": "G0637",
+   "category": "gen-sub-en-only",
+   "scope": "lang",
+   "text": "💬 English",
+   "expect": []
+  },
+  {
+   "id": "G0638",
+   "category": "gen-sub-en-only",
+   "scope": "lang",
+   "text": "Subtitles: 🇬🇧",
+   "expect": []
+  },
+  {
+   "id": "G0639",
+   "category": "gen-sub-en-only",
+   "scope": "lang",
+   "text": "🇬🇧 subtitles",
+   "expect": []
+  },
+  {
+   "id": "G0640",
+   "category": "gen-sub-en-only",
+   "scope": "lang",
+   "text": "💬 🇬🇧",
+   "expect": []
+  },
+  {
+   "id": "G0641",
+   "category": "gen-sub-en-only",
+   "scope": "lang",
+   "text": "Subtitles: en",
+   "expect": []
+  },
+  {
+   "id": "G0642",
+   "category": "gen-sub-en-only",
+   "scope": "lang",
+   "text": "en subtitles",
+   "expect": []
+  },
+  {
+   "id": "G0643",
+   "category": "gen-sub-en-only",
+   "scope": "lang",
+   "text": "💬 en",
+   "expect": []
+  },
+  {
+   "id": "G0644",
+   "category": "gen-audio-subs",
+   "scope": "lang",
+   "text": "Audio: CZ 5.1 / Subtitles: CZ",
+   "expect": [
+    "CZ 5.1",
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0645",
+   "category": "gen-subs-audio",
+   "scope": "lang",
+   "text": "Subtitles: CZ / Audio: CZ 5.1",
+   "expect": [
+    "CZ 5.1",
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0646",
+   "category": "gen-audio-subs",
+   "scope": "lang",
+   "text": "Audio: CZ 5.1 | Subtitles: EN",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0647",
+   "category": "gen-subs-audio",
+   "scope": "lang",
+   "text": "Subtitles: EN | Audio: CZ 5.1",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0648",
+   "category": "gen-audio-subs",
+   "scope": "lang",
+   "text": "Audio: CZ 5.1\nSubtitles: EN, CZ",
+   "expect": [
+    "CZ 5.1",
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0649",
+   "category": "gen-subs-audio",
+   "scope": "lang",
+   "text": "Subtitles: EN, CZ\nAudio: CZ 5.1",
+   "expect": [
+    "CZ 5.1",
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0650",
+   "category": "gen-audio-subs",
+   "scope": "lang",
+   "text": "Audio: CZ 5.1 Subtitles: 🇨🇿",
+   "expect": [
+    "CZ 5.1",
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0651",
+   "category": "gen-subs-audio",
+   "scope": "lang",
+   "text": "Subtitles: 🇨🇿 Audio: CZ 5.1",
+   "expect": [
+    "CZ 5.1",
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0652",
+   "category": "gen-audio-subs",
+   "scope": "lang",
+   "text": "Audio: CZ 5.1 • Subtitles: none",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0653",
+   "category": "gen-subs-audio",
+   "scope": "lang",
+   "text": "Subtitles: none • Audio: CZ 5.1",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0654",
+   "category": "gen-audio-subs",
+   "scope": "lang",
+   "text": "Audio: EN 5.1 — Subtitles: CZ",
+   "expect": [
+    "CZ TIT",
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0655",
+   "category": "gen-subs-audio",
+   "scope": "lang",
+   "text": "Subtitles: CZ — Audio: EN 5.1",
+   "expect": [
+    "CZ TIT",
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0656",
+   "category": "gen-audio-subs",
+   "scope": "lang",
+   "text": "Audio: EN 5.1 / Subtitles: EN",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0657",
+   "category": "gen-subs-audio",
+   "scope": "lang",
+   "text": "Subtitles: EN / Audio: EN 5.1",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0658",
+   "category": "gen-audio-subs",
+   "scope": "lang",
+   "text": "Audio: EN 5.1 | Subtitles: EN, CZ",
+   "expect": [
+    "CZ TIT",
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0659",
+   "category": "gen-subs-audio",
+   "scope": "lang",
+   "text": "Subtitles: EN, CZ | Audio: EN 5.1",
+   "expect": [
+    "CZ TIT",
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0660",
+   "category": "gen-audio-subs",
+   "scope": "lang",
+   "text": "Audio: EN 5.1\nSubtitles: 🇨🇿",
+   "expect": [
+    "CZ TIT",
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0661",
+   "category": "gen-subs-audio",
+   "scope": "lang",
+   "text": "Subtitles: 🇨🇿\nAudio: EN 5.1",
+   "expect": [
+    "CZ TIT",
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0662",
+   "category": "gen-audio-subs",
+   "scope": "lang",
+   "text": "Audio: EN 5.1 Subtitles: none",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0663",
+   "category": "gen-subs-audio",
+   "scope": "lang",
+   "text": "Subtitles: none Audio: EN 5.1",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0664",
+   "category": "gen-audio-subs",
+   "scope": "lang",
+   "text": "Audio: EN 7.1, CZ 2.0 • Subtitles: CZ",
+   "expect": [
+    "CZ 2.0",
+    "CZ TIT",
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0665",
+   "category": "gen-subs-audio",
+   "scope": "lang",
+   "text": "Subtitles: CZ • Audio: EN 7.1, CZ 2.0",
+   "expect": [
+    "CZ 2.0",
+    "CZ TIT",
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0666",
+   "category": "gen-audio-subs",
+   "scope": "lang",
+   "text": "Audio: EN 7.1, CZ 2.0 — Subtitles: EN",
+   "expect": [
+    "CZ 2.0",
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0667",
+   "category": "gen-subs-audio",
+   "scope": "lang",
+   "text": "Subtitles: EN — Audio: EN 7.1, CZ 2.0",
+   "expect": [
+    "CZ 2.0",
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0668",
+   "category": "gen-audio-subs",
+   "scope": "lang",
+   "text": "Audio: EN 7.1, CZ 2.0 / Subtitles: EN, CZ",
+   "expect": [
+    "CZ 2.0",
+    "CZ TIT",
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0669",
+   "category": "gen-subs-audio",
+   "scope": "lang",
+   "text": "Subtitles: EN, CZ / Audio: EN 7.1, CZ 2.0",
+   "expect": [
+    "CZ 2.0",
+    "CZ TIT",
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0670",
+   "category": "gen-audio-subs",
+   "scope": "lang",
+   "text": "Audio: EN 7.1, CZ 2.0 | Subtitles: 🇨🇿",
+   "expect": [
+    "CZ 2.0",
+    "CZ TIT",
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0671",
+   "category": "gen-subs-audio",
+   "scope": "lang",
+   "text": "Subtitles: 🇨🇿 | Audio: EN 7.1, CZ 2.0",
+   "expect": [
+    "CZ 2.0",
+    "CZ TIT",
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0672",
+   "category": "gen-audio-subs",
+   "scope": "lang",
+   "text": "Audio: EN 7.1, CZ 2.0\nSubtitles: none",
+   "expect": [
+    "CZ 2.0",
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0673",
+   "category": "gen-subs-audio",
+   "scope": "lang",
+   "text": "Subtitles: none\nAudio: EN 7.1, CZ 2.0",
+   "expect": [
+    "CZ 2.0",
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0674",
+   "category": "gen-audio-subs",
+   "scope": "lang",
+   "text": "Audio: French Subtitles: CZ",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0675",
+   "category": "gen-subs-audio",
+   "scope": "lang",
+   "text": "Subtitles: CZ Audio: French",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0676",
+   "category": "gen-audio-subs",
+   "scope": "lang",
+   "text": "Audio: French • Subtitles: EN",
+   "expect": []
+  },
+  {
+   "id": "G0677",
+   "category": "gen-subs-audio",
+   "scope": "lang",
+   "text": "Subtitles: EN • Audio: French",
+   "expect": []
+  },
+  {
+   "id": "G0678",
+   "category": "gen-audio-subs",
+   "scope": "lang",
+   "text": "Audio: French — Subtitles: EN, CZ",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0679",
+   "category": "gen-subs-audio",
+   "scope": "lang",
+   "text": "Subtitles: EN, CZ — Audio: French",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0680",
+   "category": "gen-audio-subs",
+   "scope": "lang",
+   "text": "Audio: French / Subtitles: 🇨🇿",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0681",
+   "category": "gen-subs-audio",
+   "scope": "lang",
+   "text": "Subtitles: 🇨🇿 / Audio: French",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0682",
+   "category": "gen-audio-subs",
+   "scope": "lang",
+   "text": "Audio: French | Subtitles: none",
+   "expect": []
+  },
+  {
+   "id": "G0683",
+   "category": "gen-subs-audio",
+   "scope": "lang",
+   "text": "Subtitles: none | Audio: French",
+   "expect": []
+  },
+  {
+   "id": "G0684",
+   "category": "gen-audio-subs",
+   "scope": "lang",
+   "text": "Audio: CZ\nSubtitles: CZ",
+   "expect": [
+    "CZ",
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0685",
+   "category": "gen-subs-audio",
+   "scope": "lang",
+   "text": "Subtitles: CZ\nAudio: CZ",
+   "expect": [
+    "CZ",
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0686",
+   "category": "gen-audio-subs",
+   "scope": "lang",
+   "text": "Audio: CZ Subtitles: EN",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0687",
+   "category": "gen-subs-audio",
+   "scope": "lang",
+   "text": "Subtitles: EN Audio: CZ",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0688",
+   "category": "gen-audio-subs",
+   "scope": "lang",
+   "text": "Audio: CZ • Subtitles: EN, CZ",
+   "expect": [
+    "CZ",
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0689",
+   "category": "gen-subs-audio",
+   "scope": "lang",
+   "text": "Subtitles: EN, CZ • Audio: CZ",
+   "expect": [
+    "CZ",
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0690",
+   "category": "gen-audio-subs",
+   "scope": "lang",
+   "text": "Audio: CZ — Subtitles: 🇨🇿",
+   "expect": [
+    "CZ",
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0691",
+   "category": "gen-subs-audio",
+   "scope": "lang",
+   "text": "Subtitles: 🇨🇿 — Audio: CZ",
+   "expect": [
+    "CZ",
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0692",
+   "category": "gen-audio-subs",
+   "scope": "lang",
+   "text": "Audio: CZ / Subtitles: none",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0693",
+   "category": "gen-subs-audio",
+   "scope": "lang",
+   "text": "Subtitles: none / Audio: CZ",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0694",
+   "category": "gen-audio-subs",
+   "scope": "lang",
+   "text": "Audio: EN | Subtitles: CZ",
+   "expect": [
+    "CZ TIT",
+    "EN"
+   ]
+  },
+  {
+   "id": "G0695",
+   "category": "gen-subs-audio",
+   "scope": "lang",
+   "text": "Subtitles: CZ | Audio: EN",
+   "expect": [
+    "CZ TIT",
+    "EN"
+   ]
+  },
+  {
+   "id": "G0696",
+   "category": "gen-audio-subs",
+   "scope": "lang",
+   "text": "Audio: EN\nSubtitles: EN",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0697",
+   "category": "gen-subs-audio",
+   "scope": "lang",
+   "text": "Subtitles: EN\nAudio: EN",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0698",
+   "category": "gen-audio-subs",
+   "scope": "lang",
+   "text": "Audio: EN Subtitles: EN, CZ",
+   "expect": [
+    "CZ TIT",
+    "EN"
+   ]
+  },
+  {
+   "id": "G0699",
+   "category": "gen-subs-audio",
+   "scope": "lang",
+   "text": "Subtitles: EN, CZ Audio: EN",
+   "expect": [
+    "CZ TIT",
+    "EN"
+   ]
+  },
+  {
+   "id": "G0700",
+   "category": "gen-audio-subs",
+   "scope": "lang",
+   "text": "Audio: EN • Subtitles: 🇨🇿",
+   "expect": [
+    "CZ TIT",
+    "EN"
+   ]
+  },
+  {
+   "id": "G0701",
+   "category": "gen-subs-audio",
+   "scope": "lang",
+   "text": "Subtitles: 🇨🇿 • Audio: EN",
+   "expect": [
+    "CZ TIT",
+    "EN"
+   ]
+  },
+  {
+   "id": "G0702",
+   "category": "gen-audio-subs",
+   "scope": "lang",
+   "text": "Audio: EN — Subtitles: none",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0703",
+   "category": "gen-subs-audio",
+   "scope": "lang",
+   "text": "Subtitles: none — Audio: EN",
+   "expect": [
+    "EN"
+   ]
+  },
+  {
+   "id": "G0704",
+   "category": "gen-emoji",
+   "scope": "lang",
+   "text": "🎧 🇨🇿 5.1 💬 🇨🇿",
+   "expect": [
+    "CZ 5.1",
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0705",
+   "category": "gen-emoji",
+   "scope": "lang",
+   "text": "🔊 🇨🇿 5.1 | 💬 🇨🇿 | 📦 4.2 GB",
+   "expect": [
+    "CZ 5.1",
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0706",
+   "category": "gen-emoji",
+   "scope": "lang",
+   "text": "🎧 🇨🇿 5.1 💬 🇬🇧",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0707",
+   "category": "gen-emoji",
+   "scope": "lang",
+   "text": "🔊 🇨🇿 5.1 | 💬 🇬🇧 | 📦 4.2 GB",
+   "expect": [
+    "CZ 5.1"
+   ]
+  },
+  {
+   "id": "G0708",
+   "category": "gen-emoji",
+   "scope": "lang",
+   "text": "🎧 🇨🇿 5.1 💬 🇬🇧 🇨🇿",
+   "expect": [
+    "CZ 5.1",
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0709",
+   "category": "gen-emoji",
+   "scope": "lang",
+   "text": "🔊 🇨🇿 5.1 | 💬 🇬🇧 🇨🇿 | 📦 4.2 GB",
+   "expect": [
+    "CZ 5.1",
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0710",
+   "category": "gen-emoji",
+   "scope": "lang",
+   "text": "🎧 🇬🇧 7.1 💬 🇨🇿",
+   "expect": [
+    "CZ TIT",
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0711",
+   "category": "gen-emoji",
+   "scope": "lang",
+   "text": "🔊 🇬🇧 7.1 | 💬 🇨🇿 | 📦 4.2 GB",
+   "expect": [
+    "CZ TIT",
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0712",
+   "category": "gen-emoji",
+   "scope": "lang",
+   "text": "🎧 🇬🇧 7.1 💬 🇬🇧",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0713",
+   "category": "gen-emoji",
+   "scope": "lang",
+   "text": "🔊 🇬🇧 7.1 | 💬 🇬🇧 | 📦 4.2 GB",
+   "expect": [
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0714",
+   "category": "gen-emoji",
+   "scope": "lang",
+   "text": "🎧 🇬🇧 7.1 💬 🇬🇧 🇨🇿",
+   "expect": [
+    "CZ TIT",
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0715",
+   "category": "gen-emoji",
+   "scope": "lang",
+   "text": "🔊 🇬🇧 7.1 | 💬 🇬🇧 🇨🇿 | 📦 4.2 GB",
+   "expect": [
+    "CZ TIT",
+    "EN 7.1"
+   ]
+  },
+  {
+   "id": "G0716",
+   "category": "gen-emoji",
+   "scope": "lang",
+   "text": "🎧 🇨🇿 💬 🇨🇿",
+   "expect": [
+    "CZ",
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0717",
+   "category": "gen-emoji",
+   "scope": "lang",
+   "text": "🔊 🇨🇿 | 💬 🇨🇿 | 📦 4.2 GB",
+   "expect": [
+    "CZ",
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0718",
+   "category": "gen-emoji",
+   "scope": "lang",
+   "text": "🎧 🇨🇿 💬 🇬🇧",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0719",
+   "category": "gen-emoji",
+   "scope": "lang",
+   "text": "🔊 🇨🇿 | 💬 🇬🇧 | 📦 4.2 GB",
+   "expect": [
+    "CZ"
+   ]
+  },
+  {
+   "id": "G0720",
+   "category": "gen-emoji",
+   "scope": "lang",
+   "text": "🎧 🇨🇿 💬 🇬🇧 🇨🇿",
+   "expect": [
+    "CZ",
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0721",
+   "category": "gen-emoji",
+   "scope": "lang",
+   "text": "🔊 🇨🇿 | 💬 🇬🇧 🇨🇿 | 📦 4.2 GB",
+   "expect": [
+    "CZ",
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0722",
+   "category": "gen-emoji",
+   "scope": "lang",
+   "text": "🎧 🇨🇿 5.1 🇬🇧 2.0 💬 🇨🇿",
+   "expect": [
+    "CZ 5.1",
+    "CZ TIT",
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0723",
+   "category": "gen-emoji",
+   "scope": "lang",
+   "text": "🔊 🇨🇿 5.1 🇬🇧 2.0 | 💬 🇨🇿 | 📦 4.2 GB",
+   "expect": [
+    "CZ 5.1",
+    "CZ TIT",
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0724",
+   "category": "gen-emoji",
+   "scope": "lang",
+   "text": "🎧 🇨🇿 5.1 🇬🇧 2.0 💬 🇬🇧",
+   "expect": [
+    "CZ 5.1",
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0725",
+   "category": "gen-emoji",
+   "scope": "lang",
+   "text": "🔊 🇨🇿 5.1 🇬🇧 2.0 | 💬 🇬🇧 | 📦 4.2 GB",
+   "expect": [
+    "CZ 5.1",
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0726",
+   "category": "gen-emoji",
+   "scope": "lang",
+   "text": "🎧 🇨🇿 5.1 🇬🇧 2.0 💬 🇬🇧 🇨🇿",
+   "expect": [
+    "CZ 5.1",
+    "CZ TIT",
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0727",
+   "category": "gen-emoji",
+   "scope": "lang",
+   "text": "🔊 🇨🇿 5.1 🇬🇧 2.0 | 💬 🇬🇧 🇨🇿 | 📦 4.2 GB",
+   "expect": [
+    "CZ 5.1",
+    "CZ TIT",
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "G0728",
+   "category": "gen-emoji",
+   "scope": "lang",
+   "text": "🎧 🇫🇷 5.1 💬 🇨🇿",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0729",
+   "category": "gen-emoji",
+   "scope": "lang",
+   "text": "🔊 🇫🇷 5.1 | 💬 🇨🇿 | 📦 4.2 GB",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0730",
+   "category": "gen-emoji",
+   "scope": "lang",
+   "text": "🎧 🇫🇷 5.1 💬 🇬🇧",
+   "expect": []
+  },
+  {
+   "id": "G0731",
+   "category": "gen-emoji",
+   "scope": "lang",
+   "text": "🔊 🇫🇷 5.1 | 💬 🇬🇧 | 📦 4.2 GB",
+   "expect": []
+  },
+  {
+   "id": "G0732",
+   "category": "gen-emoji",
+   "scope": "lang",
+   "text": "🎧 🇫🇷 5.1 💬 🇬🇧 🇨🇿",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0733",
+   "category": "gen-emoji",
+   "scope": "lang",
+   "text": "🔊 🇫🇷 5.1 | 💬 🇬🇧 🇨🇿 | 📦 4.2 GB",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0734",
+   "category": "gen-neg",
+   "scope": "lang",
+   "text": "No CZ subtitles",
+   "expect": []
+  },
+  {
+   "id": "G0735",
+   "category": "gen-neg",
+   "scope": "lang",
+   "text": "without CZ subs",
+   "expect": []
+  },
+  {
+   "id": "G0736",
+   "category": "gen-neg",
+   "scope": "lang",
+   "text": "bez CZ titulků",
+   "expect": []
+  },
+  {
+   "id": "G0737",
+   "category": "gen-neg",
+   "scope": "lang",
+   "text": "CZ subtitles unavailable",
+   "expect": []
+  },
+  {
+   "id": "G0738",
+   "category": "gen-neg",
+   "scope": "lang",
+   "text": "CZ titulky nejsou",
+   "expect": []
+  },
+  {
+   "id": "G0739",
+   "category": "gen-forced",
+   "scope": "lang",
+   "text": "Subtitles: CZ (forced)",
+   "expect": []
+  },
+  {
+   "id": "G0740",
+   "category": "gen-forced",
+   "scope": "lang",
+   "text": "Subtitles: CZ forced, CZ",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0741",
+   "category": "gen-neg",
+   "scope": "lang",
+   "text": "No Czech subtitles",
+   "expect": []
+  },
+  {
+   "id": "G0742",
+   "category": "gen-neg",
+   "scope": "lang",
+   "text": "without Czech subs",
+   "expect": []
+  },
+  {
+   "id": "G0743",
+   "category": "gen-neg",
+   "scope": "lang",
+   "text": "bez Czech titulků",
+   "expect": []
+  },
+  {
+   "id": "G0744",
+   "category": "gen-neg",
+   "scope": "lang",
+   "text": "Czech subtitles unavailable",
+   "expect": []
+  },
+  {
+   "id": "G0745",
+   "category": "gen-neg",
+   "scope": "lang",
+   "text": "Czech titulky nejsou",
+   "expect": []
+  },
+  {
+   "id": "G0746",
+   "category": "gen-forced",
+   "scope": "lang",
+   "text": "Subtitles: Czech (forced)",
+   "expect": []
+  },
+  {
+   "id": "G0747",
+   "category": "gen-forced",
+   "scope": "lang",
+   "text": "Subtitles: Czech forced, Czech",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0748",
+   "category": "gen-neg",
+   "scope": "lang",
+   "text": "No české subtitles",
+   "expect": []
+  },
+  {
+   "id": "G0749",
+   "category": "gen-neg",
+   "scope": "lang",
+   "text": "without české subs",
+   "expect": []
+  },
+  {
+   "id": "G0750",
+   "category": "gen-neg",
+   "scope": "lang",
+   "text": "bez české titulků",
+   "expect": []
+  },
+  {
+   "id": "G0751",
+   "category": "gen-neg",
+   "scope": "lang",
+   "text": "české subtitles unavailable",
+   "expect": []
+  },
+  {
+   "id": "G0752",
+   "category": "gen-neg",
+   "scope": "lang",
+   "text": "české titulky nejsou",
+   "expect": []
+  },
+  {
+   "id": "G0753",
+   "category": "gen-forced",
+   "scope": "lang",
+   "text": "Subtitles: české (forced)",
+   "expect": []
+  },
+  {
+   "id": "G0754",
+   "category": "gen-forced",
+   "scope": "lang",
+   "text": "Subtitles: české forced, české",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0755",
+   "category": "gen-neg",
+   "scope": "lang",
+   "text": "No cz subtitles",
+   "expect": []
+  },
+  {
+   "id": "G0756",
+   "category": "gen-neg",
+   "scope": "lang",
+   "text": "without cz subs",
+   "expect": []
+  },
+  {
+   "id": "G0757",
+   "category": "gen-neg",
+   "scope": "lang",
+   "text": "bez cz titulků",
+   "expect": []
+  },
+  {
+   "id": "G0758",
+   "category": "gen-neg",
+   "scope": "lang",
+   "text": "cz subtitles unavailable",
+   "expect": []
+  },
+  {
+   "id": "G0759",
+   "category": "gen-neg",
+   "scope": "lang",
+   "text": "cz titulky nejsou",
+   "expect": []
+  },
+  {
+   "id": "G0760",
+   "category": "gen-forced",
+   "scope": "lang",
+   "text": "Subtitles: cz (forced)",
+   "expect": []
+  },
+  {
+   "id": "G0761",
+   "category": "gen-forced",
+   "scope": "lang",
+   "text": "Subtitles: cz forced, cz",
+   "expect": [
+    "CZ TIT"
+   ]
+  },
+  {
+   "id": "G0762",
+   "category": "gen-neg",
+   "scope": "lang",
+   "text": "No CZ audio",
+   "expect": []
+  },
+  {
+   "id": "G0763",
+   "category": "gen-neg",
+   "scope": "lang",
+   "text": "bez CZ dabingu",
+   "expect": []
+  },
+  {
+   "id": "G0764",
+   "category": "gen-neg",
+   "scope": "lang",
+   "text": "Audio: EN 5.1 / no CZ subtitles",
+   "expect": [
+    "EN 5.1"
+   ]
+  },
+  {
+   "id": "G0765",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Czechoslovakia 2.0",
+   "expect": []
+  },
+  {
+   "id": "G0766",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Movie.Czechoslovakia.2021.2.0.mkv",
+   "expect": [],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0767",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Audio: Czechoslovakia 2.0",
+   "expect": []
+  },
+  {
+   "id": "G0768",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Encanto 5.1",
+   "expect": []
+  },
+  {
+   "id": "G0769",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Movie.Encanto.2021.5.1.mkv",
+   "expect": [],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0770",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Audio: Encanto 5.1",
+   "expect": []
+  },
+  {
+   "id": "G0771",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Tenet 7.1",
+   "expect": []
+  },
+  {
+   "id": "G0772",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Movie.Tenet.2021.7.1.mkv",
+   "expect": [],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0773",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Audio: Tenet 7.1",
+   "expect": []
+  },
+  {
+   "id": "G0774",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Benz 2.0",
+   "expect": []
+  },
+  {
+   "id": "G0775",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Movie.Benz.2021.2.0.mkv",
+   "expect": [],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0776",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Audio: Benz 2.0",
+   "expect": []
+  },
+  {
+   "id": "G0777",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Kristen 5.1",
+   "expect": []
+  },
+  {
+   "id": "G0778",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Movie.Kristen.2021.5.1.mkv",
+   "expect": [],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0779",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Audio: Kristen 5.1",
+   "expect": []
+  },
+  {
+   "id": "G0780",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Czar 7.1",
+   "expect": []
+  },
+  {
+   "id": "G0781",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Movie.Czar.2021.7.1.mkv",
+   "expect": [],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0782",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Audio: Czar 7.1",
+   "expect": []
+  },
+  {
+   "id": "G0783",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Enemy 2.0",
+   "expect": []
+  },
+  {
+   "id": "G0784",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Movie.Enemy.2021.2.0.mkv",
+   "expect": [],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0785",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Audio: Enemy 2.0",
+   "expect": []
+  },
+  {
+   "id": "G0786",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Zen 5.1",
+   "expect": []
+  },
+  {
+   "id": "G0787",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Movie.Zen.2021.5.1.mkv",
+   "expect": [],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0788",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Audio: Zen 5.1",
+   "expect": []
+  },
+  {
+   "id": "G0789",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Glitzen 7.1",
+   "expect": []
+  },
+  {
+   "id": "G0790",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Movie.Glitzen.2021.7.1.mkv",
+   "expect": [],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0791",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Audio: Glitzen 7.1",
+   "expect": []
+  },
+  {
+   "id": "G0792",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Lenz 2.0",
+   "expect": []
+  },
+  {
+   "id": "G0793",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Movie.Lenz.2021.2.0.mkv",
+   "expect": [],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0794",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Audio: Lenz 2.0",
+   "expect": []
+  },
+  {
+   "id": "G0795",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Penguin 5.1",
+   "expect": []
+  },
+  {
+   "id": "G0796",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Movie.Penguin.2021.5.1.mkv",
+   "expect": [],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0797",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Audio: Penguin 5.1",
+   "expect": []
+  },
+  {
+   "id": "G0798",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Encore 7.1",
+   "expect": []
+  },
+  {
+   "id": "G0799",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Movie.Encore.2021.7.1.mkv",
+   "expect": [],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0800",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Audio: Encore 7.1",
+   "expect": []
+  },
+  {
+   "id": "G0801",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Czernobyl 2.0",
+   "expect": []
+  },
+  {
+   "id": "G0802",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Movie.Czernobyl.2021.2.0.mkv",
+   "expect": [],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0803",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Audio: Czernobyl 2.0",
+   "expect": []
+  },
+  {
+   "id": "G0804",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Gen 5.1",
+   "expect": []
+  },
+  {
+   "id": "G0805",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Movie.Gen.2021.5.1.mkv",
+   "expect": [],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0806",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Audio: Gen 5.1",
+   "expect": []
+  },
+  {
+   "id": "G0807",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Golden 7.1",
+   "expect": []
+  },
+  {
+   "id": "G0808",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Movie.Golden.2021.7.1.mkv",
+   "expect": [],
+   "variants": [
+    "description",
+    "filename",
+    "raw"
+   ]
+  },
+  {
+   "id": "G0809",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Audio: Golden 7.1",
+   "expect": []
+  },
+  {
+   "id": "G0810",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Disponible en 5.1 et en stéréo",
+   "expect": []
+  },
+  {
+   "id": "G0811",
+   "category": "gen-words",
+   "scope": "lang",
+   "text": "Película en 5.1",
+   "expect": []
+  },
+  {
+   "id": "G0812",
+   "category": "gen-multi",
+   "scope": "lang",
+   "text": "MULTI 5.1",
+   "expect": []
+  },
+  {
+   "id": "G0813",
+   "category": "gen-multi",
+   "scope": "lang",
+   "text": "DUAL AUDIO 5.1",
+   "expect": []
+  },
+  {
+   "id": "G0814",
+   "category": "gen-multi",
+   "scope": "lang",
+   "text": "Multi Audio 7.1 GB",
+   "expect": []
+  },
+  {
+   "id": "G0815",
+   "category": "gen-multi",
+   "scope": "lang",
+   "text": "MULTi.5.1.x264",
+   "expect": []
+  },
+  {
+   "id": "G0816",
+   "category": "gen-multi",
+   "scope": "lang",
+   "text": "Dual-Audio 2.0",
+   "expect": []
+  },
+  {
+   "id": "G0817",
+   "category": "gen-multi",
+   "scope": "lang",
+   "text": "MULTI-SUBS 5.1",
+   "expect": []
+  }
+ ]
+}

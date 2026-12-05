@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.ttf binary
+*.woff2 binary
+*.zip binary
+baseline/badges-5390b67.json -text
+badges.json -text

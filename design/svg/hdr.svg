@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="311" height="120" viewBox="0 0 311 120">
+  <defs>
+    <linearGradient id="hdr-body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2B1942"/><stop offset="0.48" stop-color="#140B22"/><stop offset="1" stop-color="#0C0816"/>
+    </linearGradient>
+    <linearGradient id="hdr-chrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.3" stop-color="#C9C1D3"/><stop offset="0.52" stop-color="#5B5068"/><stop offset="0.78" stop-color="#EDE6F3"/><stop offset="1" stop-color="#8A7F9C"/>
+    </linearGradient>
+    <linearGradient id="hdr-rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF8AD8"/><stop offset="0.3" stop-color="#FFC46B"/><stop offset="0.55" stop-color="#7DE3B5"/><stop offset="0.8" stop-color="#6FA8FF"/><stop offset="1" stop-color="#B27BFF"/></linearGradient>
+    <linearGradient id="hdr-acc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD1F4"/><stop offset="1" stop-color="#B05CE8"/>
+    </linearGradient>
+    <linearGradient id="hdr-gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.30"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="hdr-text" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.46" stop-color="#F1EBF0"/><stop offset="0.56" stop-color="#BDB2C8"/><stop offset="1" stop-color="#ECE5F1"/>
+    </linearGradient>
+    <linearGradient id="hdr-warntext" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.5" stop-color="#FFD9DC"/><stop offset="0.56" stop-color="#FF8F99"/><stop offset="1" stop-color="#FFE3E6"/>
+    </linearGradient>
+    <linearGradient id="hdr-goldtext" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF4D6"/><stop offset="0.46" stop-color="#F6D08A"/><stop offset="0.56" stop-color="#C48A2E"/><stop offset="1" stop-color="#FFE2A0"/>
+    </linearGradient>
+    <linearGradient id="hdr-metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.5" stop-color="#E4DDEA"/><stop offset="1" stop-color="#A99FB5"/>
+    </linearGradient>
+    <linearGradient id="hdr-divider" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="0.5" stop-color="#E9E1F0" stop-opacity="0.85"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hdr-l1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF9BD2"/><stop offset="1" stop-color="#FFC15E"/></linearGradient>
+    <linearGradient id="hdr-l2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D36BFF"/><stop offset="1" stop-color="#FF7AB8"/></linearGradient>
+    <linearGradient id="hdr-l3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4FB2FF"/><stop offset="1" stop-color="#8A5CFF"/></linearGradient>
+    <radialGradient id="hdr-underglow" cx="0.5" cy="1" r="0.6">
+      <stop offset="0" stop-color="#B05CE8" stop-opacity="0.55"/><stop offset="1" stop-color="#B05CE8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hdr-halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#0C0816" stop-opacity="0.75"/><stop offset="1" stop-color="#0C0816" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hdr-flagshade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.18"/><stop offset="0.45" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="hdr-flagfade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.62" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="hdr-flagmask" maskUnits="userSpaceOnUse" x="0" y="0" width="311" height="120">
+      <rect x="4" y="4" width="118" height="112" fill="url(#hdr-flagfade)"/>
+    </mask>
+    <clipPath id="hdr-clip"><path d="M60 4 H251 A56 56 0 0 1 251 116 H60 A56 56 0 0 1 60 4 Z"/></clipPath>
+    <clipPath id="hdr-flagclip"><path d="M60 10 H251 A50 50 0 0 1 251 110 H60 A50 50 0 0 1 60 10 Z"/></clipPath>
+    <filter id="hdr-blur6" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="hdr-blur3" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <filter id="hdr-textshadow" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="1.6"/><feOffset dy="2.2" result="b"/>
+      <feFlood flood-color="#000000" flood-opacity="0.7"/><feComposite in2="b" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="hdr-iconshadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2"/><feOffset dy="2" result="b"/>
+      <feFlood flood-color="#000000" flood-opacity="0.6"/><feComposite in2="b" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- tělo: černé sklo -->
+  <path d="M60 4 H251 A56 56 0 0 1 251 116 H60 A56 56 0 0 1 60 4 Z" fill="url(#hdr-body)"/>
+  <g clip-path="url(#hdr-clip)">
+    <!-- vnitřní záře podél obvodu a spodní podsvícení -->
+    <path d="M60 4 H251 A56 56 0 0 1 251 116 H60 A56 56 0 0 1 60 4 Z" fill="none" stroke="#B05CE8" stroke-width="14" opacity="0.5" filter="url(#hdr-blur6)"/>
+    <ellipse cx="155.5" cy="116" rx="127.25999999999999" ry="47.04" fill="url(#hdr-underglow)"/>
+  </g>
+  
+  <!-- horní lesklý odlesk -->
+  <path d="M40.400000000000006 11 H270.6 A22.400000000000002 22.400000000000002 0 0 1 270.6 55.800000000000004 H40.400000000000006 A22.400000000000002 22.400000000000002 0 0 1 40.400000000000006 11 Z" fill="url(#hdr-gloss)"/>
+  <!-- dvojitý rámeček: chrom + akcent -->
+  <path d="M60 4 H251 A56 56 0 0 1 251 116 H60 A56 56 0 0 1 60 4 Z" fill="none" stroke="url(#hdr-chrome)" stroke-width="3.6"/>
+  <path d="M60 10 H251 A50 50 0 0 1 251 110 H60 A50 50 0 0 1 60 10 Z" fill="none" stroke="url(#hdr-rim)" stroke-width="1.8" opacity="0.95"/>
+  <path d="M60 10 H251 A50 50 0 0 1 251 110 H60 A50 50 0 0 1 60 10 Z" fill="none" stroke="#B05CE8" stroke-width="3" opacity="0.35" filter="url(#hdr-blur3)"/>
+  
+    <g transform="translate(30 30) scale(0.9375)" filter="url(#hdr-iconshadow)">
+      
+    <path d="M32 38 L58 49 L32 60 L6 49 Z" fill="url(#hdr-l3)"/>
+    <path d="M32 22 L58 33 L32 44 L6 33 Z" fill="url(#hdr-l2)"/>
+    <path d="M32 5 L58 16 L32 27 L6 16 Z" fill="url(#hdr-l1)"/>
+    </g>
+  <!-- dělicí linka -->
+  <rect x="113" y="30" width="2.2" height="60" fill="url(#hdr-divider)"/>
+  <!-- text -->
+  <text x="136" y="86.6" font-family="Barlow Semi Condensed" font-weight="800" font-size="76" letter-spacing="0.5" fill="url(#hdr-text)" filter="url(#hdr-textshadow)">HDR</text>
+</svg>

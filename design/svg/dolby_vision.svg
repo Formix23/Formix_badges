@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="536" height="120" viewBox="0 0 536 120">
+  <defs>
+    <linearGradient id="dolby_vision-body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2B1942"/><stop offset="0.48" stop-color="#140B22"/><stop offset="1" stop-color="#0C0816"/>
+    </linearGradient>
+    <linearGradient id="dolby_vision-chrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.3" stop-color="#C9C1D3"/><stop offset="0.52" stop-color="#5B5068"/><stop offset="0.78" stop-color="#EDE6F3"/><stop offset="1" stop-color="#8A7F9C"/>
+    </linearGradient>
+    <linearGradient id="dolby_vision-rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D9A6FF"/><stop offset="0.5" stop-color="#9D4EDD"/><stop offset="1" stop-color="#6A2BA8"/></linearGradient>
+    <linearGradient id="dolby_vision-acc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D9A6FF"/><stop offset="1" stop-color="#9D4EDD"/>
+    </linearGradient>
+    <linearGradient id="dolby_vision-gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.30"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="dolby_vision-text" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.46" stop-color="#F1EBF0"/><stop offset="0.56" stop-color="#BDB2C8"/><stop offset="1" stop-color="#ECE5F1"/>
+    </linearGradient>
+    <linearGradient id="dolby_vision-warntext" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.5" stop-color="#FFD9DC"/><stop offset="0.56" stop-color="#FF8F99"/><stop offset="1" stop-color="#FFE3E6"/>
+    </linearGradient>
+    <linearGradient id="dolby_vision-goldtext" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF4D6"/><stop offset="0.46" stop-color="#F6D08A"/><stop offset="0.56" stop-color="#C48A2E"/><stop offset="1" stop-color="#FFE2A0"/>
+    </linearGradient>
+    <linearGradient id="dolby_vision-metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.5" stop-color="#E4DDEA"/><stop offset="1" stop-color="#A99FB5"/>
+    </linearGradient>
+    <linearGradient id="dolby_vision-divider" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="0.5" stop-color="#E9E1F0" stop-opacity="0.85"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="dolby_vision-l1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF9BD2"/><stop offset="1" stop-color="#FFC15E"/></linearGradient>
+    <linearGradient id="dolby_vision-l2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D36BFF"/><stop offset="1" stop-color="#FF7AB8"/></linearGradient>
+    <linearGradient id="dolby_vision-l3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4FB2FF"/><stop offset="1" stop-color="#8A5CFF"/></linearGradient>
+    <radialGradient id="dolby_vision-underglow" cx="0.5" cy="1" r="0.6">
+      <stop offset="0" stop-color="#9D4EDD" stop-opacity="0.55"/><stop offset="1" stop-color="#9D4EDD" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="dolby_vision-halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#0C0816" stop-opacity="0.75"/><stop offset="1" stop-color="#0C0816" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="dolby_vision-flagshade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.18"/><stop offset="0.45" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="dolby_vision-flagfade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.62" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="dolby_vision-flagmask" maskUnits="userSpaceOnUse" x="0" y="0" width="536" height="120">
+      <rect x="4" y="4" width="118" height="112" fill="url(#dolby_vision-flagfade)"/>
+    </mask>
+    <clipPath id="dolby_vision-clip"><path d="M60 4 H476 A56 56 0 0 1 476 116 H60 A56 56 0 0 1 60 4 Z"/></clipPath>
+    <clipPath id="dolby_vision-flagclip"><path d="M60 10 H476 A50 50 0 0 1 476 110 H60 A50 50 0 0 1 60 10 Z"/></clipPath>
+    <filter id="dolby_vision-blur6" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="dolby_vision-blur3" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <filter id="dolby_vision-textshadow" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="1.6"/><feOffset dy="2.2" result="b"/>
+      <feFlood flood-color="#000000" flood-opacity="0.7"/><feComposite in2="b" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="dolby_vision-iconshadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2"/><feOffset dy="2" result="b"/>
+      <feFlood flood-color="#000000" flood-opacity="0.6"/><feComposite in2="b" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- tělo: černé sklo -->
+  <path d="M60 4 H476 A56 56 0 0 1 476 116 H60 A56 56 0 0 1 60 4 Z" fill="url(#dolby_vision-body)"/>
+  <g clip-path="url(#dolby_vision-clip)">
+    <!-- vnitřní záře podél obvodu a spodní podsvícení -->
+    <path d="M60 4 H476 A56 56 0 0 1 476 116 H60 A56 56 0 0 1 60 4 Z" fill="none" stroke="#9D4EDD" stroke-width="14" opacity="0.5" filter="url(#dolby_vision-blur6)"/>
+    <ellipse cx="268" cy="116" rx="221.76" ry="47.04" fill="url(#dolby_vision-underglow)"/>
+  </g>
+  
+  <!-- horní lesklý odlesk -->
+  <path d="M40.400000000000006 11 H495.6 A22.400000000000002 22.400000000000002 0 0 1 495.6 55.800000000000004 H40.400000000000006 A22.400000000000002 22.400000000000002 0 0 1 40.400000000000006 11 Z" fill="url(#dolby_vision-gloss)"/>
+  <!-- dvojitý rámeček: chrom + akcent -->
+  <path d="M60 4 H476 A56 56 0 0 1 476 116 H60 A56 56 0 0 1 60 4 Z" fill="none" stroke="url(#dolby_vision-chrome)" stroke-width="3.6"/>
+  <path d="M60 10 H476 A50 50 0 0 1 476 110 H60 A50 50 0 0 1 60 10 Z" fill="none" stroke="url(#dolby_vision-rim)" stroke-width="1.8" opacity="0.95"/>
+  <path d="M60 10 H476 A50 50 0 0 1 476 110 H60 A50 50 0 0 1 60 10 Z" fill="none" stroke="#9D4EDD" stroke-width="3" opacity="0.35" filter="url(#dolby_vision-blur3)"/>
+  
+    <g transform="translate(30 30) scale(0.9375)" filter="url(#dolby_vision-iconshadow)">
+      
+    <path d="M4 32 C14 14 50 14 60 32 C50 50 14 50 4 32 Z" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="url(#dolby_vision-acc)" stroke-width="5"/>
+    <circle cx="32" cy="32" r="9.5" fill="url(#dolby_vision-acc)"/>
+    </g>
+  <!-- dělicí linka -->
+  <rect x="113" y="30" width="2.2" height="60" fill="url(#dolby_vision-divider)"/>
+  <!-- text -->
+  <text x="136" y="81.28" font-family="Barlow Semi Condensed" font-weight="800" font-size="60.800000000000004" letter-spacing="1" fill="url(#dolby_vision-text)" filter="url(#dolby_vision-textshadow)">DOLBY VISION</text>
+</svg>

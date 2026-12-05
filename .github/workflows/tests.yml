@@ -1,0 +1,56 @@
+# FORMIX Badges 2.0 – testy nad skutečným java.util.regex (Nuvio harness).
+# Pouze testy: žádný deploy, žádné secrets, žádné zápisy do repozitáře.
+name: tests
+
+on:
+  push:
+    branches: [v2-cinema-premium]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  harness:
+    name: JDK ${{ matrix.java }} / Nuvio ${{ matrix.nuvio }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { java: '11', nuvio: 'dev', nashorn: false, args: '' }
+          - { java: '17', nuvio: 'dev', nashorn: true, args: '' }
+          - { java: '17', nuvio: '1.1.1', nashorn: true, args: '--nuvio 1.1.1 --no-perf' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: ${{ matrix.java }}
+      - run: npm ci
+      - name: Nashorn (standalone) pro JDK 15+
+        if: matrix.nashorn
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/nashorn"
+          cd "$RUNNER_TEMP/nashorn"
+          base=https://repo1.maven.org/maven2
+          curl -fsSLO "$base/org/openjdk/nashorn/nashorn-core/15.4/nashorn-core-15.4.jar"
+          for a in asm asm-commons asm-tree asm-util asm-analysis; do
+            curl -fsSLO "$base/org/ow2/asm/$a/7.3.1/$a-7.3.1.jar"
+          done
+          echo "NASHORN_CP=$(ls "$PWD"/*.jar | paste -sd:)" >> "$GITHUB_ENV"
+      - name: Testy
+        run: node tools/run-tests.mjs ${{ matrix.args }}
+      - name: Souhrn
+        if: always()
+        run: node tools/summarize.mjs && cat tests/results/SUMMARY.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: results-jdk${{ matrix.java }}-nuvio-${{ matrix.nuvio }}
+          path: tests/results/
