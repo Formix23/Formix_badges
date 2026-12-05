@@ -18,209 +18,209 @@
      "label": "typicky stream (6 poli + spojeny kandidat)",
      "kind": "typical",
      "reps": 500,
-     "avgMs": 1.1012118,
-     "worstMs": 60.1483,
+     "avgMs": 1.203991,
+     "worstMs": 3.585,
      "slowestFilters": [
       {
-       "id": "en-generic",
+       "id": "cz-20",
+       "avgMs": 0.135
+      },
+      {
+       "id": "en-20",
+       "avgMs": 0.13
+      },
+      {
+       "id": "cz-71",
        "avgMs": 0.122
       },
       {
-       "id": "cz-generic",
-       "avgMs": 0.092
-      },
-      {
-       "id": "cz-20",
-       "avgMs": 0.083
-      },
-      {
-       "id": "480p-sd",
-       "avgMs": 0.082
+       "id": "en-51",
+       "avgMs": 0.12
       }
      ],
-     "ratioToV1": 1.664
+     "ratioToV1": 1.83
     },
     {
      "label": "dlouhy popis 10 kB (opakovany realisticky text)",
      "kind": "long",
      "reps": 20,
-     "avgMs": 23.096115,
-     "worstMs": 24.9569,
+     "avgMs": 52.08941,
+     "worstMs": 54.1898,
      "slowestFilters": [
       {
        "id": "en-20",
-       "avgMs": 4.528
+       "avgMs": 11.708
       },
       {
        "id": "cz-20",
-       "avgMs": 4.457
+       "avgMs": 11.63
       },
       {
        "id": "en-51",
-       "avgMs": 4.395
+       "avgMs": 11.493
       },
       {
        "id": "cz-71",
-       "avgMs": 4.359
+       "avgMs": 11.486
       }
      ],
-     "ratioToV1": 2.037
+     "ratioToV1": 4.909
     },
     {
      "label": "adversarial: 4000x \"audio \"",
      "kind": "adversarial",
      "reps": 5,
-     "avgMs": 177.90132,
-     "worstMs": 187.873,
+     "avgMs": 352.69658,
+     "worstMs": 361.9937,
      "slowestFilters": [
       {
+       "id": "cz-51",
+       "avgMs": 43.123
+      },
+      {
        "id": "cz-20",
-       "avgMs": 19.772
+       "avgMs": 41.805
       },
       {
        "id": "cz-71",
-       "avgMs": 19.666
+       "avgMs": 41.07
       },
       {
-       "id": "en-20",
-       "avgMs": 19.413
-      },
-      {
-       "id": "cz-51",
-       "avgMs": 19.309
+       "id": "en-71",
+       "avgMs": 40.981
       }
      ],
-     "ratioToV1": 0.038
+     "ratioToV1": 0.076
     },
     {
      "label": "adversarial: 3000x \"CZ \" bez kanalu",
      "kind": "adversarial",
      "reps": 5,
-     "avgMs": 50.58974,
-     "worstMs": 54.5642,
+     "avgMs": 52.3872,
+     "worstMs": 52.7924,
      "slowestFilters": [
       {
        "id": "cz-tit",
-       "avgMs": 14.971
+       "avgMs": 15.605
       },
       {
        "id": "cz-generic",
-       "avgMs": 13.558
+       "avgMs": 13.323
       },
       {
        "id": "cz-20",
-       "avgMs": 3.294
+       "avgMs": 3.517
       },
       {
-       "id": "cz-71",
-       "avgMs": 2.971
+       "id": "cz-51",
+       "avgMs": 3.184
       }
      ],
-     "ratioToV1": 0.073
+     "ratioToV1": 0.076
     },
     {
      "label": "adversarial: \"Subtitles: \" + 2000 jazyku",
      "kind": "adversarial",
      "reps": 5,
-     "avgMs": 20.3418,
-     "worstMs": 20.6547,
+     "avgMs": 32.23062,
+     "worstMs": 70.7799,
      "slowestFilters": [
       {
        "id": "en-generic",
-       "avgMs": 5.701
+       "avgMs": 6.529
       },
       {
        "id": "480p-sd",
-       "avgMs": 1.908
+       "avgMs": 1.887
       },
       {
        "id": "720p-hd",
-       "avgMs": 1.62
+       "avgMs": 1.695
       },
       {
        "id": "1080p-full-hd",
-       "avgMs": 1.251
+       "avgMs": 1.337
       }
      ],
-     "ratioToV1": 0.039
+     "ratioToV1": 0.062
     },
     {
      "label": "adversarial: 3000x \"CZ DD+ DTS \" bez kanalu",
      "kind": "adversarial",
      "reps": 5,
-     "avgMs": 80.61738,
-     "worstMs": 82.0496,
+     "avgMs": 91.5876,
+     "worstMs": 92.2889,
      "slowestFilters": [
       {
        "id": "cz-tit",
-       "avgMs": 10.413
-      },
-      {
-       "id": "480p-sd",
-       "avgMs": 7.677
+       "avgMs": 11.883
       },
       {
        "id": "cz-generic",
-       "avgMs": 6.878
+       "avgMs": 8.248
+      },
+      {
+       "id": "480p-sd",
+       "avgMs": 8.044
       },
       {
        "id": "720p-hd",
-       "avgMs": 6.778
+       "avgMs": 7.326
       }
      ],
-     "ratioToV1": 0.009
+     "ratioToV1": 0.01
     },
     {
      "label": "adversarial: 20 kB nahodne ASCII",
      "kind": "adversarial",
      "reps": 5,
-     "avgMs": 34.82654,
-     "worstMs": 35.2162,
+     "avgMs": 42.80628,
+     "worstMs": 43.5041,
      "slowestFilters": [
       {
        "id": "480p-sd",
-       "avgMs": 4.686
+       "avgMs": 5.045
       },
       {
        "id": "720p-hd",
-       "avgMs": 4.346
+       "avgMs": 4.683
       },
       {
        "id": "1080p-full-hd",
-       "avgMs": 3.369
+       "avgMs": 3.573
       },
       {
        "id": "kinorip",
-       "avgMs": 2.579
+       "avgMs": 2.857
       }
      ],
-     "ratioToV1": 0.009
+     "ratioToV1": 0.011
     },
     {
      "label": "bingeGroup 1024 znaku",
      "kind": "long",
      "reps": 20,
-     "avgMs": 2.65748,
-     "worstMs": 2.9374,
+     "avgMs": 2.961625,
+     "worstMs": 3.0413,
      "slowestFilters": [
       {
        "id": "cz-tit",
-       "avgMs": 0.289
+       "avgMs": 0.339
       },
       {
        "id": "480p-sd",
-       "avgMs": 0.286
-      },
-      {
-       "id": "720p-hd",
-       "avgMs": 0.256
+       "avgMs": 0.294
       },
       {
        "id": "cz-generic",
-       "avgMs": 0.243
+       "avgMs": 0.279
+      },
+      {
+       "id": "720p-hd",
+       "avgMs": 0.268
       }
      ],
-     "ratioToV1": 0.219
+     "ratioToV1": 0.242
     }
    ],
    "scaling": [
@@ -229,20 +229,20 @@
      "points": [
       {
        "chars": 6000,
-       "medianMs": 44.6535
+       "medianMs": 88.3211
       },
       {
        "chars": 12000,
-       "medianMs": 88.8628
+       "medianMs": 173.9705
       },
       {
        "chars": 24000,
-       "medianMs": 176.532
+       "medianMs": 347.4264
       }
      ],
      "ratios": [
-      1.9900522915336982,
-      1.9865680577249425
+      1.9697501503038344,
+      1.9970420272402507
      ]
     },
     {
@@ -250,20 +250,20 @@
      "points": [
       {
        "chars": 3000,
-       "medianMs": 16.2833
+       "medianMs": 17.5003
       },
       {
        "chars": 6000,
-       "medianMs": 32.6442
+       "medianMs": 34.4933
       },
       {
        "chars": 12000,
-       "medianMs": 65.5769
+       "medianMs": 68.8891
       }
      ],
      "ratios": [
-      2.0047656187627814,
-      2.0088377108337774
+      1.9710119255098484,
+      1.997173364102594
      ]
     },
     {
@@ -271,20 +271,20 @@
      "points": [
       {
        "chars": 5507,
-       "medianMs": 15.1658
+       "medianMs": 17.5411
       },
       {
        "chars": 11007,
-       "medianMs": 28.4436
+       "medianMs": 31.48
       },
       {
        "chars": 22007,
-       "medianMs": 57.3914
+       "medianMs": 58.5604
       }
      ],
      "ratios": [
-      1.8755093697661844,
-      2.017726307499754
+      1.7946422972333549,
+      1.8602414231257942
      ]
     },
     {
@@ -292,20 +292,20 @@
      "points": [
       {
        "chars": 3213,
-       "medianMs": 8.3177
+       "medianMs": 8.8249
       },
       {
        "chars": 6413,
-       "medianMs": 16.1727
+       "medianMs": 17.4487
       },
       {
        "chars": 12813,
-       "medianMs": 32.2038
+       "medianMs": 33.8428
       }
      ],
      "ratios": [
-      1.944371641198889,
-      1.99124450462817
+      1.9772122063706103,
+      1.9395599672181882
      ]
     },
     {
@@ -313,20 +313,20 @@
      "points": [
       {
        "chars": 2500,
-       "medianMs": 4.4157
+       "medianMs": 5.0735
       },
       {
        "chars": 5000,
-       "medianMs": 9.0415
+       "medianMs": 10.6735
       },
       {
        "chars": 10000,
-       "medianMs": 17.2689
+       "medianMs": 20.0092
       }
      ],
      "ratios": [
-      2.047580225105872,
-      1.909959630592269
+      2.1037745146348676,
+      1.8746615449477677
      ]
     },
     {
@@ -334,20 +334,20 @@
      "points": [
       {
        "chars": 3500,
-       "medianMs": 4.4981
+       "medianMs": 4.777
       },
       {
        "chars": 7000,
-       "medianMs": 8.895
+       "medianMs": 9.3688
       },
       {
        "chars": 14000,
-       "medianMs": 17.627
+       "medianMs": 18.6426
       }
      ],
      "ratios": [
-      1.9775016117916453,
-      1.9816750983698708
+      1.9612308980531714,
+      1.9898599607206902
      ]
     }
    ]
@@ -363,16 +363,16 @@
     "label": "typicky stream (6 poli + spojeny kandidat)",
     "kind": "typical",
     "reps": 500,
-    "avgMs": 0.6618188,
-    "worstMs": 1.3448,
+    "avgMs": 0.6579611999999999,
+    "worstMs": 1.3541,
     "slowestFilters": [
      {
       "id": "480p-sd",
-      "avgMs": 0.082
+      "avgMs": 0.08
      },
      {
       "id": "720p-hd",
-      "avgMs": 0.074
+      "avgMs": 0.073
      },
      {
       "id": "en-20",
@@ -380,7 +380,7 @@
      },
      {
       "id": "1080p-full-hd",
-      "avgMs": 0.053
+      "avgMs": 0.052
      }
     ]
    },
@@ -388,24 +388,24 @@
     "label": "dlouhy popis 10 kB (opakovany realisticky text)",
     "kind": "long",
     "reps": 20,
-    "avgMs": 11.33993,
-    "worstMs": 15.3923,
+    "avgMs": 10.61174,
+    "worstMs": 11.7584,
     "slowestFilters": [
      {
       "id": "4k-ultra-hd",
-      "avgMs": 2.609
+      "avgMs": 2.396
      },
      {
       "id": "en-20",
-      "avgMs": 1.677
+      "avgMs": 1.492
      },
      {
       "id": "kinorip",
-      "avgMs": 1.158
+      "avgMs": 1.078
      },
      {
       "id": "cz-20",
-      "avgMs": 0.958
+      "avgMs": 0.859
      }
     ]
    },
@@ -413,24 +413,24 @@
     "label": "adversarial: 4000x \"audio \"",
     "kind": "adversarial",
     "reps": 5,
-    "avgMs": 4680.06694,
-    "worstMs": 4689.5674,
+    "avgMs": 4654.0778,
+    "worstMs": 4680.8482,
     "slowestFilters": [
      {
       "id": "720p-hd",
-      "avgMs": 1579.765
-     },
-     {
-      "id": "1080p-full-hd",
-      "avgMs": 1540.102
+      "avgMs": 1547.004
      },
      {
       "id": "4k-ultra-hd",
-      "avgMs": 1537.232
+      "avgMs": 1542.358
+     },
+     {
+      "id": "1080p-full-hd",
+      "avgMs": 1540.969
      },
      {
       "id": "480p-sd",
-      "avgMs": 4.403
+      "avgMs": 4.566
      }
     ]
    },
@@ -438,24 +438,24 @@
     "label": "adversarial: 3000x \"CZ \" bez kanalu",
     "kind": "adversarial",
     "reps": 5,
-    "avgMs": 695.64934,
-    "worstMs": 696.7183,
+    "avgMs": 690.33852,
+    "worstMs": 694.7777,
     "slowestFilters": [
      {
       "id": "720p-hd",
-      "avgMs": 218.367
+      "avgMs": 214.065
      },
      {
       "id": "1080p-full-hd",
-      "avgMs": 214.528
+      "avgMs": 212.256
      },
      {
       "id": "4k-ultra-hd",
-      "avgMs": 212.308
+      "avgMs": 212.068
      },
      {
       "id": "cz-20",
-      "avgMs": 13.701
+      "avgMs": 14.137
      }
     ]
    },
@@ -463,24 +463,24 @@
     "label": "adversarial: \"Subtitles: \" + 2000 jazyku",
     "kind": "adversarial",
     "reps": 5,
-    "avgMs": 526.88842,
-    "worstMs": 529.9744,
+    "avgMs": 522.93568,
+    "worstMs": 527.1677,
     "slowestFilters": [
      {
-      "id": "1080p-full-hd",
-      "avgMs": 174.32
-     },
-     {
       "id": "720p-hd",
-      "avgMs": 172.208
+      "avgMs": 171.582
      },
      {
       "id": "4k-ultra-hd",
-      "avgMs": 170.086
+      "avgMs": 170.33
+     },
+     {
+      "id": "1080p-full-hd",
+      "avgMs": 170.158
      },
      {
       "id": "480p-sd",
-      "avgMs": 1.764
+      "avgMs": 1.829
      }
     ]
    },
@@ -488,24 +488,24 @@
     "label": "adversarial: 3000x \"CZ DD+ DTS \" bez kanalu",
     "kind": "adversarial",
     "reps": 5,
-    "avgMs": 8761.33614,
-    "worstMs": 8773.0984,
+    "avgMs": 8730.78674,
+    "worstMs": 8756.0541,
     "slowestFilters": [
      {
+      "id": "4k-ultra-hd",
+      "avgMs": 2889.73
+     },
+     {
       "id": "720p-hd",
-      "avgMs": 2931.252
+      "avgMs": 2882.273
      },
      {
       "id": "1080p-full-hd",
-      "avgMs": 2879.045
-     },
-     {
-      "id": "4k-ultra-hd",
-      "avgMs": 2872.363
+      "avgMs": 2877.94
      },
      {
       "id": "cz-20",
-      "avgMs": 14.586
+      "avgMs": 15.261
      }
     ]
    },
@@ -513,24 +513,24 @@
     "label": "adversarial: 20 kB nahodne ASCII",
     "kind": "adversarial",
     "reps": 5,
-    "avgMs": 3831.79226,
-    "worstMs": 3852.6097,
+    "avgMs": 3822.75722,
+    "worstMs": 3833.4374,
     "slowestFilters": [
      {
       "id": "720p-hd",
-      "avgMs": 1272.324
+      "avgMs": 1266.993
      },
      {
       "id": "4k-ultra-hd",
-      "avgMs": 1270.158
+      "avgMs": 1266.825
      },
      {
       "id": "1080p-full-hd",
-      "avgMs": 1264.643
+      "avgMs": 1264.307
      },
      {
       "id": "480p-sd",
-      "avgMs": 4.56
+      "avgMs": 4.546
      }
     ]
    },
@@ -538,24 +538,24 @@
     "label": "bingeGroup 1024 znaku",
     "kind": "long",
     "reps": 20,
-    "avgMs": 12.142855,
-    "worstMs": 12.5267,
+    "avgMs": 12.258365,
+    "worstMs": 13.9351,
     "slowestFilters": [
      {
       "id": "720p-hd",
-      "avgMs": 3.594
+      "avgMs": 3.599
      },
      {
       "id": "1080p-full-hd",
-      "avgMs": 3.496
+      "avgMs": 3.569
      },
      {
       "id": "4k-ultra-hd",
-      "avgMs": 3.402
+      "avgMs": 3.431
      },
      {
       "id": "480p-sd",
-      "avgMs": 0.268
+      "avgMs": 0.263
      }
     ]
    }

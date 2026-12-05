@@ -1,9 +1,80 @@
 {
  "icuVersion": "72.1.0",
- "rows": 4484,
- "strict": 4478,
+ "rows": 4788,
+ "strict": 4773,
  "compileErrors": [],
  "runErrors": [],
  "strictDiff": [],
- "infoDiff": []
+ "infoDiff": [
+  {
+   "id": "D52",
+   "variant": "description",
+   "icu": [
+    "CZ TIT",
+    "EN 2.0"
+   ],
+   "jvm": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "D52",
+   "variant": "title",
+   "icu": [
+    "4K Ultra HD",
+    "CZ TIT",
+    "EN 2.0"
+   ],
+   "jvm": [
+    "4K Ultra HD",
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "D52",
+   "variant": "single-candidate",
+   "icu": [
+    "CZ TIT",
+    "EN 2.0"
+   ],
+   "jvm": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "D54",
+   "variant": "description",
+   "icu": [
+    "CZ TIT",
+    "EN 2.0"
+   ],
+   "jvm": [
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "D54",
+   "variant": "title",
+   "icu": [
+    "4K Ultra HD",
+    "CZ TIT",
+    "EN 2.0"
+   ],
+   "jvm": [
+    "4K Ultra HD",
+    "EN 2.0"
+   ]
+  },
+  {
+   "id": "D54",
+   "variant": "single-candidate",
+   "icu": [
+    "CZ TIT",
+    "EN 2.0"
+   ],
+   "jvm": [
+    "EN 2.0"
+   ]
+  }
+ ]
 }

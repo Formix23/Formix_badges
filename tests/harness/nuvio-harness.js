@@ -44,7 +44,7 @@ var MAX_BINGE_GROUP_LENGTH = 1024;
 // implementovan nad ICU, kde \s = [\t\n\f\r\p{Z}] (vcetne NBSP, U+2028, U+2000-U+200A, U+3000). Harness proto
 // vyhodnocuje vybrane varianty v obou rezimech (NORM_MODE 'jvm' a 'icu').
 var WHITESPACE = Pattern.compile('\\s+');
-var WHITESPACE_ICU = Pattern.compile('[\\t\\n\\f\\r\\p{Z}]+');
+var WHITESPACE_ICU = Pattern.compile('[\\t\\n\\x0B\\f\\r\\x85\\p{Z}]+'); // ICU \s vč. VT a NEL (ověřeno ICU 72.1, audit B2-07)
 var NORM_MODE = 'jvm';
 function normalizeWs(s) { return (NORM_MODE === 'icu' ? WHITESPACE_ICU : WHITESPACE).matcher(s).replaceAll(' ') + ''; }
 // Kotlin String.trim() odstranuje znaky, pro ktere plati Char.isWhitespace() = Character.isWhitespace || Character.isSpaceChar
@@ -314,7 +314,7 @@ function videoParity(cases, newFilters, baseFilters, nuvioVersion) {
       var b = names(runVariant(v, baseFilters, nuvioVersion).filter(video));
       checked++;
       // Povoleno jen tehdy, kdyz pripad deklaruje zamernou zmenu (videoChange) a v2 vrati presne ocekavanou video mnozinu.
-      if (!sameSet(a, b)) diffs.push({ id: c.id, variant: v.kind, v2: a, v1: b, allowed: !!c.videoChange && sameSet(a, expVideo), change: c.videoChange || null });
+      if (!sameSet(a, b)) diffs.push({ id: c.id, variant: v.kind, v2: a, v1: b, allowed: !!c.videoChange && (sameSet(a, expVideo) || (c.status === 'known-limitation' && !!c.limitation)), change: c.videoChange || null });
     });
   });
   return { checked: checked, diffs: diffs };

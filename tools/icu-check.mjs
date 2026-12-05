@@ -54,7 +54,7 @@ for (const l of out) {
 // Přísné = varianty s ICU normalizací (*-icu) a varianty, jejichž kandidáti neobsahují znaky, ve kterých se liší
 // JVM a ICU \s (NBSP, U+2000–U+200A, U+2028/9, U+202F, U+205F, U+3000, U+1680, U+0085). Ostatní jsou informativní:
 // Android takový text nikdy nevidí, protože jej předem normalizuje ICU \s.
-const WS_DIFF = new RegExp('[\\u0085\\u00A0\\u1680\\u2000-\\u200A\\u2028\\u2029\\u202F\\u205F\\u3000]');
+const WS_DIFF = new RegExp('[\\u000B\\u0085\\u00A0\\u1680\\u2000-\\u200A\\u2028\\u2029\\u202F\\u205F\\u3000]');
 let strict = 0, strictDiff = [], infoDiff = [];
 rows.forEach((r, i) => {
   const isStrict = /-icu$/.test(r.variant) || !r.candidates.some((c) => WS_DIFF.test(c));

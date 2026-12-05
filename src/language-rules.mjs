@@ -144,6 +144,7 @@ const SUB_EMOJI = alt('💬', '🗨', '🗯', '📝');
 /** Slova/emoji, která ukončují audio sekci (začátek titulkové sekce). */
 const SUB_STOP = alt(
   `${LB}${alt(String.raw`subtitles?`, String.raw`subs?`, String.raw`titulk[a-zůě]{0,3}`, 'tit', 'cc')}${RB}`,
+  `${LB}${alt('srt', 'pgs', 'sup', 'vobsub')}${SP}?[:=]`, // beta.3: „Audio: EN 2.0 / SRT: CZ 5.1“
   SUB_EMOJI,
 );
 /** Návěští jiných sekcí běžných formátovačů („Video: H264“, „Size: 4 GB“). */
@@ -162,22 +163,23 @@ const TERM = alt(
  */
 const EMOJI_STOP_FIRST = String.raw`|•·\x{1F300}-\x{1F5FF}\x{1F900}-\x{1F9FF}\x{2600}-\x{26FF}\x{2139}\x{23F1}\x{17F}\x{212A}`;
 const stopGuard = (letters) => `(?=[${letters}${letters.toUpperCase()}${EMOJI_STOP_FIRST}])`;
-const AUDIO_SPAN = `(?:(?!${stopGuard('acdjlstz')}(?:${SUB_STOP}|${TERM}|${AUDIO_MARK})).){0,100}?`; // další značka začne vlastní sken
+const AUDIO_SPAN = `(?:(?!${stopGuard('acdjlpstvz')}(?:${SUB_STOP}|${TERM}|${AUDIO_MARK})).){0,100}?`; // další značka začne vlastní sken
 const ITEM_PUNCT = String.raw`[,/+&;|•·()\[\]{}:="'${DASH}-]`;
 
 // ---------------------------------------------------------------- kanály
 // Před číslem nesmí být číslice ani „číslice + tečka/čárka“ (1.5.1, 15.1).
 const NUM_BEFORE = String.raw`(?<![0-9])(?<![0-9][.,])`;
 // Jednotky, které z čísla dělají velikost, datový tok, čas, cenu nebo hodnocení – nikdy kanály.
-const UNIT = String.raw`(?:[kmgtp]i?b(?:ytes?)?|[kmg]bit|[kmg]bps|[km]b/s|fps|k?hz|bit|%|x|min|sec|s|h|hrs?|hod|eur|usd|czk|k[čČc]|\$|€|/10|/5|★|⭐)`;
+const UNIT = String.raw`(?:[kmgtp]i?b(?:ytes?)?|[kmg]bit|[kmg]bps|[km]b/s|fps|k?hz|bit|%|x(?![0-9])|min|sec|s|h|hrs?|hod|eur|usd|czk|k[čČc]|\$|€|/10|/5|★|⭐)`;
 // Za kanály nesmí být další číslice (5.1.2, 7.1.4, 5.10) ani jednotky. Výjimka: rozlišení (CZ.5.1.1080p).
-const NUM_AFTER = String.raw`(?![.,_-]?[0-9](?![0-9]{2,3}[pPiI]))` + `(?!${SP}?${UNIT}(?![A-Za-z]))`;
+const NUM_AFTER = String.raw`(?![.,_-]?[0-9](?![0-9]{2,3}[pPiI]))` + `(?!(?:${SP}|[-_])?${UNIT}(?![A-Za-z]))`;
 
-const chanDecimal = (a, b) => `${NUM_BEFORE}${a}[.,_-]${b}${NUM_AFTER}`;
+// beta.3: za kanály nesmí navazovat písmeno (5.1movie) – kromě „ch“, kodeku videa a Atmos (5.1ch, DD5.1x264).
+const chanDecimal = (a, b) => `${NUM_BEFORE}${a}[.,_-]${b}${NUM_AFTER}(?!(?!ch|[xh]\\.?26[45]|atmos)[${LETTERCH}])`;
 // Počet kanálů jen jako úplný token: „6ch“, „6 channels“, „channels: 6“, „6 kanálů“ – ne „6.0 GB“, „8th“.
 const chanCount = (n) => alt(
   `${NUM_BEFORE}${n}\\s?[._-]?\\s?ch(?:annels?)?${RB}`,
-  `${LB}channels?\\s?[:=]\\s?${n}${NUM_AFTER}(?![.,]?[${LETTERCH}])`,
+  `${LB}channels?\\s?[:=]\\s?${n}${NUM_AFTER}(?![.,]?[${LETTERCH}])(?!${SP}?/${SP}?[0-9])`, // ne hodnocení „6 / 10“
   `${NUM_BEFORE}${n}\\s?kan[áÁa]l(?:y|ů|u)?${RB}`,
 );
 export const CHANNELS = {
@@ -213,16 +215,16 @@ const GAP_DOTTED = `[._](?:[._(\\[-]|${CODEC}${RB_LETTER}){0,6}`;
 const GAP_SPACED = `[${SPC}:=(\\[${DASH}-]{0,4}(?:${CODEC}[._]?(?=[257]))?`;
 
 // ---------------------------------------------------------------- negace a forced
-const NEG_WORDS = alt('no', 'bez', 'without', 'w/o', 'missing', 'not', String.raw`chyb[íi]`, String.raw`[žŽz][áÁa]dn[éÉeáÁaýÝy]`, '✕', '✗', '❌');
+const NEG_WORDS = alt('no', 'bez', 'without', 'w/o', 'missing', 'not', String.raw`chyb[íi]`, String.raw`nen[íi]`, String.raw`[žŽz][áÁa]dn[éÉeáÁaýÝy]`, '✕', '✗', '❌');
 /** Bezprostředně předcházející negace („No CZ…“, „bez CZ…“, „✕ EN“). */
 const NEG_BEFORE = `(?<!(?:^|[^${WORDCH}])${NEG_WORDS}[\\s:]{1,2})`;
 /** Negace za údajem téže stopy („CZ unavailable“, „CZ 5.1 n/a“, „CZ titulky nejsou“). */
-const NEG_TAIL = String.raw`[\s:,(\[-]{0,3}(?:unavailable|not\s?available|n/a|missing|none|nedostupn[áÁéÉýÝaey]|chyb[íi]|nejsou|nen[íi]|ne${RB})`;
+const NEG_TAIL = String.raw`[\s:,(\[${DASH}-]{0,3}(?:unavailable|absent|not\s?available|n/a|missing|none|nedostupn[áÁéÉýÝaey]|chyb[íi]|nejsou|nen[íi]|ne${RB})`;
 const NEG_AFTER = `(?!${NEG_TAIL})`;
 /** Negace i za kodekem/kanály téže stopy („CZ 5.1 DTS unavailable“). */
-const NEG_AFTER_TRACK = `(?!(?:${GAP_SEP}|${CODEC}${RB_LETTER}){0,4}${NEG_TAIL})`;
+const NEG_AFTER_TRACK = `(?!(?:ch(?:annels?)?${RB})?(?:${GAP_SEP}|${CODEC}${RB_LETTER}){0,4}${NEG_TAIL})`;
 const FORCED_WORD = alt('forced', String.raw`vynucen[éÉée]`, 'erzwungen');
-const FORCED_AFTER = `(?![${SPC}(\\[._,:${DASH}-]{0,3}(?:only${SP}?)?${FORCED_WORD})`;
+const FORCED_AFTER = `(?![${SPC}(\\[{._,:${DASH}-]{0,3}(?:only${SP}?)?${FORCED_WORD})`;
 const FORCED_BEFORE = `(?<!${FORCED_WORD}(?:${SP}only)?[${SPC}:]{1,2})`;
 
 // ---------------------------------------------------------------- titulkový kontext
@@ -247,8 +249,21 @@ const SUBFILE_AHEAD = String.raw`(?![^\s]{0,40}?\.(?:srt|ass|ssa|sub|vtt|sup|idx
  * dokud ji neukončí značka zvuku, návěští jiné sekce nebo tvrdý oddělovač (| jen pokud za ním není jazyk).
  * Platí pro všechny cesty bez vlastní audio značky (volné spojení, souborová konvence).
  */
-const SUB_SECTION_BEHIND = `(?<!${alt(`${LB}${alt(String.raw`subtitles?`, String.raw`subs?`, String.raw`titulk[a-zůě]{0,3}`, 'tit')}${RB}`, SUB_EMOJI)}` +
-  `(?:(?!${stopGuard('abcdfjklpqrsvz')}(?:${AUDIO_MARK_BARE}|${OTHER_LABEL}|${TERM})).){0,120})`;
+// beta.3: sekci ukončí jen skutečné audio NÁVĚŠTÍ („Audio:“, „Zvuk:“, 🎧), ne slovo „audio“ v poznámce titulků
+// („Subtitles: EN (English audio commentary), CZ“); začne i návěštím formátu titulků („SRT:“, „PGS:“, „CC:“).
+const AUDIO_LABEL = `${LB}${AUDIO_WORD}${RB}` + String.raw`(?:\s?#?\s?\d{1,2})?\s?[:=]`;
+const SUB_FORMAT_LABEL = `${LB}${alt('srt', 'pgs', 'sup', 'vobsub', 'cc')}${SP}?[:=]`;
+const SUB_WORD_SECTION = `${LB}${alt(String.raw`subtitles?`, String.raw`subs?`, String.raw`titulk[a-zůě]{0,3}`, 'tit')}`;
+const SECTION_END = `(?:(?!${stopGuard('abcdfjklpqrsvz')}(?:${AUDIO_LABEL}|${AUDIO_EMOJI}|${OTHER_LABEL}|${TERM})).){0,200}`;
+// Stráž prvního znaku: Java zkouší lookbehind od každé z ~200 pozic; bez ní by každá pozice prošla celou alternaci.
+const G_SUB_BEHIND = String.raw`(?=[sStTpPvVcC\x{1F4AC}\x{1F4DD}\x{1F5E8}\x{1F5EF}])`;
+const SUB_SECTION_BEHIND = `(?<!${G_SUB_BEHIND}${alt(`${SUB_WORD_SECTION}${RB}`, SUB_FORMAT_LABEL, SUB_EMOJI)}${SECTION_END})`;
+/** Užší varianta jen pro výslovné návěští („Subtitles:“, „Titulky:“, „SRT:“, 💬) – pro fráze a text přehrávače. */
+const SUB_LABEL_BEHIND = `(?<!${G_SUB_BEHIND}${alt(`${SUB_WORD_SECTION}${SP}?[:=]`, SUB_FORMAT_LABEL, SUB_EMOJI)}${SECTION_END})`;
+/** Audio návěští („Audio:“, 🎧, „dabing“) smí začít sekci kdekoli; holé slovo „audio“ v poznámce titulků ne (D01). */
+const MARK_NOT_IN_SUBS = alt(`(?=${AUDIO_LABEL}|${AUDIO_EMOJI}|${LB}${alt('dabing', 'dab', String.raw`dub(?:bing|bed)?`, 'zvuk')}${RB})`, SUB_LABEL_BEHIND);
+/** Za kanály volného spojení nesmí následovat slovo titulků („CZ 5.1 subtitles“ = titulková položka, X05). */
+const NOT_SUB_WORD_AFTER = `(?![${SPC}._-]{0,3}${alt(String.raw`subtitles?`, String.raw`subs?`, String.raw`titulk[a-zůě]{0,3}`)}${RB})`;
 
 // ---------------------------------------------------------------- přehrávač Nuvio
 // playbackMatchText: "... DD+ DDP EAC3 5.1 cs Čeština" (kanály, kód jazyka, jméno jazyka v locale zařízení).
@@ -321,7 +336,7 @@ function langSpec(lang) {
 
 // Levné „first-char“ stráže: bez nich Java zkouší drahé lookbehindy a alternace na každé pozici.
 const G_AUDIO_MARK = String.raw`(?=au|zv|d[au]|la|ja|[\x{1F300}-\x{1F5FF}])`;
-const G_SUB_LABEL = String.raw`(?=su|ti|sr|pg|as|vo|[\x{1F4AC}\x{1F4DD}\x{1F5E8}\x{1F5EF}])`;
+const G_SUB_LABEL = String.raw`(?=su|ti|sr|pg|as|vo|cc|[\x{1F4AC}\x{1F4DD}\x{1F5E8}\x{1F5EF}])`;
 const G_CZ = String.raw`(?=c[zse]|[čČ]|\x{1F1E8})`;
 const G_CHAN = '(?=[257])';
 
@@ -367,29 +382,29 @@ function channelEvidence(lang, ch) {
   const PF = firstChars(lang, true);
   return PF + alt(
     // A) explicitní audio sekce: „Audio: EN 5.1, CZ 2.0“, „🎧 🇨🇿 5.1“, „Audio #1: Czech — AC-3 — 6 channels“
-    `${G_AUDIO_MARK}${AUDIO_MARK}${AUDIO_LEAD_CH}${s.guard}${NEG_BEFORE}${s.audioCh}${NEG_AFTER}${GAP_LABELED}${tail}`,
+    `${G_AUDIO_MARK}${MARK_NOT_IN_SUBS}${AUDIO_MARK}${AUDIO_LEAD_CH}${s.guard}${NEG_BEFORE}${s.audioCh}${NEG_AFTER}${GAP_LABELED}${tail}`,
     // B1) volné spojení krátkého kódu s kanály: „CZ 5.1“, „CZ DD5.1“, „Movie.CZ.DD+.5.1“; ne v titulkové sekci (A1)
     `${s.guard}(?=${s.freeShort}${RB_LETTER}(?:${GAP_SPACED}|${GAP_DOTTED})${tail})${SUB_SECTION_BEHIND}${NEG_BEFORE}` +
-      `${s.freeShort}${RB_LETTER}(?:${GAP_SPACED}|${GAP_DOTTED})${tail}${SUBFILE_AHEAD}`,
+      `${s.freeShort}${RB_LETTER}(?:${GAP_SPACED}|${GAP_DOTTED})${tail}${SUBFILE_AHEAD}${NOT_SUB_WORD_AFTER}`,
     // B2) plný název jen ve strojové konvenci: „Movie.Czech.DTS.5.1“ (ne „Johnny English 2.0“)
-    `${s.dottedGuard}(?<=[._\\[(])(?=${s.freeName}${GAP_DOTTED}${tail})${SUB_SECTION_BEHIND}${s.freeName}${GAP_DOTTED}${tail}${SUBFILE_AHEAD}`,
+    `${s.dottedGuard}(?<=[._\\[(])(?=${s.freeName}${GAP_DOTTED}${tail})${SUB_SECTION_BEHIND}${s.freeName}${GAP_DOTTED}${tail}${SUBFILE_AHEAD}${NOT_SUB_WORD_AFTER}`,
     // P) text přehrávače Nuvio: „5.1 cs Čeština“, „2.0 cs-CZ チェコ語“
-    `${G_CHAN}${NUM_BEFORE}${PB}\\s${s.pbCode}\\s${alt(`${s.pbNames}${RB}`, PB_ANY_NAME)}`,
+    `${G_CHAN}${NUM_BEFORE}${PB}\\s${s.pbCode}\\s${alt(`${s.pbNames}${RB}`, PB_ANY_NAME)}${SUB_LABEL_BEHIND}`,
   );
 }
 
 /** Důkaz jazyka bez ohledu na kanály. */
 function languageEvidence(lang) {
   const s = langSpec(lang);
-  const RELEASE = String.raw`(?:[0-9]{3,4}[pi](?![${WORDCH}])|2160|x\.?26[45]|h\.?26[45]|hevc|avc|web[._ -]?(?:dl|rip)|blu-?ray|bd-?rip|br-?rip|remux|hdtv|dvd-?rip|hdrip|\.mkv|\.mp4|\.avi)`;
+  const RELEASE = String.raw`(?:x\.?26[45]|h\.?26[45]|hevc|avc|web[._ -]?(?:dl|rip)|blu-?ray|bd-?rip|br-?rip|remux|hdtv|dvd-?rip|hdrip|\.mkv|\.mp4|\.avi)`;
   return firstChars(lang, false) + alt(
     // E1) audio sekce bez titulkového ocasu, bez negace téže stopy („Audio: Czech unavailable“, „Audio: CZ 5.1 n/a“)
     // Samostatné „[CZ]“ za jiným textem sekce je slabý signál (např. název doplňku připojený ve spojeném kandidátovi,
     // audit C22); uznává se jen hned za návěštím („Audio: [CZ]“) nebo s dalším obsahem v závorce („[CZ AAC 2ch]“).
-    `${G_AUDIO_MARK}${AUDIO_MARK}${AUDIO_LEAD}${s.guard}${NEG_BEFORE}(?:(?<=[:=]${SP}{0,2}[\\[(])|(?!(?<=[\\[(])${s.audio}[\\])]))${s.audio}${NOT_SUB_FOLLOW}${NEG_AFTER}` +
+    `${G_AUDIO_MARK}${MARK_NOT_IN_SUBS}${AUDIO_MARK}${AUDIO_LEAD}${s.guard}${NEG_BEFORE}(?:(?<=[:=]${SP}{0,2}[\\[(])|(?!(?<=[\\[(])${s.audio}[\\])]))${s.audio}${NOT_SUB_FOLLOW}${NEG_AFTER}` +
       `(?!${GAP_LABELED}${CHANNEL_ANY}${NEG_AFTER_TRACK.replace('(?!', '(?=')})`,
     // E2) ustálené fráze (dabing, audio, verze …)
-    ...s.dubPhrases.map((p) => `${s.guard}${p}`),
+    ...s.dubPhrases.map((p) => `${s.guard}${p}${SUB_LABEL_BEHIND}`),
     // E3) konvence názvu souboru: token velkými písmeny navazující tečkou/podtržítkem (Movie.2020.CZ.1080p)
     `${s.dottedGuard}(?:(?<=[._])(?=${s.dotted}[._\\])])|(?<=[\\[(])(?=${s.dotted}[._]))${SUB_SECTION_BEHIND}${s.dotted}` +
       `${NOT_SUB_FOLLOW}${SUBFILE_AHEAD}${NEG_AFTER}`,
@@ -400,7 +415,7 @@ function languageEvidence(lang) {
     `${s.dottedGuard}(?:(?<=${CODEC_SHORT}[0-9.+]{0,4}[._])(?=${s.dottedName}[._])|(?<=[._])(?=${s.dottedName}[._]${CODEC}${RB_LETTER}))` +
       `${SUB_SECTION_BEHIND}${s.dottedName}${SUBFILE_AHEAD}${NEG_AFTER}`,
     // E4) přehrávač: „cs Čeština“ (slovník locale)
-    `${s.guard}${s.pbCode}\\s${s.pbNames}${RB}`,
+    `${s.guard}${s.pbCode}\\s${s.pbNames}${RB}${SUB_LABEL_BEHIND}`,
   );
 }
 
@@ -420,29 +435,31 @@ export function audioGenericPattern(lang) {
 
 /** CZ TIT. */
 export function czSubtitlePattern() {
-  const ITEM_NOTE = String.raw`(?:\s?(?:\([^)]{0,20}\)|\[[^\]]{0,20}\]|forced|sdh|cc|full|srt|pgs|ass|sup))`;
+  const ITEM_NOTE = String.raw`(?:\s?(?:\([^)]{0,40}\)|\[[^\]]{0,40}\]|[0-9](?:[.,][0-9]){1,2}|forced|sdh|cc|full|srt|pgs|ass|sup))`;
   // Položka seznamu: známý jazyk (vč. poznámky) nebo libovolné slovo, za kterým je oddělovač seznamu (A7: Français; Magyar;).
   const GENERIC_ITEM = `(?!${AUDIO_MARK_BARE}|${OTHER_LABEL}|${NEG_WORDS}${RB})[^${SPC},;/|:=()\\[\\]{}.+&]{1,24}(?:${SP}[^${SPC},;/|:=()\\[\\]{}.+&]{1,24}){0,2}(?=${SP}?[,;/|])`;
   const ITEM = alt(`${LANG_ANY}${ITEM_NOTE}{0,3}`, GENERIC_ITEM);
-  const ITEM_SEP = String.raw`[${SPC},/|+&;.()\[\]{}-]{1,4}`;
+  const ITEM_SEP = String.raw`[${SPC},/|+&;.()\[\]{}${DASH}-]{1,4}`;
   const SUB_LABEL = alt(
     `${NEG_BEFORE}${LB}${alt(String.raw`subtitles?`, String.raw`subs?`, String.raw`titulk(?:y|ů)`, 'tit', 'srt', 'pgs', 'ass', 'sup', 'vobsub')}${RB}(?:\\s?[:=]\\s?|\\s)`,
+    `${LB}cc${SP}?[:=]${SP}?`, // beta.3: „CC: EN 2.0 | CZ 5.1“
     `${SUB_EMOJI}${VS}\\s?(?:[:=]\\s?)?`,
   );
   // Položka CZ: bez negace, bez forced (před ani za), a nesmí to být zvuk („Subtitles: none, CZ audio“).
   // „CZ audio“ je zvuk; „CZ Audio: EN“ je ale konec seznamu titulků a začátek nové sekce.
   const NOT_AUDIO_AFTER = `(?!${SP}?${alt('audio', 'zvuk', 'dabing', String.raw`dub(?:bing|bed)?`)}${RB}(?!${SP}?[:=#]))`;
   const CZ_ITEM = `${NEG_BEFORE}${FORCED_BEFORE}[\\[(]?${CZ_SUB_TOKEN}[\\])]?${FORCED_AFTER}${NEG_AFTER}${NOT_AUDIO_AFTER}`;
-  const FORCED_TRUE = String.raw`["']?forced["']?\s?[:=]\s?["']?(?:true|1|yes)`;
+  // beta.3: i „type“: „forced“ a „available“: false (D40, D41)
+  const FORCED_TRUE = String.raw`(?:["']?forced["']?\s?[:=]\s?["']?(?:true|1|yes)|["']?type["']?\s?[:=]\s?["']?forced|["']?available["']?\s?[:=]\s?["']?(?:false|0|no))`;
   return `(?is)` + alt(
     // T1) titulková sekce se seznamem jazyků: „Subtitles: EN, CZ“, „💬 🇨🇿“, „SUB CZ“, „Titulky: české“, „Subtitles: EN, [CZ]“
-    `${G_SUB_LABEL}${SUB_LABEL}[\\[(]?(?:(?>${ITEM}${ITEM_SEP})){0,16}${CZ_ITEM}`,
+    `${G_SUB_LABEL}${SUB_LABEL}[\\[(]?(?:(?>${ITEM}${ITEM_SEP})){0,24}${CZ_ITEM}`,
     // T2) jazyk následovaný slovem titulků: „CZ titulky“, „Czech subtitles“, „CZ, EN subs“, „Movie.cs.srt“
-    `${G_CZ}${NEG_BEFORE}${FORCED_BEFORE}${ADV_IN_LIST_NOT}${CZ_SUB_TOKEN}${FORCED_AFTER}${SUB_TAIL}${FORCED_AFTER}${NEG_AFTER}`,
+    `${G_CZ}${NEG_BEFORE}${FORCED_BEFORE}${ADV_IN_LIST_NOT}${CZ_SUB_TOKEN}(?:${SP}[0-9][.,][0-9](?=${SP}${LB}${SUB_WORD}${RB}))?${FORCED_AFTER}${SUB_TAIL}${FORCED_AFTER}${NEG_AFTER}`,
     // T3) srostlé zkratky: CZtit, CZTIT, CZSUB(S), cz-tit, cs_sub (bez forced/negace – A3)
     `${G_CZ}${NEG_BEFORE}${FORCED_BEFORE}${LB}${alt('cz', 'cze', 'cs')}[._-]?${alt('tit', 'titulky', 'subs?')}${RB}${FORCED_AFTER}${NEG_AFTER}`,
     // T4) strukturovaná data: "subtitles": [{"lang": "cs"}] – objekt titulků nesmí být forced (A3)
-    String.raw`(?=["'sS])["']?subtitles?["']?\s?[:=](?:(?!audio).){0,180}?\{(?![^{}]{0,160}${FORCED_TRUE})[^{}]{0,80}?["']?(?:lang|language|id)["']?\s?[:=]\s?["']?` +
+    String.raw`(?=["'sS])["']?subtitles?["']?\s?[:=]\s?(?:\[[^\]]{0,180}?)?\{(?![^{}]{0,160}${FORCED_TRUE})[^{}]{0,80}?["']?(?:lang|language|id)["']?\s?[:=]\s?["']?` +
       `${alt('cs', 'cz', 'cze', 'ces', 'czech')}${RB}`,
   );
 }

@@ -1,17 +1,17 @@
 {
  "java": "Oracle Corporation 1.8.0_513 (Java HotSpot(TM) 64-Bit Server VM)",
  "nuvio": "dev",
- "generatedCases": 1151,
+ "generatedCases": 1232,
  "configs": [
   {
    "config": "badges-beta.json",
    "compiled": 23,
    "filterCount": 23,
    "compileErrors": [],
-   "passed": 1148,
+   "passed": 1220,
    "failed": 0,
-   "knownLimitationMismatches": 3,
-   "total": 1151,
+   "knownLimitationMismatches": 12,
+   "total": 1232,
    "results": [
     {
      "id": "R01",
@@ -12703,6 +12703,3042 @@
        "got": [
         "CZ TIT",
         "EN"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D01",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D02",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D03",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D04",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D05",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D06",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D07",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D08",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D09",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ 2.0"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ 2.0"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D10",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ 2.0",
+      "EN"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ 2.0",
+        "EN"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ 2.0",
+        "EN"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ 2.0",
+        "EN"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ 2.0",
+        "EN"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D11",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D12",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT",
+      "EN 5.1"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ TIT",
+        "EN 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ TIT",
+        "EN 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ TIT",
+        "EN 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ TIT",
+        "EN 5.1"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D13",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D14",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D15",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D16",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT",
+      "EN 2.0"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ TIT",
+        "EN 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ TIT",
+        "EN 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ TIT",
+        "EN 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ TIT",
+        "EN 2.0"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D17",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ 5.1"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ 5.1"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D18",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ 5.1"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ 5.1"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D19",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ 5.1"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ 5.1"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D20",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ 2.0"
+     ],
+     "pass": false,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [],
+       "pass": false
+      },
+      {
+       "variant": "description-icu",
+       "got": [],
+       "pass": false
+      },
+      {
+       "variant": "title",
+       "got": [],
+       "pass": false
+      },
+      {
+       "variant": "single-candidate",
+       "got": [],
+       "pass": false
+      }
+     ],
+     "status": "known-limitation"
+    },
+    {
+     "id": "D21",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT"
+     ],
+     "pass": false,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [],
+       "pass": false
+      },
+      {
+       "variant": "description-icu",
+       "got": [],
+       "pass": false
+      },
+      {
+       "variant": "title",
+       "got": [],
+       "pass": false
+      },
+      {
+       "variant": "single-candidate",
+       "got": [],
+       "pass": false
+      }
+     ],
+     "status": "known-limitation"
+    },
+    {
+     "id": "D22",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D23",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D24",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D25",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D26",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ 2.0"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ 2.0"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D27",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "EN 5.1"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "EN 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "EN 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "EN 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "EN 5.1"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D28",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ 2.0"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ 2.0"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D29",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "EN 2.0"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "EN 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "EN 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "EN 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "EN 2.0"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D30",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D31",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "EN 5.1"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "EN 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "EN 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "EN 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "EN 5.1"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D32",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "EN 5.1"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "EN 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "EN 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "EN 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "EN 5.1"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D33",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT",
+      "EN 2.0"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ TIT",
+        "EN 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ TIT",
+        "EN 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ TIT",
+        "EN 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ TIT",
+        "EN 2.0"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D34",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ 2.0"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ 2.0"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D35",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [],
+     "pass": false,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": false
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": false
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": false
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": false
+      }
+     ],
+     "status": "known-limitation"
+    },
+    {
+     "id": "D36",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D37",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D38",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D39",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [],
+     "pass": false,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ"
+       ],
+       "pass": false
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ"
+       ],
+       "pass": false
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ"
+       ],
+       "pass": false
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ"
+       ],
+       "pass": false
+      }
+     ],
+     "status": "known-limitation"
+    },
+    {
+     "id": "D40",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D41",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D42",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D43",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D44",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D45",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ 2.0",
+      "CZ TIT",
+      "EN 5.1"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ 2.0",
+        "CZ TIT",
+        "EN 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ 2.0",
+        "CZ TIT",
+        "EN 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ 2.0",
+        "CZ TIT",
+        "EN 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ 2.0",
+        "CZ TIT",
+        "EN 5.1"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D46",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ",
+      "EN 2.0"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ",
+        "EN 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ",
+        "EN 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ",
+        "EN 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ",
+        "EN 2.0"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D47",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ",
+      "EN 2.0"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ",
+        "EN 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ",
+        "EN 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ",
+        "EN 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ",
+        "EN 2.0"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D48",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ 2.0",
+      "EN"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ 2.0",
+        "EN"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ 2.0",
+        "EN"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ 2.0",
+        "EN"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ 2.0",
+        "EN"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D49",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ 2.0",
+      "EN"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ 2.0",
+        "EN"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ 2.0",
+        "EN"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ 2.0",
+        "EN"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ 2.0",
+        "EN"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D50",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D51",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D52",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT",
+      "EN 2.0"
+     ],
+     "pass": false,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "EN 2.0"
+       ],
+       "pass": false
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ TIT",
+        "EN 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "EN 2.0"
+       ],
+       "pass": false
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "EN 2.0"
+       ],
+       "pass": false
+      }
+     ],
+     "status": "known-limitation"
+    },
+    {
+     "id": "D53",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT",
+      "EN 2.0"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ TIT",
+        "EN 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ TIT",
+        "EN 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ TIT",
+        "EN 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ TIT",
+        "EN 2.0"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D54",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT",
+      "EN 2.0"
+     ],
+     "pass": false,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "EN 2.0"
+       ],
+       "pass": false
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ TIT",
+        "EN 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "EN 2.0"
+       ],
+       "pass": false
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "EN 2.0"
+       ],
+       "pass": false
+      }
+     ],
+     "status": "known-limitation"
+    },
+    {
+     "id": "D55",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "EN 5.1"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "stream",
+       "got": [
+        "EN 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "stream-icu",
+       "got": [
+        "EN 5.1"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D56",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "EN 5.1"
+     ],
+     "pass": false,
+     "variants": [
+      {
+       "variant": "stream",
+       "got": [
+        "CZ",
+        "EN 5.1"
+       ],
+       "pass": false
+      },
+      {
+       "variant": "stream-icu",
+       "got": [
+        "CZ",
+        "EN 5.1"
+       ],
+       "pass": false
+      }
+     ],
+     "status": "known-limitation"
+    },
+    {
+     "id": "D57",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "stream",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "stream-icu",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D58",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT",
+      "EN"
+     ],
+     "pass": false,
+     "variants": [
+      {
+       "variant": "stream",
+       "got": [
+        "CZ TIT",
+        "EN",
+        "EN 7.1"
+       ],
+       "pass": false
+      },
+      {
+       "variant": "stream-icu",
+       "got": [
+        "CZ TIT",
+        "EN",
+        "EN 7.1"
+       ],
+       "pass": false
+      }
+     ],
+     "status": "known-limitation"
+    },
+    {
+     "id": "D59",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT",
+      "EN 7.1"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "stream",
+       "got": [
+        "CZ TIT",
+        "EN 7.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "stream-icu",
+       "got": [
+        "CZ TIT",
+        "EN 7.1"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D60",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D61",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ 2.0",
+      "CZ TIT"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ 2.0",
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ 2.0",
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ 2.0",
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ 2.0",
+        "CZ TIT"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D62",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT",
+      "EN 5.1"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ TIT",
+        "EN 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ TIT",
+        "EN 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ TIT",
+        "EN 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ TIT",
+        "EN 5.1"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D63",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ 2.0",
+      "EN 5.1"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ 2.0",
+        "EN 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ 2.0",
+        "EN 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ 2.0",
+        "EN 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ 2.0",
+        "EN 5.1"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D64",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D65",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ 2.0",
+      "EN 5.1"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ 2.0",
+        "EN 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ 2.0",
+        "EN 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ 2.0",
+        "EN 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ 2.0",
+        "EN 5.1"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D66",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D67",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D68",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D69",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "EN 2.0"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "EN 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "EN 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "EN 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "EN 2.0"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D70",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "D71",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT",
+      "EN 2.0"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ TIT",
+        "EN 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ TIT",
+        "EN 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ TIT",
+        "EN 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ TIT",
+        "EN 2.0"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "X01",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "stream",
+       "got": [
+        "CZ"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "stream-icu",
+       "got": [
+        "CZ"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "X02",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT",
+      "EN 7.1"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "stream",
+       "got": [
+        "CZ TIT",
+        "EN 7.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "stream-icu",
+       "got": [
+        "CZ TIT",
+        "EN 7.1"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "X03",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "1080p Full HD",
+      "WEB-DL"
+     ],
+     "pass": false,
+     "variants": [
+      {
+       "variant": "stream",
+       "got": [
+        "1080p Full HD",
+        "KINO RIP",
+        "WEB-DL"
+       ],
+       "pass": false
+      },
+      {
+       "variant": "stream-icu",
+       "got": [
+        "1080p Full HD",
+        "KINO RIP",
+        "WEB-DL"
+       ],
+       "pass": false
+      }
+     ],
+     "status": "known-limitation"
+    },
+    {
+     "id": "X04",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "stream",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "stream-icu",
+       "got": [],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "X05",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ TIT"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "stream",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "stream-icu",
+       "got": [
+        "CZ TIT"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "X06",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "X07",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "X08",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ 5.1"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ 5.1"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "X09",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ 5.1"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ 5.1"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ 5.1"
+       ],
+       "pass": true
+      }
+     ],
+     "status": "required"
+    },
+    {
+     "id": "X10",
+     "file": "08-codex-beta2.json",
+     "category": "codex-beta2",
+     "expect": [
+      "CZ 2.0"
+     ],
+     "pass": true,
+     "variants": [
+      {
+       "variant": "description",
+       "got": [
+        "CZ 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "description-icu",
+       "got": [
+        "CZ 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "title",
+       "got": [
+        "CZ 2.0"
+       ],
+       "pass": true
+      },
+      {
+       "variant": "single-candidate",
+       "got": [
+        "CZ 2.0"
        ],
        "pass": true
       }
@@ -44853,8 +47889,8 @@
  ],
  "baseline": {
   "config": "baseline/badges-5390b67.json",
-  "passed": 659,
-  "total": 1151,
+  "passed": 675,
+  "total": 1232,
   "results": [
    {
     "id": "R01",
@@ -47206,6 +50242,640 @@
     "pass": false,
     "got": [
      "CZ TIT"
+    ]
+   },
+   {
+    "id": "D01",
+    "pass": false,
+    "got": [
+     "CZ",
+     "EN"
+    ]
+   },
+   {
+    "id": "D02",
+    "pass": false,
+    "got": [
+     "CZ",
+     "CZ TIT",
+     "EN"
+    ]
+   },
+   {
+    "id": "D03",
+    "pass": false,
+    "got": [
+     "CZ 2.0",
+     "CZ 5.1",
+     "CZ TIT",
+     "EN 2.0"
+    ]
+   },
+   {
+    "id": "D04",
+    "pass": false,
+    "got": [
+     "CZ 5.1",
+     "CZ TIT"
+    ]
+   },
+   {
+    "id": "D05",
+    "pass": false,
+    "got": [
+     "CZ 5.1",
+     "CZ TIT"
+    ]
+   },
+   {
+    "id": "D06",
+    "pass": false,
+    "got": [
+     "CZ",
+     "CZ TIT",
+     "EN"
+    ]
+   },
+   {
+    "id": "D07",
+    "pass": false,
+    "got": [
+     "CZ 5.1"
+    ]
+   },
+   {
+    "id": "D08",
+    "pass": false,
+    "got": []
+   },
+   {
+    "id": "D09",
+    "pass": true,
+    "got": [
+     "CZ 2.0"
+    ]
+   },
+   {
+    "id": "D10",
+    "pass": false,
+    "got": [
+     "CZ 2.0",
+     "CZ TIT"
+    ]
+   },
+   {
+    "id": "D11",
+    "pass": false,
+    "got": [
+     "CZ 5.1",
+     "EN 5.1"
+    ]
+   },
+   {
+    "id": "D12",
+    "pass": true,
+    "got": [
+     "CZ TIT",
+     "EN 5.1"
+    ]
+   },
+   {
+    "id": "D13",
+    "pass": false,
+    "got": [
+     "CZ 5.1"
+    ]
+   },
+   {
+    "id": "D14",
+    "pass": false,
+    "got": [
+     "CZ 5.1"
+    ]
+   },
+   {
+    "id": "D15",
+    "pass": false,
+    "got": [
+     "CZ 2.0",
+     "CZ 5.1",
+     "CZ TIT",
+     "EN 2.0"
+    ]
+   },
+   {
+    "id": "D16",
+    "pass": false,
+    "got": [
+     "CZ 5.1",
+     "EN 2.0"
+    ]
+   },
+   {
+    "id": "D17",
+    "pass": false,
+    "got": []
+   },
+   {
+    "id": "D18",
+    "pass": false,
+    "got": [
+     "CZ 5.1",
+     "CZ TIT",
+     "EN 2.0",
+     "EN 5.1"
+    ]
+   },
+   {
+    "id": "D19",
+    "pass": false,
+    "got": [
+     "CZ 5.1",
+     "CZ TIT"
+    ]
+   },
+   {
+    "id": "D20",
+    "pass": false,
+    "got": [
+     "CZ 2.0",
+     "CZ TIT",
+     "EN 5.1"
+    ]
+   },
+   {
+    "id": "D21",
+    "pass": false,
+    "got": [
+     "CZ",
+     "EN"
+    ]
+   },
+   {
+    "id": "D22",
+    "pass": true,
+    "got": [
+     "CZ TIT"
+    ]
+   },
+   {
+    "id": "D23",
+    "pass": false,
+    "got": [
+     "CZ TIT",
+     "EN 5.1"
+    ]
+   },
+   {
+    "id": "D24",
+    "pass": false,
+    "got": [
+     "CZ TIT",
+     "EN 5.1"
+    ]
+   },
+   {
+    "id": "D25",
+    "pass": false,
+    "got": [
+     "CZ",
+     "CZ TIT",
+     "EN"
+    ]
+   },
+   {
+    "id": "D26",
+    "pass": false,
+    "got": [
+     "CZ 2.0",
+     "EN 5.1"
+    ]
+   },
+   {
+    "id": "D27",
+    "pass": true,
+    "got": [
+     "EN 5.1"
+    ]
+   },
+   {
+    "id": "D28",
+    "pass": false,
+    "got": [
+     "CZ 2.0",
+     "EN 5.1"
+    ]
+   },
+   {
+    "id": "D29",
+    "pass": false,
+    "got": [
+     "CZ 5.1",
+     "EN 2.0",
+     "EN 5.1"
+    ]
+   },
+   {
+    "id": "D30",
+    "pass": false,
+    "got": [
+     "CZ",
+     "CZ TIT"
+    ]
+   },
+   {
+    "id": "D31",
+    "pass": false,
+    "got": [
+     "CZ TIT",
+     "EN 5.1"
+    ]
+   },
+   {
+    "id": "D32",
+    "pass": false,
+    "got": [
+     "CZ TIT",
+     "EN 5.1"
+    ]
+   },
+   {
+    "id": "D33",
+    "pass": true,
+    "got": [
+     "CZ TIT",
+     "EN 2.0"
+    ]
+   },
+   {
+    "id": "D34",
+    "pass": false,
+    "got": [
+     "CZ 2.0",
+     "CZ TIT"
+    ]
+   },
+   {
+    "id": "D35",
+    "pass": false,
+    "got": [
+     "CZ TIT"
+    ]
+   },
+   {
+    "id": "D36",
+    "pass": false,
+    "got": [
+     "CZ TIT"
+    ]
+   },
+   {
+    "id": "D37",
+    "pass": false,
+    "got": [
+     "CZ TIT"
+    ]
+   },
+   {
+    "id": "D38",
+    "pass": false,
+    "got": [
+     "CZ TIT"
+    ]
+   },
+   {
+    "id": "D39",
+    "pass": false,
+    "got": [
+     "CZ TIT"
+    ]
+   },
+   {
+    "id": "D40",
+    "pass": false,
+    "got": [
+     "CZ TIT"
+    ]
+   },
+   {
+    "id": "D41",
+    "pass": false,
+    "got": [
+     "CZ TIT"
+    ]
+   },
+   {
+    "id": "D42",
+    "pass": true,
+    "got": [
+     "CZ TIT"
+    ]
+   },
+   {
+    "id": "D43",
+    "pass": true,
+    "got": []
+   },
+   {
+    "id": "D44",
+    "pass": false,
+    "got": [
+     "EN 5.1"
+    ]
+   },
+   {
+    "id": "D45",
+    "pass": true,
+    "got": [
+     "CZ 2.0",
+     "CZ TIT",
+     "EN 5.1"
+    ]
+   },
+   {
+    "id": "D46",
+    "pass": false,
+    "got": [
+     "CZ 5.1",
+     "EN 2.0",
+     "EN 5.1"
+    ]
+   },
+   {
+    "id": "D47",
+    "pass": false,
+    "got": [
+     "CZ 5.1",
+     "EN 2.0",
+     "EN 5.1"
+    ]
+   },
+   {
+    "id": "D48",
+    "pass": false,
+    "got": [
+     "CZ 2.0",
+     "EN 5.1"
+    ]
+   },
+   {
+    "id": "D49",
+    "pass": false,
+    "got": [
+     "CZ 2.0",
+     "EN 5.1"
+    ]
+   },
+   {
+    "id": "D50",
+    "pass": false,
+    "got": []
+   },
+   {
+    "id": "D51",
+    "pass": false,
+    "got": [
+     "CZ 2.0",
+     "EN 2.0"
+    ]
+   },
+   {
+    "id": "D52",
+    "pass": false,
+    "got": [
+     "CZ 2.0",
+     "CZ TIT",
+     "EN 2.0"
+    ]
+   },
+   {
+    "id": "D53",
+    "pass": false,
+    "got": [
+     "CZ 2.0",
+     "CZ TIT",
+     "EN 2.0"
+    ]
+   },
+   {
+    "id": "D54",
+    "pass": false,
+    "got": [
+     "CZ 2.0",
+     "CZ TIT",
+     "EN 2.0"
+    ]
+   },
+   {
+    "id": "D55",
+    "pass": false,
+    "got": [
+     "CZ 5.1",
+     "EN 5.1"
+    ]
+   },
+   {
+    "id": "D56",
+    "pass": false,
+    "got": [
+     "CZ 5.1",
+     "EN 5.1"
+    ]
+   },
+   {
+    "id": "D57",
+    "pass": false,
+    "got": [
+     "CZ 5.1",
+     "CZ TIT"
+    ]
+   },
+   {
+    "id": "D58",
+    "pass": false,
+    "got": [
+     "CZ 7.1",
+     "CZ TIT",
+     "EN",
+     "EN 7.1"
+    ]
+   },
+   {
+    "id": "D59",
+    "pass": false,
+    "got": [
+     "CZ 7.1",
+     "CZ TIT",
+     "EN 7.1"
+    ]
+   },
+   {
+    "id": "D60",
+    "pass": false,
+    "got": [
+     "CZ",
+     "EN"
+    ]
+   },
+   {
+    "id": "D61",
+    "pass": false,
+    "got": [
+     "CZ 2.0",
+     "CZ TIT",
+     "EN 2.0"
+    ]
+   },
+   {
+    "id": "D62",
+    "pass": true,
+    "got": [
+     "CZ TIT",
+     "EN 5.1"
+    ]
+   },
+   {
+    "id": "D63",
+    "pass": false,
+    "got": [
+     "CZ 2.0",
+     "CZ TIT",
+     "EN 5.1"
+    ]
+   },
+   {
+    "id": "D64",
+    "pass": false,
+    "got": [
+     "CZ",
+     "CZ TIT",
+     "EN"
+    ]
+   },
+   {
+    "id": "D65",
+    "pass": false,
+    "got": [
+     "CZ 2.0",
+     "CZ 5.1",
+     "EN 5.1"
+    ]
+   },
+   {
+    "id": "D66",
+    "pass": false,
+    "got": [
+     "CZ 5.1",
+     "CZ 7.1",
+     "EN 7.1"
+    ]
+   },
+   {
+    "id": "D67",
+    "pass": false,
+    "got": [
+     "EN"
+    ]
+   },
+   {
+    "id": "D68",
+    "pass": false,
+    "got": []
+   },
+   {
+    "id": "D69",
+    "pass": true,
+    "got": [
+     "EN 2.0"
+    ]
+   },
+   {
+    "id": "D70",
+    "pass": false,
+    "got": [
+     "CZ TIT"
+    ]
+   },
+   {
+    "id": "D71",
+    "pass": false,
+    "got": [
+     "CZ 2.0",
+     "CZ 5.1",
+     "CZ TIT",
+     "EN 2.0"
+    ]
+   },
+   {
+    "id": "X01",
+    "pass": true,
+    "got": [
+     "CZ"
+    ]
+   },
+   {
+    "id": "X02",
+    "pass": true,
+    "got": [
+     "CZ TIT",
+     "EN 7.1"
+    ]
+   },
+   {
+    "id": "X03",
+    "pass": true,
+    "got": [
+     "1080p Full HD",
+     "WEB-DL"
+    ]
+   },
+   {
+    "id": "X04",
+    "pass": true,
+    "got": []
+   },
+   {
+    "id": "X05",
+    "pass": false,
+    "got": [
+     "CZ 5.1",
+     "CZ TIT"
+    ]
+   },
+   {
+    "id": "X06",
+    "pass": false,
+    "got": [
+     "CZ TIT"
+    ]
+   },
+   {
+    "id": "X07",
+    "pass": false,
+    "got": [
+     "CZ 5.1"
+    ]
+   },
+   {
+    "id": "X08",
+    "pass": true,
+    "got": [
+     "CZ 5.1"
+    ]
+   },
+   {
+    "id": "X09",
+    "pass": true,
+    "got": [
+     "CZ 5.1"
+    ]
+   },
+   {
+    "id": "X10",
+    "pass": false,
+    "got": [
+     "CZ 2.0",
+     "EN 5.1"
     ]
    },
    {
@@ -52615,7 +56285,7 @@
   ]
  },
  "videoParity": {
-  "checked": 4523,
+  "checked": 4827,
   "diffs": [
    {
     "id": "V005",
@@ -53041,6 +56711,36 @@
     ],
     "v1": [
      "720p HD"
+    ],
+    "allowed": true,
+    "change": "V2-cam-ts"
+   },
+   {
+    "id": "X03",
+    "variant": "stream",
+    "v2": [
+     "1080p Full HD",
+     "KINO RIP",
+     "WEB-DL"
+    ],
+    "v1": [
+     "1080p Full HD",
+     "WEB-DL"
+    ],
+    "allowed": true,
+    "change": "V2-cam-ts"
+   },
+   {
+    "id": "X03",
+    "variant": "stream-icu",
+    "v2": [
+     "1080p Full HD",
+     "KINO RIP",
+     "WEB-DL"
+    ],
+    "v1": [
+     "1080p Full HD",
+     "WEB-DL"
     ],
     "allowed": true,
     "change": "V2-cam-ts"
