@@ -20,10 +20,17 @@ export const VIDEO_CHANGES = [
   },
   {
     id: 'V2-cam-ts',
-    why: 'Samostatné scénové značky CAM/HDTS/TS/TC/HDTC jen velkými písmeny a ohraničené tečkou/mezerou/závorkou na obou stranách. Přípona „.ts“ (malá písmena), MPEG-TS a slova jako „Cam“ nespustí varování.',
+    why: 'Samostatné scénové značky CAM/HDTS/TS/TC/HDTC/TELESYNC/TELECINE jen velkými písmeny a ohraničené tečkou/mezerou/podtržítkem/závorkou na obou stranách. ' +
+      'beta.2 (audit A4): větev je UVNITŘ původní alternace KINO RIP, takže ji stejně jako „camrip“ vyřadí vyšší zdroj (REMUX, Blu-ray, WEB-DL, WEBRip, HDTV, DVD RIP) ' +
+      'kdekoli v kandidátovi; transportní kontejnery MPEG-TS / MPEG_TS / M2TS a přípona „.ts“ (i „.TS“ na konci) varování nespustí.',
     filters: ['kinorip'],
-    from: String.raw`|tc[\s._-]*rip)\b`,
-    to: String.raw`|tc[\s._-]*rip)\b|(?<=[\s._\[(])(?-i:CAM|HDTS|TS|TC|HDTC|TELESYNC|TELECINE)(?=[\s._\])])`,
+    edits: [
+      {
+        from: String.raw`[\s\S]*\b(?:kino[\s._-]*rip|`,
+        to: String.raw`[\s\S]*(?:(?<=[\s._\[(])(?<!mpeg[\s._-])(?-i:CAM|HDTS|TS|TC|HDTC|TELESYNC|TELECINE)(?=[\s._\])])|\b(?:kino[\s._-]*rip|`,
+      },
+      { from: String.raw`|tc[\s._-]*rip)\b`, to: String.raw`|tc[\s._-]*rip)\b)` },
+    ],
   },
   {
     id: 'V3-perf-anchor',

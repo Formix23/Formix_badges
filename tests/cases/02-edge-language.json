@@ -78,7 +78,7 @@
     { "id": "E075", "category": "domain", "scope": "lang", "text": "Source: hellspy.cz. Enjoy", "expect": [] },
     { "id": "E076", "category": "domain", "scope": "lang", "text": "webshare.cz 5.1", "expect": [], "note": "Doména .cz s malými písmeny + kanály." },
     { "id": "E077", "category": "free-en", "scope": "lang", "text": "Disponible en 5.1", "expect": [] },
-    { "id": "E078", "category": "free-en", "scope": "lang", "text": "English 5.1", "expect": ["EN 5.1"] },
+    { "id": "E078", "category": "free-en", "scope": "lang", "text": "English 5.1", "expect": [], "beta1Expect": ["EN 5.1"], "policyChange": "beta.2 (audit E088): plný název jazyka (English/Czech) ve volném textu oddělený mezerou se s kanály nespojuje – řetězec je nerozlišitelný od názvu filmu 'Johnny English 2.0'. Spojení zůstává v audio sekci ('Audio: English 5.1') a ve strojové konvenci ('Movie.English.5.1'). E078 a E088 si v beta.1 odporovaly; zvoleno konzervativní chování doporučené auditem." },
     { "id": "E079", "category": "dub", "scope": "lang", "text": "English dub", "expect": ["EN"] },
     { "id": "E080", "category": "dub", "scope": "lang", "text": "anglický dabing, české titulky", "expect": ["EN", "CZ TIT"] },
     { "id": "E081", "category": "dub", "scope": "lang", "text": "CZ verze", "expect": ["CZ"] },
@@ -88,7 +88,7 @@
     { "id": "E085", "category": "multi-subs", "scope": "lang", "text": "Multi Subs", "expect": [] },
     { "id": "E086", "category": "titles", "scope": "lang", "text": "Czech Dream (2004) 1080p", "expect": [] },
     { "id": "E087", "category": "titles", "scope": "lang", "text": "The English Patient 1996 1080p", "expect": [] },
-    { "id": "E088", "category": "titles", "scope": "lang", "text": "Johnny English 2.0", "expect": [], "status": "known-limitation", "note": "Název filmu 'Johnny English' následovaný verzí/kanály je nerozlišitelný od 'English 2.0'. Ideál = nic (očekávání), pravidla vrátí EN 2.0. Volné spojení jazyk→kanály je vědomý kompromis (Czech release konvence)." },
+    { "id": "E088", "category": "titles", "scope": "lang", "text": "Johnny English 2.0", "expect": [], "note": "beta.1: zdokumentovaný limit (vracelo EN 2.0). beta.2: opraveno – plný název jazyka se ve volném textu s mezerami nespojuje s kanály (viz E078)." },
     { "id": "E089", "category": "sub-before-audio", "scope": "lang", "text": "Subtitles: EN, CZ\nAudio: CZ 5.1", "expect": ["CZ 5.1", "CZ TIT"] },
     { "id": "E090", "category": "dub-label", "scope": "lang", "text": "Subtitles: EN Audio: CZ", "expect": ["CZ"] },
     { "id": "E091", "category": "subs-label", "scope": "lang", "text": "Titulky: CZ, EN | Zvuk: EN 5.1", "expect": ["EN 5.1", "CZ TIT"] },
@@ -102,7 +102,7 @@
     { "id": "E099", "category": "subs-format", "scope": "lang", "text": "Movie.2023.1080p.WEB-DL.CZ.EN.mkv + cz.srt", "expect": ["CZ", "EN", "CZ TIT"], "variants": ["description", "raw"] },
     { "id": "E100", "category": "language-name", "scope": "lang", "text": "Audio: čeština, angličtina", "expect": ["CZ", "EN"] },
     { "id": "E101", "category": "language-name", "scope": "lang", "text": "Zvuk: Čeština 5.1, Angličtina 7.1", "expect": ["CZ 5.1", "EN 7.1"] },
-    { "id": "E102", "category": "long-list", "scope": "lang", "text": "Subtitles: English, Deutsch, Français, Español, Italiano, Polski, Magyar, Čeština", "expect": ["CZ TIT"], "status": "known-limitation", "note": "Jazyky zapsané nativním jménem s diakritikou (Français, Español, Italiano, Magyar) nejsou ve slovníku seznamu; seznam se přeruší a CZ na konci nedosáhne. Ideál CZ TIT, pravidla vrátí nic – bezpečná chyba (nezobrazí)." },
+    { "id": "E102", "category": "long-list", "scope": "lang", "text": "Subtitles: English, Deutsch, Français, Español, Italiano, Polski, Magyar, Čeština", "expect": ["CZ TIT"], "note": "beta.1: zdokumentovaný limit. beta.2: opraveno – nativní názvy jazyků ve slovníku a bezpečné přeskakování libovolné položky ukončené oddělovačem seznamu v titulkové sekci." },
     { "id": "E103", "category": "long-list", "scope": "lang", "text": "Subtitles: EN, DE, FR, ES, IT, PL, HU, NL, SV, CZ", "expect": ["CZ TIT"] },
     { "id": "E104", "category": "mixed", "scope": "lang", "text": "Audio: EN 5.1 / Subtitles: EN, CZ (forced), CZ", "expect": ["EN 5.1", "CZ TIT"] }
   ]

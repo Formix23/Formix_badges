@@ -1,5 +1,6 @@
-# FORMIX Badges 2.0 – testy nad skutečným java.util.regex (Nuvio harness).
+# FORMIX Badges 2.0 – testy nad skutečným java.util.regex (Nuvio harness) a ICU.
 # Pouze testy: žádný deploy, žádné secrets, žádné zápisy do repozitáře.
+# beta.2: rychlé testy správnosti jsou oddělené od jednoho dlouhého výkonového jobu (audit Codex P3).
 name: tests
 
 on:
@@ -12,16 +13,16 @@ permissions:
   contents: read
 
 jobs:
-  harness:
-    name: JDK ${{ matrix.java }} / Nuvio ${{ matrix.nuvio }}
+  correctness:
+    name: Správnost JDK ${{ matrix.java }} / Nuvio ${{ matrix.nuvio }}
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
       matrix:
         include:
-          - { java: '11', nuvio: 'dev', nashorn: false, args: '--adv-limit-ms 2000' }
-          - { java: '17', nuvio: 'dev', nashorn: true, args: '--adv-limit-ms 2000' }
-          - { java: '17', nuvio: '1.1.1', nashorn: true, args: '--nuvio 1.1.1 --no-perf' }
+          - { java: '11', nuvio: 'dev', nashorn: false, args: '' }
+          - { java: '17', nuvio: 'dev', nashorn: true, args: '' }
+          - { java: '17', nuvio: '1.1.1', nashorn: true, args: '--nuvio 1.1.1' }
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -44,13 +45,13 @@ jobs:
             curl -fsSLO "$base/org/ow2/asm/$a/7.3.1/$a-7.3.1.jar"
           done
           echo "NASHORN_CP=$(ls "$PWD"/*.jar | paste -sd:)" >> "$GITHUB_ENV"
-      - name: Testy
+      - name: Testy správnosti
         run: |
           set -o pipefail
           node tools/run-tests.mjs ${{ matrix.args }} 2>&1 | tee test-output.log && rc=0 || rc=$?
-          # Selhání a měření jako veřejné anotace (logy jobu jsou bez přihlášení nedostupné).
-          grep -E 'FAIL [^0]|PERF FAIL|PARITY FAIL|COMPILE ERROR|neodpovídá|Exception|VYSLEDEK: FAIL' test-output.log | head -40 | sed 's/^ */::error title=Testy::/' || true
-          grep -E '^ *PERF ' test-output.log | head -20 | sed 's/^ */::notice title=Vykon::/' || true
+          # Selhání jako veřejné anotace (logy jobu jsou bez přihlášení nedostupné).
+          grep -E 'FAIL [^0]|PARITY FAIL|COMPILE ERROR|neodpovídá|Exception|VYSLEDEK: FAIL|NEOCEKAVANYCH [^0]' test-output.log | head -40 | sed 's/^ */::error title=Testy::/' || true
+          grep -E '^ *PASS [0-9]|PARITA' test-output.log | head -5 | sed 's/^ */::notice title=Spravnost::/' || true
           exit $rc
       - name: Souhrn
         if: always()
@@ -60,3 +61,61 @@ jobs:
         with:
           name: results-jdk${{ matrix.java }}-nuvio-${{ matrix.nuvio }}
           path: tests/results/
+
+  perf:
+    # Jediný dlouhý výkonový běh. Limit adversarial 2000 ms pro sdílený runner je převzatý z beta.1 (nezvyšuje se);
+    # poměrové brány vůči v1 (0,25× / 2,0×) a škálování (≤ 3,0× na zdvojnásobení) platí beze změny.
+    name: Výkon JDK 11 / Nuvio dev
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '11'
+      - run: npm ci
+      - name: Výkonová sada
+        run: |
+          set -o pipefail
+          node tools/run-tests.mjs --perf --adv-limit-ms 2000 2>&1 | tee test-output.log && rc=0 || rc=$?
+          grep -E 'PERF FAIL|Exception|VYSLEDEK: FAIL' test-output.log | head -20 | sed 's/^ */::error title=Vykon::/' || true
+          grep -E '^ *(PERF|SCALE) ' test-output.log | head -30 | sed 's/^ */::notice title=Vykon::/' || true
+          exit $rc
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: results-perf-jdk11
+          path: tests/results/
+
+  icu:
+    # Stejné vzory a kandidáti přes skutečný ICU regex engine (systémová icu.dll Windows, C API uregex_*).
+    name: ICU (Windows icu.dll) vs JVM
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '11'
+      - run: npm ci
+      - name: Dump kandidátů z harnessu (JVM)
+        shell: bash
+        run: node tools/run-tests.mjs --dump-icu tests/results/icu-dump.json
+      - name: Porovnání v ICU
+        shell: bash
+        run: |
+          set -o pipefail
+          node tools/icu-check.mjs 2>&1 | tee icu-output.log && rc=0 || rc=$?
+          grep -E '^ICU|neshoda|COMPILE|RUN|DIFF' icu-output.log | head -30 | sed 's/^ */::notice title=ICU::/' || true
+          exit $rc
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: results-icu
+          path: tests/results/icu-check.json

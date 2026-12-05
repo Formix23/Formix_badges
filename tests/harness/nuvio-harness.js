@@ -40,9 +40,22 @@ function nanos() { return System.nanoTime(); }
 
 // ------------------------------------------------------------------ Nuvio: parser + compile
 var MAX_BINGE_GROUP_LENGTH = 1024;
+// Nuvio: replace(Regex("\\s+"), " "). Na JVM je \s jen ASCII [ \t\n\x0B\f\r]. Na Androidu je java.util.regex
+// implementovan nad ICU, kde \s = [\t\n\f\r\p{Z}] (vcetne NBSP, U+2028, U+2000-U+200A, U+3000). Harness proto
+// vyhodnocuje vybrane varianty v obou rezimech (NORM_MODE 'jvm' a 'icu').
 var WHITESPACE = Pattern.compile('\\s+');
-function normalizeWs(s) { return WHITESPACE.matcher(s).replaceAll(' ') + ''; }
-function ktTrim(s) { return (new JString(s)).trim() + ''; } // Kotlin trim() ~ Char.isWhitespace; pro testovaci vstupy shodne
+var WHITESPACE_ICU = Pattern.compile('[\\t\\n\\f\\r\\p{Z}]+');
+var NORM_MODE = 'jvm';
+function normalizeWs(s) { return (NORM_MODE === 'icu' ? WHITESPACE_ICU : WHITESPACE).matcher(s).replaceAll(' ') + ''; }
+// Kotlin String.trim() odstranuje znaky, pro ktere plati Char.isWhitespace() = Character.isWhitespace || Character.isSpaceChar
+// (napr. U+001C..U+001F, NBSP, U+2028). java.lang.String.trim() by odstranil jen znaky <= U+0020.
+function isKtWhitespace(c) { return Character.isWhitespace(c | 0) || Character.isSpaceChar(c | 0); }
+function ktTrim(s) {
+  var a = 0, b = s.length;
+  while (a < b && isKtWhitespace(s.charCodeAt(a))) a++;
+  while (b > a && isKtWhitespace(s.charCodeAt(b - 1))) b--;
+  return s.substring(a, b);
+}
 
 function parseImport(sourceUrl, payloadText) {
   var decoded = JSON.parse(payloadText);
@@ -254,24 +267,32 @@ function sameSet(a, b) { return a.length === b.length && a.join('\u0001') === b.
 
 function variantsFor(c) {
   var v = [];
-  if (c.player) { v.push({ kind: 'player', player: c.player }); return v; }
-  if (c.stream) { v.push({ kind: 'stream', stream: c.stream }); return v; }
+  if (c.player) { v.push({ kind: 'player', player: c.player }, { kind: 'player-icu', player: c.player, norm: 'icu' }); return v; }
+  if (c.stream) { v.push({ kind: 'stream', stream: c.stream }, { kind: 'stream-icu', stream: c.stream, norm: 'icu' }); return v; }
   var text = c.text;
   // Varianta "title" pridava name 'Addon 4K' (realisticky nazev addonu), coz u video pripadu meni rozliseni.
   var only = c.variants || (c.scope === 'video' ? ['description', 'filename', 'lines', 'raw'] : ['description', 'title', 'lines', 'raw']);
-  if (only.indexOf('description') >= 0) v.push({ kind: 'description', stream: { description: text } });
+  if (only.indexOf('description') >= 0) {
+    v.push({ kind: 'description', stream: { description: text } });
+    v.push({ kind: 'description-icu', stream: { description: text }, norm: 'icu' });
+  }
   if (only.indexOf('title') >= 0) v.push({ kind: 'title', stream: { name: 'Addon 4K', title: text, addonName: 'Formix Test Addon' } });
   if (only.indexOf('filename') >= 0) v.push({ kind: 'filename', stream: { behaviorHints: { filename: text } } });
   if (only.indexOf('lines') >= 0 && text.indexOf('\n') >= 0) {
     var lines = text.split('\n');
     v.push({ kind: 'lines-as-fields', stream: { name: lines[0], title: lines[1], description: lines.slice(2).join('\n') || null } });
   }
-  if (only.indexOf('raw') >= 0) v.push({ kind: 'raw-candidate-list', candidates: [text] });
+  // "raw" v souborech pripadu = jediny kandidat predany do matchedBadges (normalizuje se jako v Nuvio, nejde o surovy text).
+  if (only.indexOf('raw') >= 0) v.push({ kind: 'single-candidate', candidates: [text] });
   return v;
 }
 
 function runVariant(variant, filters, nuvioVersion) {
-  if (variant.kind === 'player') return matchedPlayerBadges(variant.player, filters).badges;
+  NORM_MODE = variant.norm || 'jvm';
+  try { return runVariantInner(variant, filters, nuvioVersion); } finally { NORM_MODE = 'jvm'; }
+}
+function runVariantInner(variant, filters, nuvioVersion) {
+  if (variant.player) return matchedPlayerBadges(variant.player, filters).badges;
   if (variant.candidates) return matchedBadges(variant.candidates, filters);
   var pooled = matchedBadgesPooled(variant.stream, filters, nuvioVersion);
   var listed = matchedBadges(badgeMatchCandidates(variant.stream, nuvioVersion), filters);
@@ -284,12 +305,16 @@ function runVariant(variant, filters, nuvioVersion) {
 // pokud pripad neuvadi zamernou zmenu "videoChange". Jazykove zmeny tak nemohou rozbit video chovani.
 function videoParity(cases, newFilters, baseFilters, nuvioVersion) {
   var video = scopeFilter('video'), diffs = [], checked = 0;
+  var videoNames = {};
+  newFilters.filter(video).forEach(function (f) { videoNames[f.name] = 1; });
   cases.forEach(function (c) {
+    var expVideo = (c.expect || []).filter(function (n) { return videoNames[n]; }).sort();
     variantsFor(c).forEach(function (v) {
       var a = names(runVariant(v, newFilters, nuvioVersion).filter(video));
       var b = names(runVariant(v, baseFilters, nuvioVersion).filter(video));
       checked++;
-      if (!sameSet(a, b)) diffs.push({ id: c.id, variant: v.kind, v2: a, v1: b, allowed: !!c.videoChange, change: c.videoChange || null });
+      // Povoleno jen tehdy, kdyz pripad deklaruje zamernou zmenu (videoChange) a v2 vrati presne ocekavanou video mnozinu.
+      if (!sameSet(a, b)) diffs.push({ id: c.id, variant: v.kind, v2: a, v1: b, allowed: !!c.videoChange && sameSet(a, expVideo), change: c.videoChange || null });
     });
   });
   return { checked: checked, diffs: diffs };
@@ -330,24 +355,60 @@ function perfSuite(filters) {
   return r;
 }
 
+// Skalovani: stejny vstup v delkach n, 2n, 4n. Linearni algoritmus ~2x na zdvojnasobeni, kvadraticky ~4x.
+// Brana nezavisla na stroji: kazdy pomer zdvojnasobeni <= SCALE_RATIO_MAX.
+function scalingSuite(filters) {
+  function rep(s, n) { var o = ''; for (var i = 0; i < n; i++) o += s; return o; }
+  function rnd(n) { var s = '', x = 777; for (var i = 0; i < n; i++) { x = (x * 1103515245 + 12345) & 0x7fffffff; s += String.fromCharCode(32 + (x % 95)); } return s; }
+  function median(a) { a = a.slice().sort(function (x, y) { return x - y; }); return a[a.length >> 1]; }
+  var inputs = [
+    { label: '"audio "', make: function (k) { return rep('audio ', 1000 * k); } },
+    { label: '"CZ " bez kanalu', make: function (k) { return rep('CZ ', 1000 * k); } },
+    { label: '"Audio: " + "CZ DD+ DTS "', make: function (k) { return 'Audio: ' + rep('CZ DD+ DTS ', 500 * k); } },
+    { label: '"Subtitles: " + seznam jazyku', make: function (k) { return 'Subtitles: ' + rep('EN, DE, ', 400 * k) + 'CZ'; } },
+    { label: 'nahodne ASCII', make: function (k) { return rnd(2500 * k); } },
+    { label: '"WEB__________ "', make: function (k) { return rep('WEB__________ ', 250 * k); } }
+  ];
+  var out = [];
+  inputs.forEach(function (inp) {
+    var sizes = [1, 2, 4], times = [];
+    for (var w = 0; w < 3; w++) matchedBadgesPooled({ description: inp.make(1) }, filters, 'dev');
+    sizes.forEach(function (k) {
+      var text = inp.make(k), runs = [];
+      for (var i = 0; i < 5; i++) { var t0 = nanos(); matchedBadgesPooled({ description: text }, filters, 'dev'); runs.push((nanos() - t0) / 1e6); }
+      times.push({ chars: text.length, medianMs: median(runs) });
+    });
+    out.push({ label: inp.label, points: times, ratios: [times[1].medianMs / times[0].medianMs, times[2].medianMs / times[1].medianMs] });
+  });
+  return out;
+}
+
 // ------------------------------------------------------------------ hlavni beh
 function parseArgs(a) {
-  var o = { configs: [], cases: 'tests/cases', out: null, nuvio: 'dev', perf: true, baseline: null, label: null, advLimitMs: 500 };
+  var o = { configs: [], cases: [], out: null, nuvio: 'dev', perf: true, baseline: null, label: null, advLimitMs: 500, dumpIcu: null };
   for (var i = 0; i < a.length; i++) {
     if (a[i] === '--config') o.configs.push(a[++i]);
     else if (a[i] === '--baseline') o.baseline = a[++i];
-    else if (a[i] === '--cases') o.cases = a[++i];
+    else if (a[i] === '--cases') o.cases.push(a[++i]);
+    else if (a[i] === '--dump-icu') o.dumpIcu = a[++i];
     else if (a[i] === '--out') o.out = a[++i];
     else if (a[i] === '--nuvio') o.nuvio = a[++i];
     else if (a[i] === '--no-perf') o.perf = false;
+    else if (a[i] === '--perf-only') { o.perf = true; o.perfOnly = true; }
     else if (a[i] === '--adv-limit-ms') o.advLimitMs = +a[++i];
   }
+  if (o.cases.length === 0) o.cases.push('tests/cases');
   return o;
 }
 
-function loadCases(dir) {
-  var all = [];
-  listJson(dir).forEach(function (file) {
+// --cases prijima adresar (vsechny *.json) i jednotlivy soubor; lze opakovat.
+function loadCases(paths) {
+  var all = [], files = [];
+  paths.forEach(function (p) {
+    if (Files.isDirectory(Paths.get(p))) listJson(p).forEach(function (f) { files.push(f); });
+    else files.push(p);
+  });
+  files.forEach(function (file) {
     var doc = JSON.parse(readText(file));
     (doc.cases || doc).forEach(function (c) {
       c.file = String(Paths.get(file).getFileName());
@@ -373,16 +434,48 @@ function evaluate(configPath, cases, nuvioVersion) {
       if (!pass) ok = false;
       vr.push({ variant: v.kind, got: got, pass: pass });
     });
-    res.results.push({ id: c.id, file: c.file, category: c.category || '', expect: exp, pass: ok, variants: vr, status: c.status || 'required' });
+    var status = c.status || 'required';
+    // Zdokumentovany limit bez technickeho zduvodneni se nepocita jako limit, ale jako chyba.
+    if (status === 'known-limitation' && !c.limitation) status = 'required';
+    res.results.push({ id: c.id, file: c.file, category: c.category || '', expect: exp, pass: ok, variants: vr, status: status });
   });
   res.filterTiming = comp.filters.map(function (f) { return { id: f.id, calls: f.calls, totalMs: f.nanos / 1e6 }; });
   res.filters = comp.filters;
   return res;
 }
 
+// Pro overeni v ICU (tools/icu-check.*): kandidati kazde varianty seznamu streamu po normalizaci + vysledek JVM.
+function dumpForIcu(path, cases, filters, nuvioVersion) {
+  var rows = [];
+  cases.forEach(function (c) {
+    variantsFor(c).forEach(function (v) {
+      if (v.player) return;
+      NORM_MODE = v.norm || 'jvm';
+      try {
+        var cands = v.candidates ? v.candidates.map(normalizeWs) : badgeMatchCandidates(v.stream, nuvioVersion);
+        var got = names(runVariantInner(v, filters, nuvioVersion));
+        rows.push({ id: c.id, variant: v.kind, candidates: cands, jvm: got });
+      } finally { NORM_MODE = 'jvm'; }
+    });
+  });
+  // Adversarial vstupy vykonove sady: v ICU se nesmi objevit chyba (napr. U_REGEX_STACK_OVERFLOW) a vysledek = JVM.
+  function rep(s, n) { var o = ''; for (var i = 0; i < n; i++) o += s; return o; }
+  var rnd = (function () { var s = '', x = 12345; for (var i = 0; i < 20000; i++) { x = (x * 1103515245 + 12345) & 0x7fffffff; s += String.fromCharCode(32 + (x % 95)); } return s; })();
+  [['adv-audio', rep('audio ', 4000)], ['adv-cz', rep('CZ ', 3000)], ['adv-subs', 'Subtitles: ' + rep('EN, DE, ', 1000) + 'CZ'],
+   ['adv-codec', 'Audio: ' + rep('CZ DD+ DTS ', 3000)], ['adv-random', rnd], ['adv-long', rep('Audio: CZ 5.1, EN 7.1 / Subtitles: CZ, EN | 2160p HDR | ', 180)],
+   ['adv-binge', rep('cz|en|5.1|', 102) + 'abcd']].forEach(function (a) {
+    var st = { description: a[1] };
+    rows.push({ id: a[0], variant: 'adversarial', candidates: badgeMatchCandidates(st, nuvioVersion),
+      jvm: names(runVariantInner({ kind: 'adversarial', stream: st }, filters, nuvioVersion)) });
+  });
+  writeText(path, JSON.stringify(rows));
+  print('  ICU dump: ' + rows.length + ' variant -> ' + path);
+}
+
 function main(argv) {
   var o = parseArgs(argv);
-  var cases = loadCases(o.cases);
+  // --perf-only: jen vykonova sada (bez pripadu spravnosti a video parity) – samostatny pomaly beh.
+  var cases = o.perfOnly ? [] : loadCases(o.cases);
   var javaInfo = System.getProperty('java.vendor') + ' ' + System.getProperty('java.version') + ' (' + System.getProperty('java.vm.name') + ')';
   print('FORMIX Nuvio harness | Java ' + javaInfo + ' | Nuvio pipeline ' + o.nuvio + ' | ' + cases.length + ' pripadu');
   var report = { java: javaInfo, nuvio: o.nuvio, generatedCases: cases.length, configs: [] };
@@ -392,7 +485,8 @@ function main(argv) {
   //    a prumer <= ADV_RATIO x v1 (nezavisle na stroji, pokud je --baseline),
   //  * typicky stream: prumer <= TYPICAL_RATIO x v1 (pokud je --baseline), jinak <= TYPICAL_LIMIT_MS.
   var ADV_LIMIT_MS = o.advLimitMs, ADV_RATIO = 0.25, TYPICAL_LIMIT_MS = 3, TYPICAL_RATIO = 2.0;
-  var basePerf = null;
+  var basePerf = null, SCALE_RATIO_MAX = 3.0;
+  // Baseline v1 se meri JEDNOU; stejny vzorek slouzi branam i reportu.
   if (o.baseline && o.perf) { var bpre = evaluate(o.baseline, [], o.nuvio); basePerf = perfSuite(bpre.filters); }
   o.configs.forEach(function (cfg) {
     var r = evaluate(cfg, cases, o.nuvio);
@@ -426,6 +520,15 @@ function main(argv) {
       p.ratioToV1 = b ? +(p.avgMs / b.avgMs).toFixed(3) : null;
       if (bad) { print('  PERF FAIL ' + p.label + ': ' + bad); exitCode = 1; }
     });
+    if (o.perf) {
+      entry.scaling = scalingSuite(r.filters);
+      entry.scaling.forEach(function (sc) {
+        var worst = Math.max(sc.ratios[0], sc.ratios[1]);
+        print('  SCALE ' + sc.label + ': ' + sc.points.map(function (p) { return p.chars + ' zn ' + p.medianMs.toFixed(2) + ' ms'; }).join(' -> ') + ' | pomery ' + sc.ratios.map(function (x) { return x.toFixed(2); }).join(', '));
+        if (worst > SCALE_RATIO_MAX) { print('  PERF FAIL skalovani ' + sc.label + ': pomer ' + worst.toFixed(2) + ' > ' + SCALE_RATIO_MAX); exitCode = 1; }
+      });
+    }
+    if (o.dumpIcu) dumpForIcu(o.dumpIcu, cases, r.filters, o.nuvio);
     if (primaryFilters == null) primaryFilters = r.filters;
     report.configs.push(entry);
   });
@@ -443,7 +546,7 @@ function main(argv) {
     if (unexpected.length > 0) exitCode = 1;
     report.videoParity = par;
     if (o.perf) {
-      report.baseline.perf = perfSuite(b.filters);
+      report.baseline.perf = basePerf;
       report.baseline.perf.forEach(function (p) { print('  PERF ' + p.label + ': prumer ' + p.avgMs.toFixed(3) + ' ms, nejhorsi ' + p.worstMs.toFixed(3) + ' ms  | ' + p.slowestFilters.map(function (t) { return t.id + ' ' + t.avgMs; }).join(', ')); });
     }
   }

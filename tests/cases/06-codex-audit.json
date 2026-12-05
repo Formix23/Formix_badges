@@ -1,0 +1,977 @@
+{
+ "description": "Nezávislá sada auditora Codex (docs/CODEX_AUDIT_BETA1.md, 52 případů). Očekávání převzata beze změny z auditu; auditRecorded = výsledky beta.1 a v1 zapsané auditorem (první varianta). Případy, které se ani po opravě nedají v konfiguraci Nuvio splnit, mají status known-limitation a technické zdůvodnění v poli limitation – jejich očekávání zůstává auditorovo.",
+ "source": "https://github.com/Formix23/Formix_badges/blob/6a72d6042203cb2159eec2e43aab07de662f02bc/docs/CODEX_AUDIT_BETA1.md",
+ "cases": [
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C01",
+   "text": "Subtitles: EN, CZ 5.1",
+   "expect": [
+    "CZ TIT"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "CZ TIT"
+    ],
+    "v1": [
+     "CZ 5.1",
+     "CZ TIT"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C02",
+   "text": "Subtitles: Czech | EN 5.1",
+   "expect": [
+    "CZ TIT"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "CZ TIT",
+     "EN 5.1"
+    ],
+    "v1": [
+     "CZ TIT",
+     "EN 5.1"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C03",
+   "text": "Subtitles: English, French, German, Spanish, EN 5.1",
+   "expect": [],
+   "auditRecorded": {
+    "beta1": [
+     "EN 5.1"
+    ],
+    "v1": [
+     "EN 5.1"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C04",
+   "text": "Subtitles: EN, [CZ].",
+   "expect": [
+    "CZ TIT"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "CZ"
+    ],
+    "v1": [
+     "CZ TIT"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C05",
+   "text": "No subtitles: EN, CZ",
+   "expect": [],
+   "auditRecorded": {
+    "beta1": [],
+    "v1": [
+     "CZ TIT"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C06",
+   "text": "Subtitles: CZ (only forced)",
+   "expect": [],
+   "auditRecorded": {
+    "beta1": [
+     "CZ TIT"
+    ],
+    "v1": [
+     "CZ TIT"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C07",
+   "text": "CZTIT forced only",
+   "expect": [],
+   "auditRecorded": {
+    "beta1": [
+     "CZ TIT"
+    ],
+    "v1": []
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C08",
+   "text": "{\"subtitles\":[{\"lang\":\"cs\",\"forced\":true}]}",
+   "expect": [],
+   "auditRecorded": {
+    "beta1": [
+     "CZ TIT"
+    ],
+    "v1": [
+     "CZ TIT"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C09",
+   "text": "No Czech audio",
+   "expect": [],
+   "auditRecorded": {
+    "beta1": [],
+    "v1": [
+     "CZ"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C10",
+   "text": "Audio: Czech unavailable / English 2.0",
+   "expect": [
+    "EN 2.0"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "CZ",
+     "EN 2.0"
+    ],
+    "v1": [
+     "EN 2.0"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C11",
+   "text": "Audio: CZ 5.1 unavailable; EN 2.0",
+   "expect": [
+    "EN 2.0"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "CZ 5.1",
+     "EN 2.0"
+    ],
+    "v1": [
+     "CZ 5.1",
+     "EN 2.0"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C12",
+   "text": "Audio: CZ channels: 6.0 GB / EN 2.0",
+   "expect": [
+    "CZ",
+    "EN 2.0"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "CZ 5.1",
+     "EN 2.0"
+    ],
+    "v1": [
+     "CZ 5.1",
+     "EN 2.0"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C13",
+   "text": "Audio: EN channels: 8th; CZ 5.1",
+   "expect": [
+    "CZ 5.1",
+    "EN"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "CZ 5.1",
+     "EN 7.1"
+    ],
+    "v1": [
+     "CZ 5.1"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C14",
+   "text": "Audio: Czech — AC-3 — 6 channels",
+   "expect": [
+    "CZ 5.1"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "CZ"
+    ],
+    "v1": [
+     "CZ 5.1"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C15",
+   "text": "Audio: čeština 5.1 / English 2.0",
+   "expect": [
+    "CZ 5.1",
+    "EN 2.0"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "CZ 5.1",
+     "EN 2.0"
+    ],
+    "v1": [
+     "EN 2.0"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C16",
+   "text": "Audio: [CZ AAC 2ch], [en-GB E-AC-3 6 channels]",
+   "expect": [
+    "CZ 2.0",
+    "EN 5.1"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "CZ 2.0",
+     "EN 5.1"
+    ],
+    "v1": [
+     "CZ 2.0",
+     "EN 2.0",
+     "EN 5.1"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C17",
+   "text": "Audio: Main (Japanese) / Commentary (English 2.0)",
+   "expect": [
+    "EN 2.0"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "EN 2.0"
+    ],
+    "v1": [
+     "EN 2.0"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C18",
+   "text": "Subtitles: English; Français; Español; Magyar; Czech",
+   "expect": [
+    "CZ TIT"
+   ],
+   "auditRecorded": {
+    "beta1": [],
+    "v1": []
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C19",
+   "text": "Movie.1080p.WEB-DL.AAC.English.mkv",
+   "expect": [
+    "EN"
+   ],
+   "auditRecorded": {
+    "beta1": [],
+    "v1": []
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C20",
+   "text": "Subtitles: Movie.[EN].srt",
+   "expect": [],
+   "auditRecorded": {
+    "beta1": [
+     "EN"
+    ],
+    "v1": []
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C21",
+   "text": "Audio: EN (5.1), CZ (2.0); Subtitles: Czech (SDH)",
+   "expect": [
+    "CZ 2.0",
+    "CZ TIT",
+    "EN 5.1"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "CZ 2.0",
+     "CZ TIT",
+     "EN 5.1"
+    ],
+    "v1": [
+     "CZ 2.0",
+     "CZ 5.1",
+     "CZ TIT",
+     "EN 5.1"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C22",
+   "stream": {
+    "title": "Urban Legend",
+    "description": "Audio: EN 5.1",
+    "addonName": "[CZ]"
+   },
+   "expect": [
+    "EN 5.1"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "CZ",
+     "EN 5.1"
+    ],
+    "v1": [
+     "CZ 5.1",
+     "EN 5.1"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C23",
+   "stream": {
+    "name": "Audio: EN",
+    "title": "7.1 Release Notes",
+    "description": "Subtitles: CZ"
+   },
+   "expect": [
+    "CZ TIT",
+    "EN"
+   ],
+   "status": "known-limitation",
+   "limitation": "Neřešitelné v konfiguraci Nuvio: spojený kandidát je \"Audio: EN 7.1 Release Notes Subtitles: CZ\" – bajtově shodný s legitimním jediným polem description, u kterého je EN 7.1 správný výsledek. Hranice polí se při spojení mezerou ztrácí a vzor ji nemůže rekonstruovat. Odstranění vyžaduje vyhodnocení bez spojeného kandidáta nebo zachování původu polí v Nuvio (změna upstreamu). Ostatní mezikandidátové kolize, které řešitelné jsou, beta.2 opravuje (C22, C24, S013).",
+   "auditRecorded": {
+    "beta1": [
+     "CZ TIT",
+     "EN",
+     "EN 7.1"
+    ],
+    "v1": [
+     "CZ TIT",
+     "EN",
+     "EN 7.1"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C24",
+   "stream": {
+    "name": "[EN]",
+    "title": "Japanese audio",
+    "description": "🇬🇧 subtitles"
+   },
+   "expect": [],
+   "auditRecorded": {
+    "beta1": [
+     "EN"
+    ],
+    "v1": [
+     "EN"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C25",
+   "text": "Audio: CZ | Video: H264 | Subtitles: EN",
+   "expect": [
+    "CZ"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "CZ"
+    ],
+    "v1": [
+     "CZ",
+     "CZ TIT",
+     "EN"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C26",
+   "text": "Video: Audio 2.0 / Czech subtitles",
+   "expect": [
+    "CZ TIT"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "CZ TIT"
+    ],
+    "v1": [
+     "CZ TIT"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C27",
+   "text": "Audio: ✕ EN / CZ 5.1",
+   "expect": [
+    "CZ 5.1"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "CZ 5.1"
+    ],
+    "v1": [
+     "CZ 5.1"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C28",
+   "text": "Audio: CZ + 5.1 GiB / ENG 2.0",
+   "expect": [
+    "CZ",
+    "EN 2.0"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "CZ",
+     "EN 2.0"
+    ],
+    "v1": [
+     "CZ 5.1",
+     "EN 2.0"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C29",
+   "text": "Audio: 7.1 English / 2.0 Czech",
+   "expect": [
+    "CZ",
+    "EN"
+   ],
+   "auditRecorded": {
+    "beta1": [],
+    "v1": [
+     "CZ 2.0",
+     "EN 2.0",
+     "EN 7.1"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C30",
+   "text": "Audio: FR 5.1 / CZ stereo / en-US 7.1.4",
+   "expect": [
+    "CZ 2.0",
+    "EN"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "CZ 2.0",
+     "EN"
+    ],
+    "v1": [
+     "CZ 2.0",
+     "EN 7.1"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C31",
+   "text": "Audio: de-DE 5.1, en-US 2.0 | Subs: en-GB, cs-CZ",
+   "expect": [
+    "CZ TIT",
+    "EN 2.0"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "CZ TIT",
+     "EN 2.0"
+    ],
+    "v1": [
+     "CZ TIT",
+     "EN 2.0",
+     "EN 5.1"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C32",
+   "text": "Audio: none; Subtitles: Czech (Vynucené)",
+   "expect": [],
+   "auditRecorded": {
+    "beta1": [],
+    "v1": [
+     "CZ",
+     "CZ TIT"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C33",
+   "player": {
+    "info": {
+     "audioCodec": "AC-3",
+     "audioChannels": 6
+    },
+    "languages": [
+     "cs",
+     "Ceco"
+    ],
+    "streamFilename": "Film.EN.7.1.mkv",
+    "streamName": "Subtitles: CZ"
+   },
+   "expect": [
+    "CZ 5.1",
+    "CZ TIT"
+   ],
+   "status": "known-limitation",
+   "limitation": "Produktové rozhodnutí podle zadání beta.2 (bod 9: zachovat funkčnost přehrávače a význam skupin). Nuvio ve 2. fázi přeskočí jen skupiny pokryté textem dekodéru; aktivní stopa CZ 5.1 pokryje skupinu cz-audio, ale ne en-audio, takže EN 7.1 z názvu souboru (jiná dostupná stopa) se zobrazí. Totéž chování auditor u C34 očekává (CZ 2.0 + EN 7.1 z názvu souboru). C33 a C34 nelze splnit současně bez sloučení skupin cz-audio/en-audio, což by v přehrávači skrylo všechny ostatní dostupné zvukové stopy – změna významu skupin, kterou zadání nepovoluje bez důvodu. Ponecháno beze změny.",
+   "auditRecorded": {
+    "beta1": [
+     "CZ 5.1",
+     "CZ TIT",
+     "EN 7.1"
+    ],
+    "v1": [
+     "CZ TIT",
+     "EN 7.1"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C34",
+   "player": {
+    "info": {
+     "audioCodec": "E-AC-3",
+     "audioChannels": 2
+    },
+    "languages": [
+     "cs",
+     "Čeština"
+    ],
+    "streamFilename": "Film.CZ.5.1.EN.7.1.mkv"
+   },
+   "expect": [
+    "CZ 2.0",
+    "EN 7.1"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "CZ 2.0",
+     "EN 7.1"
+    ],
+    "v1": [
+     "CZ 5.1",
+     "EN 5.1",
+     "EN 7.1"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C35",
+   "player": {
+    "info": {
+     "audioCodec": "AAC",
+     "audioChannels": 2
+    },
+    "languages": [
+     "cs",
+     "チェコ語"
+    ],
+    "streamFilename": "Film.CZ.5.1.mkv"
+   },
+   "expect": [
+    "CZ 2.0"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "CZ 5.1"
+    ],
+    "v1": [
+     "CZ 5.1"
+    ]
+   }
+  },
+  {
+   "scope": "video",
+   "category": "codex-audit",
+   "id": "C36",
+   "text": "TS",
+   "expect": [],
+   "auditRecorded": {
+    "beta1": [],
+    "v1": []
+   }
+  },
+  {
+   "scope": "video",
+   "category": "codex-audit",
+   "id": "C37",
+   "text": "Show.S01E02.TS",
+   "expect": [],
+   "auditRecorded": {
+    "beta1": [],
+    "v1": []
+   }
+  },
+  {
+   "scope": "video",
+   "category": "codex-audit",
+   "id": "C38",
+   "text": "Movie.MPEG_TS.720p",
+   "expect": [
+    "720p HD"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "720p HD",
+     "KINO RIP"
+    ],
+    "v1": [
+     "720p HD"
+    ]
+   }
+  },
+  {
+   "scope": "video",
+   "category": "codex-audit",
+   "id": "C39",
+   "text": "Movie.1080p.WEB-DL.CAM.mkv",
+   "expect": [
+    "1080p Full HD",
+    "WEB-DL"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "1080p Full HD",
+     "KINO RIP",
+     "WEB-DL"
+    ],
+    "v1": [
+     "1080p Full HD",
+     "WEB-DL"
+    ]
+   }
+  },
+  {
+   "scope": "video",
+   "category": "codex-audit",
+   "id": "C40",
+   "text": "Movie.1080p.BRRip.WEBRip.mkv",
+   "expect": [
+    "1080p Full HD",
+    "Blu-ray Disc"
+   ],
+   "videoChange": "V1-brrip",
+   "auditRecorded": {
+    "beta1": [
+     "1080p Full HD",
+     "Blu-ray Disc"
+    ],
+    "v1": [
+     "1080p Full HD",
+     "WEBRip"
+    ]
+   }
+  },
+  {
+   "scope": "video",
+   "category": "codex-audit",
+   "id": "C41",
+   "text": "Movie.1080p.HDR10+.HLG.DV.WEB-DL",
+   "expect": [
+    "1080p Full HD",
+    "Dolby Vision",
+    "HDR",
+    "WEB-DL"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "1080p Full HD",
+     "Dolby Vision",
+     "HDR",
+     "WEB-DL"
+    ],
+    "v1": [
+     "1080p Full HD",
+     "Dolby Vision",
+     "HDR",
+     "WEB-DL"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C42",
+   "text": "Subtitles: EN | DE | CZ; Audio: 🇬🇧 5.1 / 🇨🇿 2.0",
+   "expect": [
+    "CZ 2.0",
+    "CZ TIT",
+    "EN 5.1"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "CZ 2.0",
+     "CZ TIT",
+     "EN 5.1"
+    ],
+    "v1": [
+     "CZ 2.0",
+     "CZ TIT",
+     "EN 5.1"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C43",
+   "text": "🎧 🇬🇧 5.1 | 🇨🇿 2.0 💬 🇬🇧",
+   "expect": [
+    "CZ 2.0",
+    "EN 5.1"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "CZ 2.0",
+     "EN 5.1"
+    ],
+    "v1": [
+     "CZ 2.0",
+     "CZ 5.1",
+     "EN 2.0",
+     "EN 5.1"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C44",
+   "text": "CZ audio: none",
+   "expect": [],
+   "auditRecorded": {
+    "beta1": [],
+    "v1": [
+     "CZ"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C45",
+   "text": "Subtitles: forced only Czech",
+   "expect": [],
+   "auditRecorded": {
+    "beta1": [],
+    "v1": [
+     "CZ TIT"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C46",
+   "stream": {
+    "description": "Audio: CZ 5.1\nEnglish subtitles",
+    "behaviorHints": {
+     "filename": "Movie.1080p.mkv"
+    }
+   },
+   "expect": [
+    "CZ 5.1"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "CZ 5.1"
+    ],
+    "v1": [
+     "CZ 5.1",
+     "CZ TIT",
+     "EN 5.1"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C47",
+   "text": "Audio: EN 2.0 / CZ titulky unavailable",
+   "expect": [
+    "EN 2.0"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "EN 2.0"
+    ],
+    "v1": [
+     "CZ TIT",
+     "EN 2.0"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C48",
+   "text": "Audio: CZ (mono) / EN (stereo); Subtitles: none",
+   "expect": [
+    "CZ",
+    "EN 2.0"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "CZ",
+     "EN 2.0"
+    ],
+    "v1": [
+     "CZ TIT",
+     "EN 2.0"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C49",
+   "text": "Audio: 中文EN 5.1",
+   "expect": [],
+   "auditRecorded": {
+    "beta1": [
+     "EN 5.1"
+    ],
+    "v1": []
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C50",
+   "text": "Audio: DE 5.1; Subs: EN-GB, CS-CZ",
+   "expect": [
+    "CZ TIT"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "CZ TIT"
+    ],
+    "v1": [
+     "CZ TIT"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C51",
+   "text": "Audio: EN stereo / CZ 6 kanálů",
+   "expect": [
+    "CZ 5.1",
+    "EN 2.0"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "CZ 5.1",
+     "EN 2.0"
+    ],
+    "v1": [
+     "EN 2.0"
+    ]
+   }
+  },
+  {
+   "scope": "lang",
+   "category": "codex-audit",
+   "id": "C52",
+   "text": "Subtitles: CZ 5.1 | Audio: EN 7.1",
+   "expect": [
+    "CZ TIT",
+    "EN 7.1"
+   ],
+   "auditRecorded": {
+    "beta1": [
+     "CZ TIT",
+     "EN 7.1"
+    ],
+    "v1": [
+     "CZ 5.1",
+     "CZ TIT",
+     "EN 5.1",
+     "EN 7.1"
+    ]
+   }
+  }
+ ]
+}

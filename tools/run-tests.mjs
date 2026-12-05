@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // Spouštěč celé testovací sady.
 //  1) ověří, že badges-beta.json a 90-generated.json odpovídají generátorům (deterministický build),
-//  2) spustí Nuvio harness nad skutečným java.util.regex (JDK) pro aktuální i baseline konfiguraci,
+//  2) spustí Nuvio harness nad skutečným java.util.regex (JDK) pro aktuální i baseline konfiguraci
+//     (výchozí: jen správnost; `--perf`: jen výkonová sada – dlouhý běh, odděleně),
 //  3) uloží report do tests/results/.
 // Java: proměnná JAVA_HOME / PATH. JDK 8–14 → jjs. JDK 15+ → standalone Nashorn (NASHORN_CP = classpath jarů).
 import { execFileSync, spawnSync } from 'node:child_process';
@@ -29,7 +30,11 @@ const bin = (n) => {
   if (javaHome && existsSync(join(javaHome, 'bin', exe))) return join(javaHome, 'bin', exe);
   return n;
 };
-const harness = ['tests/harness/nuvio-harness.js', '--', '--config', 'badges-beta.json', '--baseline', 'baseline/badges-5390b67.json', ...args];
+// Výchozí běh = rychlé testy správnosti (bez výkonu). `--perf` = samostatný výkonový běh (bez případů správnosti).
+const perf = args.includes('--perf');
+const hArgs = args.filter((a) => a !== '--perf');
+hArgs.push(perf ? '--perf-only' : '--no-perf');
+const harness = ['tests/harness/nuvio-harness.js', '--', '--config', 'badges-beta.json', '--baseline', 'baseline/badges-5390b67.json', ...hArgs];
 const label = args.includes('--nuvio') ? args[args.indexOf('--nuvio') + 1] : 'dev';
 
 let cmd, cmdArgs;
@@ -42,6 +47,6 @@ if (process.env.NASHORN_CP) {
 }
 const javaVersion = spawnSync(bin('java'), ['-version'], { encoding: 'utf8' }).stderr.split('\n')[0].replace(/[^\w.\-" ]/g, '');
 const major = (javaVersion.match(/version "(?:1\.)?(\d+)/) || [])[1] || 'x';
-cmdArgs.push('--out', `tests/results/latest-jdk${major}-nuvio-${label}.json`);
+cmdArgs.push('--out', `tests/results/latest-jdk${major}-nuvio-${label}${perf ? '-perf' : ''}.json`);
 console.log(`> ${cmd} ${cmdArgs.join(' ')}`);
 run(cmd, cmdArgs);

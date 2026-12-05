@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dir = join(ROOT, 'tests/results');
-const files = readdirSync(dir).filter((f) => f.endsWith('.json')).sort();
+const files = readdirSync(dir).filter((f) => /^latest-.*\.json$/.test(f)).sort();
 const cases = Object.fromEntries(readdirSync(join(ROOT, 'tests/cases')).filter((f) => f.endsWith('.json'))
   .flatMap((f) => (JSON.parse(readFileSync(join(ROOT, 'tests/cases', f), 'utf8')).cases).map((c) => [c.id, { ...c, file: f }])));
 
@@ -16,7 +16,8 @@ for (const f of files) {
   const c = r.configs[0];
   md += `## ${f}\n\n- Java: **${r.java}**, emulovaná pipeline Nuvio: **${r.nuvio}**\n`;
   md += `- Filtry: ${c.compiled}/${c.filterCount} zkompilováno skutečným \`java.util.regex.Pattern\`\n`;
-  md += `- Případy: **${c.passed} PASS / ${c.total}**, FAIL ${c.failed}, zdokumentované limity s neshodou: ${c.knownLimitationMismatches}\n`;
+  if (c.total === 0) md += '- Samostatný výkonový běh (`--perf`): případy správnosti se v něm nevyhodnocují.\n';
+  else md += `- Případy: **${c.passed} PASS / ${c.total}**, FAIL ${c.failed}, zdokumentované limity s neshodou: ${c.knownLimitationMismatches}\n`;
   const variants = c.results.reduce((s, x) => s + x.variants.length, 0);
   md += `- Vyhodnocených variant (pole/spojený kandidát/surový text/přehrávač): ${variants}\n`;
   if (r.baseline) md += `- Baseline v1 (5390b67) na stejné sadě: ${r.baseline.passed}/${r.baseline.total} (informativní)\n`;
@@ -47,7 +48,12 @@ for (const f of files) {
     });
     md += '\n';
   }
-  if (r.baseline) {
+  if (c.scaling) {
+    md += '| Škálování (n → 2n → 4n) | medián ms | poměry |\n|---|---|---|\n';
+    for (const sc of c.scaling) md += `| ${sc.label} | ${sc.points.map((x) => x.medianMs.toFixed(2)).join(' → ')} | ${sc.ratios.map((x) => x.toFixed(2)).join(', ')} |\n`;
+    md += '\n';
+  }
+  if (r.baseline && c.total > 0) {
     const req = c.results.filter((x) => x.file === '01-required.json');
     const bl = Object.fromEntries(r.baseline.results.map((x) => [x.id, x]));
     md += '**Povinné příklady (§5) – v2 vs. baseline v1** (varianta description):\n\n| ID | Vstup | Očekáváno | v2 | v1 |\n|---|---|---|---|---|\n';
@@ -58,5 +64,10 @@ for (const f of files) {
     md += '\n';
   }
 }
+try {
+  const icu = JSON.parse(readFileSync(join(dir, 'icu-check.json'), 'utf8'));
+  md += `## ICU (tests/results/icu-check.json)\n\n- ICU ${icu.icuVersion} (Windows icu.dll): chyby kompilace ${icu.compileErrors.length}, chyby běhu ${icu.runErrors.length}\n` +
+    `- Variant ${icu.rows}, přísných ${icu.strict}: neshoda JVM↔ICU **${icu.strictDiff.length}**, informativních neshod ${icu.infoDiff.length}\n\n`;
+} catch { /* ICU kontrola neběžela */ }
 writeFileSync(join(dir, 'SUMMARY.md'), md);
 console.log('Zapsáno tests/results/SUMMARY.md');

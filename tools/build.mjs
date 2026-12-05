@@ -37,9 +37,11 @@ function videoPattern(id) {
   let p = baselineById[id].pattern;
   for (const ch of VIDEO_CHANGES) {
     if (!ch.filters.includes(id)) continue;
-    const parts = p.split(ch.from);
-    if (parts.length < 2) errors.push(`Úprava ${ch.id} nenašla výskyt ve filtru ${id}`);
-    p = parts.join(ch.to);
+    for (const e of ch.edits ?? [{ from: ch.from, to: ch.to }]) {
+      const parts = p.split(e.from);
+      if (parts.length < 2) errors.push(`Úprava ${ch.id} nenašla výskyt ve filtru ${id}`);
+      p = parts.join(e.to);
+    }
   }
   return p;
 }
@@ -47,7 +49,9 @@ function videoPattern(id) {
 const filters = FILTERS.map((f) => {
   const pattern = f.video ? videoPattern(f.id) : f.pattern();
   if (!f.video) {
-    for (const [re, label] of FORBIDDEN) if (re.test(pattern)) errors.push(`${f.id}: zakázaná konstrukce ${label}`);
+    // Escapované znaky (\+, \*) nejsou kvantifikátory – kontroluje se vzor bez nich.
+    const unescaped = pattern.replace(/\\[^x]/g, '');
+    for (const [re, label] of FORBIDDEN) if (re.test(label === "neomezený lookbehind" ? unescaped : pattern)) errors.push(`${f.id}: zakázaná konstrukce ${label}`);
     if (!pattern.includes('|')) errors.push(`${f.id}: vzor bez '|' by v Nuvio získal literalHint`);
   }
   const img = join(ROOT, 'Badges/v2', `${f.image}.png`);

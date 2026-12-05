@@ -60,7 +60,9 @@ for (const [lang, toks] of [['cz', CZ_AUDIO], ['en', EN_AUDIO]]) {
 for (const [lang, toks] of [['cz', CZ_STRONG], ['en', EN_STRONG]]) {
   toks.forEach((tok) => {
     for (const [ch, variants] of Object.entries(CH)) {
-      add('gen-free-adjacent', `Film (2021) ${tok} ${variants[0]} 1080p`, [`${LABEL[lang]} ${ch}`]);
+      // beta.2 (audit E088): plný název (Czech/English) se ve volném textu s mezerami s kanály nespojuje → nic.
+      const fullName = /^(Czech|English)$/.test(tok);
+      add('gen-free-adjacent', `Film (2021) ${tok} ${variants[0]} 1080p`, fullName ? [] : [`${LABEL[lang]} ${ch}`], fullName ? { policyChange: 'E088' } : {});
       if (!tok.startsWith('🇨') && !tok.startsWith('🇬') && !tok.startsWith('🇺')) {
         add('gen-filename', `Movie.2021.1080p.WEB-DL.${tok}.DDP${ch}.H.264-GRP.mkv`, [`${LABEL[lang]} ${ch}`], { variants: ['description', 'filename', 'raw'] });
         add('gen-filename', `Movie_2021_${tok}_${ch.replace('.', '_')}_x265.mkv`, [`${LABEL[lang]} ${ch}`], { variants: ['description', 'filename', 'raw'] });
